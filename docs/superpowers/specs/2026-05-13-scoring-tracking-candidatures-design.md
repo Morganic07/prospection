@@ -176,7 +176,7 @@ Invoqué par l'utilisateur sur une offre spécifique (URL ou titre).
 ### Étapes
 
 1. **Lire l'offre** — Playwright sur l'URL, snapshot pour extraire : description complète, email de contact, employeur, lieu
-2. **Générer la lettre** — Claude lit `profil_linkedin.md` + détails offre, rédige une lettre en MD adaptée au poste et à l'employeur (ton FP, mise en valeur IA/formation/architecture selon le poste)
+2. **Générer la lettre** — Appel à **Claude Opus 4.7** (`claude-opus-4-7`) via CLI subprocess (`claude -p "..." --model claude-opus-4-7`) avec en contexte : `profil_linkedin.md` + détails offre. Opus 4.7 est utilisé ici (et non le modèle courant) pour la qualité rédactionnelle supérieure sur la lettre et le CV.
 3. **Sauvegarder la lettre** — `lettres/YYYY-MM-DD-<slug>.md`
 4. **Convertir en PDF** via pandoc :
    ```bash
