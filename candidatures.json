@@ -176,5 +176,29 @@
     "email": null,
     "statut": "a postuler",
     "date_trouvee": "2026-05-14"
+  },
+  {
+    "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/product-owner-applicatif-ia-augmented-hf-reference-2026-2253864/",
+    "titre": "Product Owner Applicatif IA-Augmented H/F",
+    "employeur": "OSIIC",
+    "lieu": "Paris (75)",
+    "score_keyword": 4,
+    "score_agent": 8,
+    "raison": "Correspondance technique quasi-parfaite : IA souveraine, low-code/no-code, SecNumCloud et usage de Claude Code recoupent exactement le profil de François. Légère décote car le titre 'Product Owner' est en dessous de son niveau CTO senior, mais l'orientation 'IA-Augmented' et l'autonomie technique attendue le valorisent pleinement.",
+    "email": null,
+    "statut": "a postuler",
+    "date_trouvee": "2026-05-14"
+  },
+  {
+    "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/cheffe-de-projet-ia-direction-regionale-academique-des-systemes-d-information-reference-MENJ-20-2026-39978/",
+    "titre": "Chef(fe) de projet IA Direction regionale academique des systemes d'information",
+    "employeur": "MENJ-MESR",
+    "lieu": "Hauts de France",
+    "score_keyword": 4,
+    "score_agent": 6,
+    "raison": "Très bon alignement domaine (IA + gestion de projet SI, cadre A) avec le profil CTO/architecte IA de François, mais le poste de chef de projet dans une DRASI de l'Éducation nationale reste en-dessous du niveau stratégique habituel (architecte/CTO), et la localisation Hauts-de-France sans mention de télétravail est pénalisante pour un candidat basé en IDF/Toulouse.",
+    "email": null,
+    "statut": "a postuler",
+    "date_trouvee": "2026-05-14"
   }
 ]
