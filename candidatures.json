@@ -1,1 +1,75 @@
-[]
+[
+  {
+    "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/expert-ia-traitement-automatique-des-langues-talnlp-reference-DEF_60-00059975/",
+    "titre": "Expert IA - Traitement Automatique des Langues (TAL/NLP)",
+    "employeur": "DTPM - Ministere des Armees",
+    "lieu": "75015 Paris",
+    "reference": "DEF_60-00059975",
+    "email": "sga-dtpm-recrutement.contact.fct@intradef.gouv.fr",
+    "statut": "candidature prete",
+    "date_trouvee": "2026-05-13",
+    "gmail_draft_id": "r4990790713040271595"
+  },
+  {
+    "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/chef-de-produits-ia-hf-reference-2026-2181910/",
+    "titre": "Chef de produits IA H/F",
+    "employeur": "DSI",
+    "lieu": "Paris (75)",
+    "score_keyword": null,
+    "score_agent": 8,
+    "raison": "Correspondance très forte : IA souveraine, RGPD/ANSSI, transformation numérique, Agile/gestion de projet — tous des points forts du profil. Localisation Paris (75) sans contrainte pour François basé en IDF. Légère réserve : le rôle de 'chef de produits' est plus product-manager que CTO/architecte, ce qui le positionne légèrement en-dessous du niveau habituel du candidat.",
+    "email": null,
+    "statut": "a postuler",
+    "date_trouvee": "2026-05-13"
+  },
+  {
+    "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/cheffe-de-projets-donnees-et-ia--sep-sdt-179-hf-reference-MEF_2026-29724/",
+    "titre": "Chef(fe) de projets Données et IA SEP-SDT-179 H/F",
+    "employeur": "DGE",
+    "lieu": "Paris (75)",
+    "score_keyword": null,
+    "score_agent": 7,
+    "raison": "Fort alignement sur les missions IA/data (acculturation, cas d'usage, transformation numérique) et le profil formation IA de François ; poste cadre A à Paris parfaitement compatible avec sa localisation IDF. Légère réserve : le profil recherché évoque une 'première expérience' en data science qui sous-entend un niveau moins senior que CTO, et le secteur tourisme est éloigné de ses domaines habituels (défense, industrie, PME).",
+    "email": null,
+    "statut": "a postuler",
+    "date_trouvee": "2026-05-13",
+    "gmail_draft_id": "r-4454230259108076849"
+  },
+  {
+    "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/dtnum-75---sdid-bfn-product-manager--produits-ia-sic-reference-MINT_BS075ACA-119297/",
+    "titre": "DTNUM 75 - SDID BFN Product Manager Produits IA (SIC)",
+    "employeur": "Direction transformation numérique",
+    "lieu": "Paris (75)",
+    "score_keyword": null,
+    "score_agent": 7,
+    "raison": "Excellente correspondance sur le domaine cœur (IA souveraine, architectures LLM, transformation numérique, pédagogie), le niveau cadre senior et la localisation IDF. Le gap principal : le poste exige 4+ ans de PM sur des produits IA/ML et une certification SAFe PMPO — l'expérience IA de François est récente (2024+) et son background est plutôt CTO/architecte/formateur que Product Manager au sens SAFe.",
+    "email": null,
+    "statut": "a postuler",
+    "date_trouvee": "2026-05-13",
+    "gmail_draft_id": "r3385504200491462491"
+  },
+  {
+    "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/specialiste-en-evaluation-de-la-securite-de-l-ia-hf-reference-2026-2274941/",
+    "titre": "Spécialiste en évaluation de la sécurité de l'IA H/F",
+    "employeur": "ANSSI",
+    "lieu": "Paris (75)",
+    "score_keyword": null,
+    "score_agent": 6,
+    "raison": "Très bon alignement domaine (IA souveraine, NIS2/ISO 27001, architectures sécurisées) et niveau cadre A+ à l'ANSSI — poste Paris sans présentiel imposé. Friction notable : le profil recherché privilégie un doctorat et la publication d'articles scientifiques en conférences internationales, ce qui ne correspond pas au profil praticien/CTO de François.",
+    "email": null,
+    "statut": "a postuler",
+    "date_trouvee": "2026-05-13"
+  },
+  {
+    "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/chefcheffe-de-projet-ia-factory-territoire-d-ia-reference-2026-2251198/",
+    "titre": "Chef/Cheffe de projet IA Factory Territoire d'IA",
+    "employeur": "Caisse des Dépôts (CDC)",
+    "lieu": "Île-de-France",
+    "score_keyword": null,
+    "score_agent": 6,
+    "raison": "Excellente correspondance technique (MLOps, LLM, agents IA, RGPD/NIS2, formation) et localisation IDF parfaite. Frein principal : le poste exige 5 ans d'expérience en accompagnement des collectivités territoriales, domaine absent du parcours de François ; le niveau chef de projet est aussi légèrement en-dessous d'un profil CTO senior.",
+    "email": null,
+    "statut": "a postuler",
+    "date_trouvee": "2026-05-13"
+  }
+]
