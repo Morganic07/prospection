@@ -17,7 +17,7 @@ La lettre doit :
 - Etre sobre, directe, sans formule creuse
 - Tenir en une page (400-500 mots)
 - Commencer par "Madame, Monsieur," et finir par une formule de politesse standard
-- N'utiliser AUCUN em dash (—) : remplacer par un tiret simple (-) ou reformuler la phrase
+- N'utiliser AUCUN em dash : remplacer par un tiret simple (-) ou reformuler la phrase
 
 Reponds UNIQUEMENT avec le contenu Markdown de la lettre (pas de commentaires, pas de blocs de code).
 
