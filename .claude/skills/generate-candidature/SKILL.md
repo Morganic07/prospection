@@ -59,12 +59,22 @@ Le CV est genere **specifiquement pour cette offre** (pas un dump generique).
 Utiliser `scripts/create_draft.py` qui POSTe vers l'Apps Script webapp (deploye une fois, cf. `apps_script/README.md`) :
 
 ```bash
-python3 scripts/create_draft.py \
+# Dry-run d'abord pour valider sans envoyer (recommande) :
+python3 scripts/create_draft.py --dry-run \
   --to "<email_extrait>" \
   --subject "Candidature - [Titre du poste] (Ref. XXX) - Francois Pina" \
   --body "<corps avec accents francais corrects>" \
   --attach "<chemin lettre.pdf>" \
   --attach "<chemin cv.pdf>"
+
+# Envoi reel + stockage du draft_id dans candidatures.json :
+python3 scripts/create_draft.py \
+  --to "<email_extrait>" \
+  --subject "Candidature - [Titre du poste] (Ref. XXX) - Francois Pina" \
+  --body "<corps avec accents francais corrects>" \
+  --attach "<chemin lettre.pdf>" \
+  --attach "<chemin cv.pdf>" \
+  --save-to-candidature "<url_offre>"
 ```
 
 Le script retourne `{"ok": true, "draft_id": "...", "draft_url": "..."}`.
@@ -73,6 +83,9 @@ Le script retourne `{"ok": true, "draft_id": "...", "draft_url": "..."}`.
 - Garder les accents francais dans le body (e, e, a, c, ...) : copier-coller depuis la lettre MD
 - Subject avec tirets simples (-), JAMAIS d'em-dash
 - L'URL `APPS_SCRIPT_DRAFT_URL` doit etre dans `.env` a la racine du projet
+- `--dry-run` : valide tout (fichiers, taille, MIME) sans envoyer le POST ; affiche un resume JSON
+- `--save-to-candidature <url>` : apres creation, stocke automatiquement le `gmail_draft_id` dans `candidatures.json` pour l'offre correspondante
+- Le body Markdown est converti en HTML via `markdown.markdown()` : le draft Gmail s'affiche avec mise en forme (gras, liens, paragraphes). Pas besoin de pre-convertir manuellement.
 
 ### 4. Mettre a jour candidatures.json
 
