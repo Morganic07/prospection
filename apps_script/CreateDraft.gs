@@ -2,7 +2,7 @@
  * CreateDraft.gs
  *
  * Webapp Apps Script qui cree un draft Gmail avec pieces jointes PDF.
- * Recoit en POST un JSON : { to, subject, body, attachments: [{filename, content_b64, mime_type}] }
+ * Recoit en POST un JSON : { to, subject, body, [html_body], attachments: [{filename, content_b64, mime_type}] }
  * Retourne { ok, draft_id, draft_url, attachments_count }
  *
  * Deploiement (UNE SEULE FOIS) :
@@ -17,27 +17,67 @@
 
 function doPost(e) {
   try {
-    const payload = JSON.parse(e.postData.contents);
-
-    if (!payload.to || !payload.subject) {
-      return json_({ ok: false, error: 'Missing required fields: to, subject' });
+    // Validation : postData present
+    if (!e || !e.postData || !e.postData.contents) {
+      return json_({ ok: false, error: 'Missing postData' });
     }
 
-    const attachments = (payload.attachments || []).map(function(a) {
-      const bytes = Utilities.base64Decode(a.content_b64);
+    // Validation : JSON parseable
+    var payload;
+    try {
+      payload = JSON.parse(e.postData.contents);
+    } catch (parseErr) {
+      return json_({ ok: false, error: 'Invalid JSON: ' + String(parseErr) });
+    }
+
+    // Validation : champs obligatoires
+    var to = payload.to;
+    if (!to || (Array.isArray(to) ? to.length === 0 : String(to).trim() === '')) {
+      return json_({ ok: false, error: 'Missing or empty field: to' });
+    }
+    if (!payload.subject || String(payload.subject).trim() === '') {
+      return json_({ ok: false, error: 'Missing or empty field: subject' });
+    }
+
+    // Validation : attachments (si fourni, doit etre un tableau valide)
+    if (payload.attachments !== undefined && payload.attachments !== null) {
+      if (!Array.isArray(payload.attachments)) {
+        return json_({ ok: false, error: 'attachments must be an array' });
+      }
+      for (var i = 0; i < payload.attachments.length; i++) {
+        var a = payload.attachments[i];
+        if (!a.filename || String(a.filename).trim() === '') {
+          return json_({ ok: false, error: 'Attachment at index ' + i + ' missing filename' });
+        }
+        if (!a.content_b64 || String(a.content_b64).trim() === '') {
+          return json_({ ok: false, error: 'Attachment at index ' + i + ' missing content_b64' });
+        }
+      }
+    }
+
+    var attachments = (payload.attachments || []).map(function(a) {
+      var bytes = Utilities.base64Decode(a.content_b64);
       return Utilities.newBlob(bytes, a.mime_type || 'application/pdf', a.filename || 'attachment.pdf');
     });
 
-    const draft = GmailApp.createDraft(
+    // Construction des options du draft
+    var draftOptions = {
+      attachments: attachments,
+      cc: payload.cc || undefined,
+      bcc: payload.bcc || undefined,
+      replyTo: payload.reply_to || undefined,
+    };
+
+    // Support du corps HTML (rendu Markdown converti cote Python)
+    if (payload.html_body) {
+      draftOptions.htmlBody = payload.html_body;
+    }
+
+    var draft = GmailApp.createDraft(
       Array.isArray(payload.to) ? payload.to.join(',') : payload.to,
       payload.subject,
       payload.body || '',
-      {
-        attachments: attachments,
-        cc: payload.cc || undefined,
-        bcc: payload.bcc || undefined,
-        replyTo: payload.reply_to || undefined,
-      }
+      draftOptions
     );
 
     return json_({
@@ -68,6 +108,7 @@ function testCreateDraft() {
         to: Session.getActiveUser().getEmail(),
         subject: 'Test draft Apps Script',
         body: 'Ceci est un test.',
+        html_body: '<p>Ceci est un <strong>test</strong>.</p>',
         attachments: [{
           filename: 'test.pdf',
           content_b64: fakePdf,
