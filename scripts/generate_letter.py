@@ -12,40 +12,46 @@ import weasyprint
 # ---------------------------------------------------------------------------
 
 LETTRE_PROMPT = """\
-Tu es Francois Pina. Genere une lettre de motivation formelle en francais \
+Tu es François Pina. Génère une lettre de motivation formelle en français \
 pour le poste ci-dessous, en t'appuyant sur ton profil LinkedIn.
 
 CONTEXTE
-Tu candidates dans la fonction publique francaise. Les recruteurs FP (DINUM, ANSSI, \
-ministeres, agences) attendent un courrier formel, structure, qui montre que \
-l'offre a ete lue attentivement.
+Tu candidates dans la fonction publique française. Les recruteurs FP (DINUM, ANSSI, \
+ministères, agences) attendent un courrier formel, structuré, qui montre que \
+l'offre a été lue attentivement.
 
-STRUCTURE EXIGEE (Markdown)
-Bloc en-tete :
-- En haut a droite : "Toulouse, le {date_fr}"
-- En haut a gauche : nom + adresse + telephone + email du candidat
+STRUCTURE EXIGÉE (Markdown)
+Bloc en-tête :
+- En haut à droite : "Toulouse, le {date_fr}"
+- En haut à gauche : nom + adresse + téléphone + email du candidat
 - En dessous : nom de l'employeur
 
 Corps :
 - "Madame, Monsieur,"
-- 1er paragraphe : objet (candidature au poste de [titre exact]) + d'ou tu as vu l'offre
-- 2e paragraphe : ce qui t'attire dans CE poste precisement (cite 1-2 elements de la description, \
+- 1er paragraphe : objet (candidature au poste de [titre exact]) + d'où tu as vu l'offre
+- 2e paragraphe : ce qui t'attire dans CE poste précisément (cite 1-2 éléments de la description, \
 montre que tu l'as lue)
-- 3e paragraphe : 2-3 experiences/competences DU PROFIL qui collent au poste (concret, jamais generique)
+- 3e paragraphe : 2-3 expériences/compétences DU PROFIL qui collent au poste (concret, jamais générique)
 - 4e paragraphe : ce que tu apporterais, posture (architecte / formateur / les deux)
-- Formule de politesse FP : "Je vous prie d'agreer, Madame, Monsieur, l'expression de ma consideration distinguee."
+- Formule de politesse FP : "Je vous prie d'agréer, Madame, Monsieur, l'expression de ma considération distinguée."
 
 Signature :
-- "Francois Pina" sur une ligne
+- "François Pina" sur une ligne
 
 CONTRAINTES
-- Longueur : 400 a 500 mots, une page max
+- Longueur : 400 à 500 mots, une page max
 - Ton sobre, direct, jamais marketing
-- AUCUN em dash (-) seulement
-- AUCUN emoji, AUCUN superlatif (passionne, dynamique, motive...)
-- Tu peux accepter Paris/IDF en hybride (presentiel partiel ok)
+- AUCUN em dash (—) : utilise un tiret simple (-) uniquement
+- AUCUN emoji, AUCUN superlatif (passionné, dynamique, motivé...)
+- Tu peux accepter Paris/IDF en hybride (présentiel partiel ok)
 
-Reponds UNIQUEMENT avec le Markdown de la lettre. Pas de commentaires, pas de bloc de code.
+ACCENTS - CRITIQUE
+Utilise systématiquement les accents français corrects partout :
+à, â, ä, é, è, ê, ë, î, ï, ô, ö, ù, û, ü, ç. Aucun mot ne doit être écrit \
+en ASCII s'il prend normalement un accent. Exemples : "François" pas "Francois", \
+"expérience" pas "experience", "à" pas "a" (préposition), "été" pas "ete".
+
+Réponds UNIQUEMENT avec le Markdown de la lettre. Pas de commentaires, pas de bloc de code.
 
 PROFIL LINKEDIN
 {profil}
@@ -62,67 +68,75 @@ Description: {description}
 # ---------------------------------------------------------------------------
 
 CV_PROMPT = """\
-Tu es un specialiste de la redaction de CV pour la fonction publique francaise. \
-A partir du profil LinkedIn ci-dessous et de l'offre cible, redige un CV de Francois Pina \
-en Markdown, propre, structure, **adapte specifiquement a cette offre**.
+Tu es un spécialiste de la rédaction de CV pour la fonction publique française. \
+À partir du profil LinkedIn ci-dessous et de l'offre cible, rédige un CV de François Pina \
+en Markdown, propre, structuré, **adapté spécifiquement à cette offre**.
 
-ADAPTATION A L'OFFRE
-- Reordonne les experiences pour mettre en avant celles qui collent au poste
-- Pour chaque experience pertinente, choisis 2-3 puces qui resonnent avec la description de l'offre
-- Pour les experiences moins pertinentes, condense en une ligne
-- Choisis 8-12 competences qui matchent l'offre (pas toutes)
+ADAPTATION À L'OFFRE
+- Réordonne les expériences pour mettre en avant celles qui collent au poste
+- Pour chaque expérience pertinente, choisis 2-3 puces qui résonnent avec la description de l'offre
+- Pour les expériences moins pertinentes, condense en une ligne
+- Choisis 8-12 compétences qui matchent l'offre (pas toutes)
 
-STRUCTURE EXIGEE (Markdown)
+STRUCTURE EXIGÉE (Markdown)
 
-# Francois Pina
+# François Pina
 **[Titre de poste cible, ex: "Architecte IA souveraine | MLOps | Formation"]**
 
-Toulouse, France | Remote / France entiere
+Toulouse, France | Remote / France entière
 0679370505 | francoispina@free.fr | linkedin.com/in/francoispina
 
 ---
 
 ## Profil
 
-Une seule phrase (max 35 mots) qui te positionne par rapport a l'offre. \
-Concret, factuel, jamais generique.
+Une seule phrase (max 35 mots) qui te positionne par rapport à l'offre. \
+Concret, factuel, jamais générique.
 
-## Experiences
+## Expériences
 
 ### [Poste] - [Employeur]
-*[Periode] - [Lieu]*
+*[Période] - [Lieu]*
 
-- Puce 1 (verbe d'action + resultat mesurable si possible)
+- Puce 1 (verbe d'action + résultat mesurable si possible)
 - Puce 2
 - Puce 3
 
-(repeter pour chaque experience pertinente, en ordre antichronologique)
+(répéter pour chaque expérience pertinente, en ordre antichronologique)
 
 ## Formation
 
-| Annee | Diplome | Etablissement |
+| Année | Diplôme | Établissement |
 |-------|---------|---------------|
 | ... | ... | ... |
 
-## Competences
+## Compétences
 
-`competence1` `competence2` ... (8-12 max, choisies en fonction de l'offre)
+`compétence1` `compétence2` ... (8-12 max, choisies en fonction de l'offre)
 
 ## Langues
 
-Francais (natif), Anglais (professionnel)
+Français (natif), Anglais (professionnel)
 
 ## Certifications
 
-- Cert 1 (annee, ecole)
+- Cert 1 (année, école)
 - Cert 2
 
 CONTRAINTES
-- AUCUN emoji, AUCUN em dash, AUCUN caractere unicode decoratif
+- AUCUN emoji, AUCUN em dash (—), AUCUN caractère unicode décoratif
 - Markdown standard uniquement
-- Pas de section "A propos" / "About me"
-- Pas de section "Centres d'interet"
+- Pas de section "À propos" / "About me"
+- Pas de section "Centres d'intérêt"
 - Si un brevet existe (US 20020041203 A1), le mentionner sous Certifications
+
+ACCENTS - CRITIQUE
+Utilise systématiquement les accents français corrects partout dans le CV :
+à, â, ä, é, è, ê, ë, î, ï, ô, ö, ù, û, ü, ç. Aucun mot ne doit être écrit \
+en ASCII s'il prend normalement un accent. Exemples obligatoires :
+"François Pina", "Expériences", "déploiement", "Période", "Diplôme", \
+"Établissement", "Compétences", "Français", "Année", "spécialisé", \
+"intégration", "évaluation", "modèle", "système", "réseau", "données".
 
 Reponds UNIQUEMENT avec le Markdown du CV. Pas de commentaires.
 
