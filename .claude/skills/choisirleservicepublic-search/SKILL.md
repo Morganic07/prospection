@@ -108,17 +108,59 @@ browser_navigate(url="...teletravail/1814/page/2/")
 
 ---
 
-## Format de présentation des résultats
+## Scoring et déduplication
 
-Présenter sous forme de tableau Markdown :
+### Avant de scraper : charger candidatures.json
 
-```markdown
-| # | Poste | Employeur | Lieu | En ligne depuis |
-|---|-------|-----------|------|-----------------|
-| 1 | ... | ... | ... | ... |
+Au début de chaque recherche, charger les URLs déjà suivies pour exclure les doublons :
+
+```python
+import json
+with open("candidatures.json") as f:
+    urls_connues = {o["url"] for o in json.load(f)}
 ```
 
-Indiquer en en-tête : nombre total d'offres, filtres appliqués, page courante.
+### Après extraction de chaque page : 2 passes de scoring
+
+**Pass 1 — keyword (seuil >= 4, permissif) :**
+```bash
+echo '<offre_json>' | python3 scripts/score.py --seuil 4
+# Sortie : JSON avec "score_keyword" ajouté, ou rien si < seuil
+```
+
+**Pass 2 — Sonnet 4.6 (seuil >= 6, DECISIF) :**
+```bash
+echo '<offre_json>' | python3 scripts/score_agent.py --profil profil_linkedin.md
+# Sortie : JSON avec "score_agent" et "raison"
+```
+
+**Exclure les doublons :** avant d'afficher, vérifier que l'URL n'est pas dans `urls_connues`.
+
+**Seuil final d'affichage : score_agent >= 6, triées par score_agent décroissant.**
+
+### Proposition d'ajout
+
+Apres affichage, proposer :
+> "Ajouter ces X offres a candidatures.json ?"
+
+Si oui :
+```bash
+python3 scripts/manage_candidatures.py add '<offre_json>'
+```
+
+---
+
+## Format de présentation des résultats
+
+Presenter sous forme de tableau Markdown, **colonne Score en premier** :
+
+```markdown
+| Score | Poste | Employeur | Lieu | Raison agent |
+|-------|-------|-----------|------|--------------|
+| 8/10  | ...   | ...       | ...  | ...          |
+```
+
+Indiquer en en-tete : nombre d'offres scrapees, nombre ayant passe pass 1, nombre affiches (>= 6 agent), doublons exclus.
 
 ---
 
