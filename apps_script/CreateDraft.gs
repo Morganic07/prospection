@@ -2,17 +2,23 @@
  * CreateDraft.gs
  *
  * Webapp Apps Script qui cree un draft Gmail avec pieces jointes PDF.
- * Recoit en POST un JSON : { to, subject, body, [html_body], attachments: [{filename, content_b64, mime_type}] }
+ * Recoit en POST un JSON : { secret, to, subject, body, [html_body], attachments: [{filename, content_b64, mime_type}] }
  * Retourne { ok, draft_id, draft_url, attachments_count }
  *
  * Deploiement (UNE SEULE FOIS) :
  *   1. Ouvrir https://script.google.com/
  *   2. New project, coller ce fichier dans Code.gs, sauvegarder
- *   3. Deploy > New deployment > type "Web app"
+ *   3. Project Settings (engrenage) > Script Properties > Add property
+ *      Key : SECRET    Value : <token aleatoire long, ex genere par
+ *      `python3 -c "import secrets; print(secrets.token_urlsafe(32))"`>
+ *   4. Deploy > New deployment > type "Web app"
  *      - Execute as : "Me"
- *      - Who has access : "Only myself"
- *   4. Copier l'URL et la coller dans .env  : APPS_SCRIPT_DRAFT_URL=...
- *   5. Autoriser les scopes Gmail quand demande
+ *      - Who has access : "Anyone"  (necessite pour POST depuis Python ;
+ *        le secret partage protege l'endpoint)
+ *   5. Copier l'URL et coller dans .env :
+ *        APPS_SCRIPT_DRAFT_URL=...
+ *        APPS_SCRIPT_SECRET=<meme valeur que dans Script Properties>
+ *   6. Autoriser les scopes Gmail quand demande
  */
 
 function doPost(e) {
@@ -28,6 +34,15 @@ function doPost(e) {
       payload = JSON.parse(e.postData.contents);
     } catch (parseErr) {
       return json_({ ok: false, error: 'Invalid JSON: ' + String(parseErr) });
+    }
+
+    // Validation : secret partage. Stocke dans Script Properties (jamais dans le code).
+    var expectedSecret = PropertiesService.getScriptProperties().getProperty('SECRET');
+    if (!expectedSecret) {
+      return json_({ ok: false, error: 'Server misconfigured: SECRET not set in Script Properties' });
+    }
+    if (!payload.secret || payload.secret !== expectedSecret) {
+      return json_({ ok: false, error: 'Unauthorized: invalid or missing secret' });
     }
 
     // Validation : champs obligatoires
@@ -102,9 +117,11 @@ function json_(obj) {
  */
 function testCreateDraft() {
   const fakePdf = Utilities.base64Encode('dummy pdf content');
+  const secret = PropertiesService.getScriptProperties().getProperty('SECRET');
   const result = doPost({
     postData: {
       contents: JSON.stringify({
+        secret: secret,
         to: Session.getActiveUser().getEmail(),
         subject: 'Test draft Apps Script',
         body: 'Ceci est un test.',

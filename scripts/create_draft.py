@@ -82,7 +82,7 @@ def validate_inputs(to: list, subject: str, attach_paths: list):
         )
 
 
-def build_payload(to, subject, body, attachments, cc=None, bcc=None, html_body=None):
+def build_payload(to, subject, body, attachments, cc=None, bcc=None, html_body=None, secret=None):
     """Construit le dict JSON a envoyer a l'Apps Script."""
     payload = {
         "to": to,
@@ -90,6 +90,8 @@ def build_payload(to, subject, body, attachments, cc=None, bcc=None, html_body=N
         "body": body,
         "attachments": attachments,
     }
+    if secret:
+        payload["secret"] = secret
     if cc:
         payload["cc"] = cc
     if bcc:
@@ -172,13 +174,18 @@ def main():
         print(json.dumps(summary, ensure_ascii=False, indent=2))
         return
 
-    # --- Verification URL ---
+    # --- Verification URL + secret ---
     url = os.environ.get("APPS_SCRIPT_DRAFT_URL")
     if not url:
         sys.exit(
             "ERREUR : APPS_SCRIPT_DRAFT_URL non defini. "
-            "Deployer apps_script/CreateDraft.gs et mettre l'URL dans .env. "
-            "Verifier APPS_SCRIPT_DRAFT_URL dans .env ou les variables d'environnement."
+            "Deployer apps_script/CreateDraft.gs et mettre l'URL dans .env."
+        )
+    secret = os.environ.get("APPS_SCRIPT_SECRET")
+    if not secret:
+        sys.exit(
+            "ERREUR : APPS_SCRIPT_SECRET non defini. "
+            "Le secret doit etre identique dans Script Properties (Apps Script) et dans .env."
         )
 
     # --- Construction du payload ---
@@ -190,6 +197,7 @@ def main():
         cc=args.cc or None,
         bcc=args.bcc or None,
         html_body=html_body,
+        secret=secret,
     )
 
     data = json.dumps(payload).encode("utf-8")
