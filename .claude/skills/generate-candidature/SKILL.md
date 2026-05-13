@@ -52,29 +52,27 @@ Le script :
 
 Le CV est genere **specifiquement pour cette offre** (pas un dump generique).
 
-### 3. Creer le draft Gmail avec pieces jointes
+### 3. Creer le draft Gmail avec pieces jointes (via Apps Script)
 
-Encoder les PDFs en base64 puis appeler `mcp__claude_ai_Gmail__create_draft` :
+**Ne PAS utiliser `mcp__claude_ai_Gmail__create_draft` en inline** : la limite de taille des tool calls corrompt les base64 > ~20KB.
 
-```python
-import base64
-lettre_b64 = base64.b64encode(open(lettre_pdf, "rb").read()).decode("ascii")
-cv_b64 = base64.b64encode(open(cv_pdf, "rb").read()).decode("ascii")
+Utiliser `scripts/create_draft.py` qui POSTe vers l'Apps Script webapp (deploye une fois, cf. `apps_script/README.md`) :
+
+```bash
+python3 scripts/create_draft.py \
+  --to "<email_extrait>" \
+  --subject "Candidature - [Titre du poste] (Ref. XXX) - Francois Pina" \
+  --body "<corps avec accents francais corrects>" \
+  --attach "<chemin lettre.pdf>" \
+  --attach "<chemin cv.pdf>"
 ```
 
-```
-mcp__claude_ai_Gmail__create_draft(
-  to=["<email_extrait>"],
-  subject="Candidature - [Titre du poste] - Francois Pina",
-  body="<corps de la lettre en texte plain depuis le .md>",
-  attachments=[
-    {"filename": "lettre-motivation.pdf", "content": lettre_b64, "mimeType": "application/pdf"},
-    {"filename": "cv-francois-pina.pdf", "content": cv_b64, "mimeType": "application/pdf"}
-  ]
-)
-```
+Le script retourne `{"ok": true, "draft_id": "...", "draft_url": "..."}`.
 
-Pour le `body`, utiliser le contenu Markdown brut de la lettre (lisible en texte).
+**Important** :
+- Garder les accents francais dans le body (e, e, a, c, ...) : copier-coller depuis la lettre MD
+- Subject avec tirets simples (-), JAMAIS d'em-dash
+- L'URL `APPS_SCRIPT_DRAFT_URL` doit etre dans `.env` a la racine du projet
 
 ### 4. Mettre a jour candidatures.json
 
