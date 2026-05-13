@@ -1,9 +1,9 @@
 # François Pina — Profil LinkedIn
 
 **Headline :** Consultant & Formateur IA | MLOps | Freelance | CTO nocodeia+  
-**Localisation :** Toulouse, Occitanie, France  
+**Localisation :** Saint-Germain-en-Laye, Île-de-France, France  
 **LinkedIn :** [linkedin.com/in/francoispina](https://www.linkedin.com/in/francoispina)  
-**Email :** francoispina@free.fr  
+**Email :** francois@deers.fr  
 **Téléphone :** 0679370505  
 **Relations :** 3 107 connexions · 3 529 abonnés
 

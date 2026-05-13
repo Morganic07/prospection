@@ -22,7 +22,7 @@ l'offre a été lue attentivement.
 
 STRUCTURE EXIGÉE (Markdown)
 Bloc en-tête :
-- En haut à droite : "Toulouse, le {date_fr}"
+- En haut à droite : "Saint-Germain-en-Laye, le {date_fr}"
 - En haut à gauche : nom + adresse + téléphone + email du candidat
 - En dessous : nom de l'employeur
 
@@ -83,8 +83,8 @@ STRUCTURE EXIGÉE (Markdown)
 # François Pina
 **[Titre de poste cible, ex: "Architecte IA souveraine | MLOps | Formation"]**
 
-Toulouse, France | Remote / France entière
-0679370505 | francoispina@free.fr | linkedin.com/in/francoispina
+Saint-Germain-en-Laye, Île-de-France | France entière / Remote
+0679370505 | francois@deers.fr | linkedin.com/in/francoispina
 
 ---
 
