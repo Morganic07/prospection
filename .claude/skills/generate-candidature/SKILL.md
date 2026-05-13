@@ -58,24 +58,46 @@ Le CV est genere **specifiquement pour cette offre** (pas un dump generique).
 
 Utiliser `scripts/create_draft.py` qui POSTe vers l'Apps Script webapp (deploye une fois, cf. `apps_script/README.md`) :
 
+**Le body Gmail doit etre COURT** — la lettre est en PJ, ne PAS la dupliquer dans le mail. Template recommande pour FP :
+
+```
+Madame, Monsieur,
+
+Veuillez trouver ci-joint ma candidature au poste de [titre], reference [REF].
+
+Vous trouverez en pieces jointes ma lettre de motivation et mon curriculum vitae.
+
+Je reste a votre disposition pour tout entretien ou complement d'information.
+
+Je vous prie d'agreer, Madame, Monsieur, l'expression de ma consideration distinguee.
+
+Francois Pina
+0679370505
+francoispina@free.fr
+```
+
+**Important** : taper le body avec les accents francais corrects (a, e, e, c, etc.) — pas d'ASCII.
+
 ```bash
 # Dry-run d'abord pour valider sans envoyer (recommande) :
 python3 scripts/create_draft.py --dry-run \
   --to "<email_extrait>" \
-  --subject "Candidature - [Titre du poste] (Ref. XXX) - Francois Pina" \
-  --body "<corps avec accents francais corrects>" \
+  --subject "Candidature - [Titre du poste] (Réf. XXX) - François Pina" \
+  --body "<body court avec accents corrects>" \
   --attach "<chemin lettre.pdf>" \
   --attach "<chemin cv.pdf>"
 
 # Envoi reel + stockage du draft_id dans candidatures.json :
 python3 scripts/create_draft.py \
   --to "<email_extrait>" \
-  --subject "Candidature - [Titre du poste] (Ref. XXX) - Francois Pina" \
-  --body "<corps avec accents francais corrects>" \
+  --subject "Candidature - [Titre du poste] (Réf. XXX) - François Pina" \
+  --body "<body court avec accents corrects>" \
   --attach "<chemin lettre.pdf>" \
   --attach "<chemin cv.pdf>" \
   --save-to-candidature "<url_offre>"
 ```
+
+**Ne JAMAIS utiliser `--body-file` avec la lettre.md** : le corps du mail serait un doublon de la PJ, perçu comme du spam et noyant le message.
 
 Le script retourne `{"ok": true, "draft_id": "...", "draft_url": "..."}`.
 
