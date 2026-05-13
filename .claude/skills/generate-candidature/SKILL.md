@@ -99,6 +99,24 @@ python3 scripts/create_draft.py \
 
 **Ne JAMAIS utiliser `--body-file` avec la lettre.md** : le corps du mail serait un doublon de la PJ, perçu comme du spam et noyant le message.
 
+### Relire avant d'envoyer : pièges fréquents
+
+Apres generation, **relire le contenu MD** avant de creer le draft. Pieges courants d'Opus :
+
+1. **Coordonnees** : verifier que la ville et l'email correspondent a la realite actuelle (le profil LinkedIn peut etre obsolete). Voir [[user-coordonnees]].
+2. **Traduction litterale ML/IA** : les modeles produisent des calques anglais bizarres. Corriger systematiquement :
+   - "modeles de langue" -> **"modeles de langage"** (langage = systeme, langue = idiome)
+   - "modele linguistique" -> "modele de langage"
+   - "agent conversationnel" est OK, mais "chatbot" reste tres employe aussi
+   - "reseau neuronal" -> **"reseau de neurones"** (plus idiomatique)
+   - "apprentissage en profondeur" -> **"apprentissage profond"**
+   - "traitement du langage naturel" est calque litteral de NLP : preferer **"traitement automatique du langage" (TAL)** ou **"traitement automatique des langues"** selon contexte
+   - "fine-tuner" -> garder en anglais ou "ajuster finement"
+   - Si en doute : garder le terme anglais entre guillemets/italique plutot qu'inventer
+3. **Diplomes** : Francois a un titre d'ingenieur (Ecole Centrale Nantes, ESIGELEC) + ISAE-SUPAERO en specialisation. Pas de Master 2 NLP ni de doctorat. Si le poste demande Master 2/doctorat, la lettre doit honnetement positionner le grade ingenieur comme equivalent.
+4. **Annees d'experience** : reverifier les dates (de 1999 a 2026 = 27 ans, pas 25 ni 30).
+5. **Em-dashes residuels** : grep -c "—" lettres/<file>.md doit donner 0.
+
 Le script retourne `{"ok": true, "draft_id": "...", "draft_url": "..."}`.
 
 **Important** :

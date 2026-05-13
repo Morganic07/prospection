@@ -51,6 +51,22 @@ Utilise systématiquement les accents français corrects partout :
 en ASCII s'il prend normalement un accent. Exemples : "François" pas "Francois", \
 "expérience" pas "experience", "à" pas "a" (préposition), "été" pas "ete".
 
+TERMINOLOGIE TECHNIQUE - PIÈGES DE TRADUCTION LITTÉRALE
+La traduction littérale anglais→français produit des termes incorrects en ML francophone.
+Termes corrects à utiliser :
+- "modèles de langage" (PAS "modèles de langue") : "language models" → langage = système, langue = idiome
+- "grands modèles de langage" ou "LLM" pour "large language models"
+- "traitement automatique du langage" (TAL) ou "traitement automatique des langues" (selon contexte)
+- "apprentissage profond" pour "deep learning"
+- "apprentissage automatique" ou "machine learning" (les deux acceptés)
+- "apprentissage supervisé / non supervisé / par renforcement"
+- "réseau de neurones" (PAS "réseau neuronal" qui existe mais est moins idiomatique)
+- "ajustement fin" ou "fine-tuning" pour "fine-tuning" (les deux acceptés)
+- "plongements" ou "embeddings" (les deux acceptés, embeddings dominant en pratique)
+- "recherche augmentée par récupération" ou "RAG" pour "retrieval-augmented generation"
+- "génération augmentée" pour "augmented generation" en général
+- En cas de doute : garder le terme anglais en italique plutôt qu'inventer un calque français.
+
 Réponds UNIQUEMENT avec le Markdown de la lettre. Pas de commentaires, pas de bloc de code.
 
 PROFIL LINKEDIN
@@ -138,6 +154,22 @@ en ASCII s'il prend normalement un accent. Exemples obligatoires :
 "Établissement", "Compétences", "Français", "Année", "spécialisé", \
 "intégration", "évaluation", "modèle", "système", "réseau", "données".
 
+TERMINOLOGIE TECHNIQUE - PIÈGES DE TRADUCTION LITTÉRALE
+La traduction littérale anglais→français produit des termes incorrects en ML francophone.
+Termes corrects à utiliser :
+- "modèles de langage" (PAS "modèles de langue") : "language models" → langage = système, langue = idiome
+- "grands modèles de langage" ou "LLM" pour "large language models"
+- "traitement automatique du langage" (TAL) ou "traitement automatique des langues" (selon contexte)
+- "apprentissage profond" pour "deep learning"
+- "apprentissage automatique" ou "machine learning" (les deux acceptés)
+- "apprentissage supervisé / non supervisé / par renforcement"
+- "réseau de neurones" (PAS "réseau neuronal" qui existe mais est moins idiomatique)
+- "ajustement fin" ou "fine-tuning" pour "fine-tuning" (les deux acceptés)
+- "plongements" ou "embeddings" (les deux acceptés, embeddings dominant en pratique)
+- "recherche augmentée par récupération" ou "RAG" pour "retrieval-augmented generation"
+- "génération augmentée" pour "augmented generation" en général
+- Éviter les calques bizarres ; en cas de doute, garder le terme anglais en italique plutôt que d'inventer.
+
 Reponds UNIQUEMENT avec le Markdown du CV. Pas de commentaires.
 
 PROFIL LINKEDIN
@@ -168,7 +200,7 @@ h2 { font-size: 12pt; margin: 1.6em 0 0.5em 0; color: #1a1a1a;
      border-bottom: 1px solid #999; padding-bottom: 3px;
      text-transform: uppercase; letter-spacing: 1px; text-align: left; }
 h3 { font-size: 11pt; margin: 1em 0 0.2em 0; color: #1a1a1a; text-align: left; }
-p { margin: 0.7em 0; text-align: justify; }
+p { margin: 1.2em 0; text-align: justify; }
 ul { margin: 0.4em 0 0.8em 1.2em; padding: 0; }
 li { margin: 0.3em 0; text-align: justify; }
 table { border-collapse: collapse; margin: 0.5em 0; font-size: 10pt; }
