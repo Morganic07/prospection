@@ -64,6 +64,16 @@ def get_stats() -> dict:
         stats[o["statut"]] = stats.get(o["statut"], 0) + 1
     return stats
 
+def set_draft_id(url: str, draft_id: str):
+    """Stocke gmail_draft_id pour l'offre identifiee par url. Leve ValueError si non trouvee."""
+    data = _load()
+    for o in data:
+        if o["url"] == url:
+            o["gmail_draft_id"] = draft_id
+            _save(data)
+            return
+    raise ValueError(f"URL non trouvée : {url}")
+
 def main():
     parser = argparse.ArgumentParser()
     sub = parser.add_subparsers(dest="cmd")
