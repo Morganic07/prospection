@@ -276,5 +276,17 @@
     "email": null,
     "statut": "a postuler",
     "date_trouvee": "2026-05-14"
+  },
+  {
+    "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/chefcheffe-de-produit-ai-factory-france-reference-2026-2258721/",
+    "titre": "Chef/Cheffe de produit AI Factory France",
+    "employeur": "INRIA - Institut national de recherche en sciences et technologies du numérique",
+    "lieu": "France",
+    "score_keyword": 4,
+    "score_agent": 8,
+    "raison": "Alignement fort : AI Factory France = infrastructure IA souveraine, workpackage Formation directement dans les cordes du candidat (formateur IA actif), et coordination d'équipes d'ingénieurs correspond à son profil CTO. Poste cadre A chez INRIA en IDF, sans contrainte présentiel imposée mentionnée.",
+    "email": null,
+    "statut": "a postuler",
+    "date_trouvee": "2026-05-14"
   }
 ]

@@ -4,7 +4,9 @@ import json, sys, argparse, re, unicodedata
 
 KEYWORDS = {
     "ia_core":    ["ia", "intelligence artificielle", "llm", "mlops",
-                   "machine learning", "deep learning", "nlp", "gen ai", "rag"],
+                   "machine learning", "deep learning", "nlp", "gen ai", "rag",
+                   "ai factory", "ai engineer", "ai scientist", "ai model",
+                   "ai act", "ai ops", "genai"],
     "formation":  ["formateur", "formation", "pedagogie", "acculturation", "academy"],
     "architecture": ["architecte", "architecture", "souverain", "on-premise",
                      "cloud", "devops", "infra"],
