@@ -1,0 +1,67 @@
+#!/usr/bin/env python3
+"""Pass 2 scoring: Claude Sonnet 4.6 critique. Lit une offre JSON depuis stdin, écrit JSON avec score_agent + raison."""
+import json, sys, subprocess, argparse, re
+
+PROMPT_TEMPLATE = """\
+Tu es un recruteur expert. Voici le profil LinkedIn de François Pina \
+et une offre d'emploi dans la fonction publique française.
+
+Évalue la pertinence de cette offre pour ce profil de 0 à 10.
+Sois critique : pénalise si le poste est trop junior/senior, \
+hors domaine principal (IA/MLOps/formation), ou géographiquement \
+incompatible avec le remote.
+
+Réponds UNIQUEMENT avec ce JSON (pas de texte autour) :
+{{"score": N, "raison": "1-2 phrases expliquant le score"}}
+
+PROFIL:
+{profil}
+
+OFFRE:
+Titre: {titre}
+Employeur: {employeur}
+Domaine: {domaine}
+Description: {description}
+"""
+
+def score_offre_with_agent(offre: dict, profil_path: str) -> dict:
+    with open(profil_path, "r", encoding="utf-8") as f:
+        profil = f.read()
+
+    prompt = PROMPT_TEMPLATE.format(
+        profil=profil,
+        titre=offre.get("titre", ""),
+        employeur=offre.get("employeur", ""),
+        domaine=offre.get("domaine", ""),
+        description=offre.get("description", ""),
+    )
+
+    result = subprocess.run(
+        ["claude", "-p", prompt, "--model", "claude-sonnet-4-6"],
+        capture_output=True, text=True, timeout=60
+    )
+
+    if result.returncode != 0:
+        raise RuntimeError(f"claude CLI error: {result.stderr}")
+
+    raw = result.stdout.strip()
+    match = re.search(r'\{.*\}', raw, re.DOTALL)
+    if not match:
+        raise RuntimeError(f"Réponse non-JSON de l'agent: {raw[:200]}")
+
+    data = json.loads(match.group())
+    return {"score_agent": data["score"], "raison": data["raison"]}
+
+def main():
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--profil", default="profil_linkedin.md")
+    args = parser.parse_args()
+
+    raw = sys.stdin.read().strip()
+    offre = json.loads(raw)
+    result = score_offre_with_agent(offre, profil_path=args.profil)
+    offre.update(result)
+    print(json.dumps(offre, ensure_ascii=False))
+
+if __name__ == "__main__":
+    main()
