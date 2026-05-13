@@ -1,0 +1,166 @@
+# Design : Scoring d'offres FP + Tracking des candidatures
+
+**Date :** 2026-05-13  
+**Statut :** Approuvé  
+
+---
+
+## Objectif
+
+Éviter de postuler deux fois à la même offre et prioriser les offres les plus pertinentes par rapport au profil de François (IA, MLOps, formation, architecture souveraine), en intégrant le scoring directement dans le workflow de scraping existant.
+
+---
+
+## Architecture
+
+```
+postuler-gouv/
+├── candidatures.json                          # tracking des candidatures
+├── profil_linkedin.md                         # source de vérité profil
+└── .claude/skills/
+    ├── choisirleservicepublic-search/
+    │   ├── SKILL.md                           # mis à jour : intègre scoring + dedup
+    │   └── scripts/
+    │       └── score.py                       # scoring batch par mots-clés
+    └── tracker-candidatures/
+        └── SKILL.md                           # gestion de candidatures.json
+```
+
+---
+
+## Flux principal
+
+```
+[recherche offres] → scraping page par page (Playwright)
+    → score.py : score chaque offre (0-10) vs mots-clés profil
+    → filtre : écarte les URLs déjà dans candidatures.json
+    → affiche uniquement score ≥ 6, triées par score décroissant
+    → propose : "Ajouter ces X offres à candidatures.json ?"
+
+[gestion candidatures] → tracker-candidatures skill
+    → lister / filtrer par statut
+    → marquer "postulé" / "refusé"
+    → stats de candidature
+```
+
+---
+
+## `candidatures.json` — Structure
+
+```json
+[
+  {
+    "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/...",
+    "titre": "Expert IA ...",
+    "score": 8,
+    "statut": "à postuler",
+    "date_trouvee": "2026-05-13"
+  }
+]
+```
+
+**Statuts possibles :** `à postuler` · `postulé` · `refusé`
+
+Champ `date_postulation` ajouté automatiquement lors du passage au statut `postulé`.
+
+---
+
+## Script `score.py`
+
+### Mots-clés et pondération
+
+```python
+KEYWORDS = {
+    "ia_core":     ["ia", "intelligence artificielle", "llm", "mlops",
+                    "machine learning", "deep learning", "nlp", "gen ai", "rag"],
+    "architecture": ["architecte", "architecture", "souverain", "on-premise",
+                     "cloud", "devops", "infra"],
+    "formation":   ["formateur", "formation", "pédagogie", "acculturation", "academy"],
+    "management":  ["cto", "chef de projet", "responsable", "lead", "directeur", "manager"],
+    "data":        ["data scientist", "data engineer", "données", "analytics"]
+}
+
+WEIGHTS = {
+    "ia_core": 4,
+    "formation": 3,
+    "architecture": 2,
+    "management": 2,
+    "data": 1
+}
+```
+
+### Algorithme
+
+```
+score brut = Σ (poids × nb_occurrences dans titre + domaine)
+score final = min(10, score brut)
+```
+
+### Interface CLI
+
+```bash
+# Entrée : JSON lines sur stdin (une offre par ligne)
+# Sortie : JSON lines sur stdout avec champ "score" ajouté
+python3 score.py --seuil 6 < offres.json
+```
+
+Seuil par défaut : **6/10**. Configurable en argument.  
+Les mots-clés sont hardcodés dans le script (basés sur le profil de François). Pas d'extraction dynamique depuis `profil_linkedin.md` dans ce scope.
+
+---
+
+## Skill `tracker-candidatures`
+
+### Commandes supportées
+
+| Phrase utilisateur | Action |
+|---|---|
+| "montre mes candidatures" | Liste toutes les offres par statut |
+| "marque X comme postulé" | Statut → `postulé` + `date_postulation` = today |
+| "marque X comme refusé" | Statut → `refusé` |
+| "supprime X de la liste" | Retire l'entrée |
+| "combien j'ai postulé ?" | Stats par statut |
+
+### Logique anti-doublon
+
+Vérification par URL avant tout ajout. Si l'URL existe déjà dans `candidatures.json` (peu importe le statut) :
+- Pendant le scraping → ignorée silencieusement
+- Si tentative manuelle → avertissement explicite
+
+---
+
+## Workflow utilisateur typique
+
+```
+1. "Trouve des offres IA catégorie A télétravail"
+   → scraping + scoring automatique
+   → affiche les N offres ≥ 6/10 (doublons exclus)
+
+2. "Ajoute les X meilleures à mes candidatures"
+   → candidatures.json mis à jour
+   → git commit automatique (hook PostToolUse sur Write)
+
+3. "Montre mes candidatures à postuler"
+   → liste triée par score
+
+4. [après avoir postulé]
+   "Marque Expert IA ANSSI comme postulé"
+   → statut + date mis à jour
+```
+
+---
+
+## Mise à jour du skill `choisirleservicepublic-search`
+
+Ajouter dans le SKILL.md :
+1. Appel à `score.py` après chaque page scrapée
+2. Chargement de `candidatures.json` au début pour constituer la liste des URLs à exclure
+3. Format de sortie : tableau avec colonne Score en premier
+
+---
+
+## Ce qui n'est pas dans ce scope
+
+- Génération automatique de lettre de motivation (feature séparée)
+- Scoring LLM fin (réservé aux top 10-15 offres si besoin ultérieur)
+- Interface web de suivi
