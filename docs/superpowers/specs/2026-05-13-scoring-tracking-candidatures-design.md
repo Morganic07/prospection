@@ -75,9 +75,11 @@ Champ `date_postulation` ajouté automatiquement lors du passage au statut `post
 
 ---
 
-## Script `score.py`
+## Scoring en deux passes
 
-### Mots-clés et pondération
+### Passe 1 — Script `score.py` (keyword match, rapide)
+
+Filtre grossier pour écarter les offres manifestement hors sujet avant d'appeler l'agent.
 
 ```python
 KEYWORDS = {
@@ -90,32 +92,58 @@ KEYWORDS = {
     "data":        ["data scientist", "data engineer", "données", "analytics"]
 }
 
-WEIGHTS = {
-    "ia_core": 4,
-    "formation": 3,
-    "architecture": 2,
-    "management": 2,
-    "data": 1
-}
+WEIGHTS = {"ia_core": 4, "formation": 3, "architecture": 2, "management": 2, "data": 1}
 ```
-
-### Algorithme
 
 ```
 score brut = Σ (poids × nb_occurrences dans titre + domaine)
-score final = min(10, score brut)
+score keyword = min(10, score brut)
 ```
 
-### Interface CLI
+**Seuil passe 1 : ≥ 4** (intentionnellement bas pour ne pas éliminer des offres pertinentes avant l'agent)
 
+Interface CLI :
 ```bash
-# Entrée : JSON lines sur stdin (une offre par ligne)
-# Sortie : JSON lines sur stdout avec champ "score" ajouté
-python3 score.py --seuil 6 < offres.json
+# Entrée : JSON lines stdin | Sortie : JSON lines avec "score_keyword"
+python3 score.py --seuil 4 < offres.json
 ```
 
-Seuil par défaut : **6/10**. Configurable en argument.  
-Les mots-clés sont hardcodés dans le script (basés sur le profil de François). Pas d'extraction dynamique depuis `profil_linkedin.md` dans ce scope.
+### Passe 2 — Agent Claude Sonnet 4.6 (scoring critique, décisif)
+
+Pour chaque offre ayant passé le seuil keyword, un agent **Sonnet 4.6** lit `profil_linkedin.md` + les détails de l'offre et donne un score critique. **Ce score a le dernier mot.**
+
+Script `score_agent.py` :
+```bash
+# Entrée : une offre JSON sur stdin
+# Sortie : JSON avec "score_agent" (0-10) et "raison" (1-2 phrases)
+python3 score_agent.py --profil profil_linkedin.md < offre.json
+```
+
+Prompt envoyé à `claude -p ... --model claude-sonnet-4-6` :
+```
+Tu es un recruteur expert. Voici le profil LinkedIn de François Pina
+et une offre d'emploi dans la fonction publique française.
+
+Évalue la pertinence de cette offre pour ce profil de 0 à 10.
+Sois critique : pénalise si le poste est trop junior/senior,
+hors domaine principal (IA/MLOps/formation), ou géographiquement
+incompatible avec le remote.
+
+Réponds UNIQUEMENT avec ce JSON (pas de texte autour) :
+{"score": N, "raison": "1-2 phrases expliquant le score"}
+
+PROFIL:
+{contenu de profil_linkedin.md}
+
+OFFRE:
+Titre: ...
+Employeur: ...
+Domaine: ...
+Description: ...
+```
+
+**Seuil final : score_agent ≥ 6** pour apparaître dans les résultats.  
+Résultats triés par `score_agent` décroissant.
 
 ---
 
