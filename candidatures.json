@@ -6,9 +6,10 @@
     "lieu": "75015 Paris",
     "reference": "DEF_60-00059975",
     "email": "sga-dtpm-recrutement.contact.fct@intradef.gouv.fr",
-    "statut": "candidature prete",
+    "statut": "postulé",
     "date_trouvee": "2026-05-13",
-    "gmail_draft_id": "r4990790713040271595"
+    "gmail_draft_id": "r4990790713040271595",
+    "date_postulation": "2026-05-13"
   },
   {
     "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/chef-de-produits-ia-hf-reference-2026-2181910/",
@@ -31,9 +32,10 @@
     "score_agent": 7,
     "raison": "Fort alignement sur les missions IA/data (acculturation, cas d'usage, transformation numérique) et le profil formation IA de François ; poste cadre A à Paris parfaitement compatible avec sa localisation IDF. Légère réserve : le profil recherché évoque une 'première expérience' en data science qui sous-entend un niveau moins senior que CTO, et le secteur tourisme est éloigné de ses domaines habituels (défense, industrie, PME).",
     "email": null,
-    "statut": "a postuler",
+    "statut": "postulé",
     "date_trouvee": "2026-05-13",
-    "gmail_draft_id": "r-4454230259108076849"
+    "gmail_draft_id": "r-4454230259108076849",
+    "date_postulation": "2026-05-13"
   },
   {
     "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/dtnum-75---sdid-bfn-product-manager--produits-ia-sic-reference-MINT_BS075ACA-119297/",
@@ -44,9 +46,10 @@
     "score_agent": 7,
     "raison": "Excellente correspondance sur le domaine cœur (IA souveraine, architectures LLM, transformation numérique, pédagogie), le niveau cadre senior et la localisation IDF. Le gap principal : le poste exige 4+ ans de PM sur des produits IA/ML et une certification SAFe PMPO — l'expérience IA de François est récente (2024+) et son background est plutôt CTO/architecte/formateur que Product Manager au sens SAFe.",
     "email": null,
-    "statut": "a postuler",
+    "statut": "postulé",
     "date_trouvee": "2026-05-13",
-    "gmail_draft_id": "r3385504200491462491"
+    "gmail_draft_id": "r3385504200491462491",
+    "date_postulation": "2026-05-13"
   },
   {
     "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/specialiste-en-evaluation-de-la-securite-de-l-ia-hf-reference-2026-2274941/",
