@@ -31,15 +31,25 @@ postuler-gouv/
 ## Flux principal
 
 ```
-[recherche offres] → scraping page par page (Playwright)
+[1. recherche offres] → scraping page par page (Playwright)
     → score.py : score chaque offre (0-10) vs mots-clés profil
     → filtre : écarte les URLs déjà dans candidatures.json
     → affiche uniquement score ≥ 6, triées par score décroissant
     → propose : "Ajouter ces X offres à candidatures.json ?"
 
-[gestion candidatures] → tracker-candidatures skill
+[2. génération candidature] → skill generate-candidature
+    → Playwright : lire l'offre complète (URL)
+    → extraire email de contact dans la page
+    → générer lettre de motivation MD (profil_linkedin.md + détails offre)
+    → sauvegarder : lettres/YYYY-MM-DD-<slug-poste>.md
+    → convertir profil_linkedin.md → CV PDF  (pandoc)
+    → convertir lettre → PDF                 (pandoc)
+    → créer draft Gmail avec CV PDF + lettre PDF en pièces jointes
+    → mettre à jour candidatures.json : statut "candidature prête"
+
+[3. gestion candidatures] → skill tracker-candidatures
     → lister / filtrer par statut
-    → marquer "postulé" / "refusé"
+    → marquer "postulé" / "refusé" / "candidature prête"
     → stats de candidature
 ```
 
@@ -159,8 +169,45 @@ Ajouter dans le SKILL.md :
 
 ---
 
+## Skill `generate-candidature`
+
+Invoqué par l'utilisateur sur une offre spécifique (URL ou titre).
+
+### Étapes
+
+1. **Lire l'offre** — Playwright sur l'URL, snapshot pour extraire : description complète, email de contact, employeur, lieu
+2. **Générer la lettre** — Claude lit `profil_linkedin.md` + détails offre, rédige une lettre en MD adaptée au poste et à l'employeur (ton FP, mise en valeur IA/formation/architecture selon le poste)
+3. **Sauvegarder la lettre** — `lettres/YYYY-MM-DD-<slug>.md`
+4. **Convertir en PDF** via pandoc :
+   ```bash
+   pandoc profil_linkedin.md -o cv_francois_pina.pdf
+   pandoc lettres/YYYY-MM-DD-<slug>.md -o lettres/YYYY-MM-DD-<slug>.pdf
+   ```
+5. **Créer le draft Gmail** via `mcp__claude_ai_Gmail__create_draft` avec :
+   - `to` : email extrait de l'offre
+   - `subject` : "Candidature — [Titre du poste] — François Pina"
+   - `body` : corps de la lettre (texte)
+   - pièces jointes : CV PDF + lettre PDF
+6. **Mettre à jour `candidatures.json`** : statut → `"candidature prête"`
+
+### Structure des fichiers générés
+
+```
+postuler-gouv/
+├── lettres/
+│   ├── 2026-05-13-expert-ia-anssi.md
+│   └── 2026-05-13-expert-ia-anssi.pdf
+└── cv_francois_pina.pdf          # regénéré à chaque fois
+```
+
+### Nouveaux statuts dans `candidatures.json`
+
+`à postuler` → `candidature prête` → `postulé` → `refusé`
+
+---
+
 ## Ce qui n'est pas dans ce scope
 
-- Génération automatique de lettre de motivation (feature séparée)
 - Scoring LLM fin (réservé aux top 10-15 offres si besoin ultérieur)
 - Interface web de suivi
+- Relances automatiques
