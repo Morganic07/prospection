@@ -140,28 +140,31 @@ Description: {description}
 # ---------------------------------------------------------------------------
 
 PDF_CSS = """
-@page { size: A4; margin: 2cm 2.2cm; }
+@page { size: A4; margin: 2.5cm 2.5cm; }
 body {
   font-family: "Source Sans Pro", "Helvetica Neue", Helvetica, Arial, sans-serif;
-  font-size: 10.5pt;
-  line-height: 1.45;
+  font-size: 11pt;
+  line-height: 1.7;
   color: #222;
+  text-align: justify;
+  hyphens: auto;
 }
-h1 { font-size: 20pt; margin: 0 0 0.2em 0; color: #1a1a1a; letter-spacing: 0.5px; }
-h2 { font-size: 12pt; margin: 1.2em 0 0.3em 0; color: #1a1a1a;
-     border-bottom: 1px solid #999; padding-bottom: 2px;
-     text-transform: uppercase; letter-spacing: 1px; }
-h3 { font-size: 11pt; margin: 0.8em 0 0.1em 0; color: #1a1a1a; }
-p { margin: 0.3em 0; }
-ul { margin: 0.3em 0 0.5em 1.2em; padding: 0; }
-li { margin: 0.15em 0; }
-table { border-collapse: collapse; margin: 0.4em 0; font-size: 10pt; }
-th, td { padding: 3px 10px 3px 0; text-align: left; }
+h1 { font-size: 20pt; margin: 0 0 0.3em 0; color: #1a1a1a; letter-spacing: 0.5px; text-align: left; }
+h2 { font-size: 12pt; margin: 1.6em 0 0.5em 0; color: #1a1a1a;
+     border-bottom: 1px solid #999; padding-bottom: 3px;
+     text-transform: uppercase; letter-spacing: 1px; text-align: left; }
+h3 { font-size: 11pt; margin: 1em 0 0.2em 0; color: #1a1a1a; text-align: left; }
+p { margin: 0.7em 0; text-align: justify; }
+ul { margin: 0.4em 0 0.8em 1.2em; padding: 0; }
+li { margin: 0.3em 0; text-align: justify; }
+table { border-collapse: collapse; margin: 0.5em 0; font-size: 10pt; }
+th, td { padding: 4px 12px 4px 0; text-align: left; }
 em { color: #555; font-style: italic; }
 strong { color: #000; }
-hr { border: none; border-top: 1px solid #ccc; margin: 0.4em 0; }
+hr { border: none; border-top: 1px solid #ccc; margin: 0.6em 0; }
 code { background: #f0f0f0; padding: 1px 6px; border-radius: 3px;
-       font-family: inherit; font-size: 9.5pt; }
+       font-family: inherit; font-size: 10pt; }
+.lettre-header { text-align: left; }
 """
 
 # ---------------------------------------------------------------------------
