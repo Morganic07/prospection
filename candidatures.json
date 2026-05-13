@@ -200,5 +200,81 @@
     "email": null,
     "statut": "a postuler",
     "date_trouvee": "2026-05-14"
+  },
+  {
+    "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/adjointe-au-coordonnateur-national-pour-l-intelligence-artificielle-micia-0-002-hf-reference-MEF_2026-29496/",
+    "titre": "Adjoint(e) au coordonnateur national pour l'IA MICIA-0-002 H/F (dup)",
+    "employeur": "DGE",
+    "lieu": "Paris (75)",
+    "score_keyword": 4,
+    "score_agent": 8,
+    "raison": "Poste senior A+ à la DGE au cœur de la stratégie nationale IA (France 2030, souveraineté), parfaitement aligné avec le profil CTO/architecte IA souveraine de François. Le rôle 'Chief of Staff' requiert exactement la combinaison pilotage stratégique + expertise IA qu'il incarne ; légère réserve car le poste est davantage coordination politique qu'architecture technique, mais son expérience de management (ArianeGroup, Safran) et sa maîtrise de l'écosystème IA compensent largement.",
+    "email": "Nina.landes@numerique.gouv.fr",
+    "statut": "a postuler",
+    "date_trouvee": "2026-05-14",
+    "gmail_draft_id": "r982068004965307202"
+  },
+  {
+    "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/adjointe-au-coordonnateur-national-pour-l-intelligence-artificielle-micia-0-002-hf-reference-MEF_2026-29497/",
+    "titre": "Adjoint(e) au coordonnateur national pour l'IA MICIA-0-002 H/F",
+    "employeur": "DGE",
+    "lieu": "Paris (75)",
+    "score_keyword": 4,
+    "score_agent": 7,
+    "raison": "Poste cadre A+ directement centré sur la stratégie nationale IA (France2030, AI Factory France), parfaitement aligné avec l'expertise IA souveraine et la coordination d'écosystèmes complexes de François. Légère décote car le rôle est davantage coordination politique/pilotage que technique/MLOps ou formation, qui restent son cœur de métier.",
+    "email": "Nina.landes@numerique.gouv.fr",
+    "statut": "a postuler",
+    "date_trouvee": "2026-05-14",
+    "gmail_draft_id": "r-3617937533116426933"
+  },
+  {
+    "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/expert-en-intelligence-artificielle-reference-DEF_62-00064278/",
+    "titre": "EXPERT EN INTELLIGENCE ARTIFICIELLE",
+    "employeur": "CND Defense",
+    "lieu": "Ille et Vilaine (35)",
+    "score_keyword": 4,
+    "score_agent": 7,
+    "raison": "Correspondance excellente sur le fond : IA générative, deep learning, infrastructure IA souveraine, accompagnement DSI — cœur de métier de François. Poste expert cadre A en défense, niveau cohérent avec son profil CTO. Léger frein géographique : Ille-et-Vilaine (Rennes) n'est ni IDF ni Toulouse, et les postes défense imposent souvent du présentiel ; sans mention de télétravail, la localisation reste un risque non négligeable.",
+    "email": "nicolas.ekicier@intradef.gouv.fr",
+    "statut": "a postuler",
+    "date_trouvee": "2026-05-14",
+    "gmail_draft_id": "r-7363162429979004663"
+  },
+  {
+    "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/chef-fe-de-projet-en-intelligence-artificielle-fh-reference-2025-2029651/",
+    "titre": "Chef-fe de projet en Intelligence Artificielle F/H",
+    "employeur": "Secretariat general - Service du numerique",
+    "lieu": "Paris (75)",
+    "score_keyword": 4,
+    "score_agent": 7,
+    "raison": "Correspondance forte sur le domaine IA et la localisation Paris/IDF (aucune pénalité). Le profil chef de projet MOE avec stratégie IA est cohérent avec le parcours PM certifié PMP et l'expertise IA de François, mais le poste reste un niveau chef de projet cadre A plutôt qu'un rôle de direction technique (CTO/architecte en chef) qui valoriserait mieux ses 20+ ans d'expérience et sa posture actuelle.",
+    "email": null,
+    "statut": "a postuler",
+    "date_trouvee": "2026-05-14"
+  },
+  {
+    "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/ingenieur-de-recherche-intelligence-artificielle-robotique-c-reference-DEF_61-00060275/",
+    "titre": "INGENIEUR DE RECHERCHE INTELLIGENCE ARTIFICIELLE ROBOTIQUE C",
+    "employeur": "AMIAD",
+    "lieu": "Essonne (91)",
+    "score_keyword": 4,
+    "score_agent": 6,
+    "raison": "Bon alignement sur le domaine IA et la localisation (91, IDF), avec une composante infrastructure IA qui correspond aux compétences MLOps/architectures souveraines du candidat. Toutefois le poste est orienté recherche académique (publications, robotique/drones) plutôt que déploiement métier ou management technique, ce qui sous-exploite le profil CTO senior de François.",
+    "email": "amiad-recrutement.contact.fct@intradef.gouv.fr",
+    "statut": "a postuler",
+    "date_trouvee": "2026-05-14",
+    "gmail_draft_id": "r339866615304784401"
+  },
+  {
+    "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/dgddi-dg-si2---architecte-infrastructure-cloud-hf-reference-MEF_2026-28339/",
+    "titre": "DGDDI (DG-SI2) Architecte infrastructure Cloud H/F",
+    "employeur": "Bureau Infrastructures SI2 Douanes",
+    "lieu": "Seine Saint-Denis (93)",
+    "score_keyword": 4,
+    "score_agent": 6,
+    "raison": "Poste cadre A+ en architecture SI avec volet IA et Cloud souverain en Île-de-France — bon alignement sur le profil senior et la localisation. Cependant le cœur du poste est l'infrastructure Cloud/conteneurisation (DevOps/infra) plutôt que MLOps ou formation IA, ce qui dilue la pertinence par rapport aux compétences distinctives de François.",
+    "email": null,
+    "statut": "a postuler",
+    "date_trouvee": "2026-05-14"
   }
 ]
