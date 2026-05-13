@@ -14,35 +14,71 @@ def load_mod():
     spec.loader.exec_module(mod)
     return mod
 
+def _mock_claude(stdout: str):
+    m = MagicMock()
+    m.returncode = 0
+    m.stdout = stdout
+    m.stderr = ""
+    return m
+
 def test_slugify():
     mod = load_mod()
     assert mod.slugify("Expert IA - ANSSI") == "expert-ia-anssi"
     assert mod.slugify("Chef de projet MLOps") == "chef-de-projet-mlops"
+    assert mod.slugify("Architecte Donnees & IA") == "architecte-donnees-ia"
 
-def test_generate_letter_creates_md(tmp_path):
-    mock_result = MagicMock()
-    mock_result.returncode = 0
-    mock_result.stdout = "# Lettre de motivation\n\nCorps de la lettre."
-    mock_result.stderr = ""
+def test_date_fr_format():
+    mod = load_mod()
+    from datetime import date
+    assert mod.date_fr(date(2026, 5, 13)) == "13 mai 2026"
+    assert mod.date_fr(date(2026, 1, 1)) == "1 janvier 2026"
 
-    with patch("subprocess.run", return_value=mock_result):
-        mod = load_mod()
-        offre = {"titre": "Expert IA", "employeur": "ANSSI",
-                 "description": "Poste MLOps", "email": "recrutement@anssi.fr"}
-        md_path = mod.generate_letter_md(
-            offre=offre,
-            profil_path=PROFIL_PATH,
-            output_dir=str(tmp_path),
-            date_str="2026-05-13"
-        )
-        assert Path(md_path).exists()
-        content = Path(md_path).read_text()
-        assert "Lettre" in content
+def test_clean_em_dash():
+    mod = load_mod()
+    assert mod._clean_em_dash("a — b – c") == "a - b - c"
+    assert mod._clean_em_dash("aucun") == "aucun"
+
+def test_generate_letter_strips_em_dash(tmp_path):
+    mod = load_mod()
+    with patch("subprocess.run", return_value=_mock_claude("# Lettre\n\nTexte avec — em-dash et – en-dash.")):
+        offre = {"titre": "Expert IA", "employeur": "ANSSI", "description": "MLOps"}
+        md_path = mod.generate_letter_md(offre, PROFIL_PATH, str(tmp_path), "2026-05-13")
+        content = Path(md_path).read_text(encoding="utf-8")
+        assert "—" not in content
+        assert "–" not in content
+        assert "em-dash" in content
+
+def test_generate_cv_md_creates_file(tmp_path):
+    mod = load_mod()
+    with patch("subprocess.run", return_value=_mock_claude("# Francois Pina\n\n## Experiences\n- A\n- B")):
+        offre = {"titre": "Expert IA", "employeur": "ANSSI", "description": "MLOps"}
+        cv_path = mod.generate_cv_md(offre, PROFIL_PATH, str(tmp_path), "2026-05-13")
+        assert Path(cv_path).exists()
+        assert "cv" in Path(cv_path).name
 
 def test_md_to_pdf_creates_file(tmp_path):
     mod = load_mod()
     md_path = tmp_path / "lettre.md"
-    md_path.write_text("# Test\n\nContenu de test.")
+    md_path.write_text("# Test\n\n## Section\n\nContenu de test.\n\n- puce 1\n- puce 2")
     pdf_path = mod.md_to_pdf(str(md_path), str(tmp_path / "lettre.pdf"))
     assert Path(pdf_path).exists()
-    assert Path(pdf_path).stat().st_size > 100
+    assert Path(pdf_path).stat().st_size > 1000
+
+def test_pdf_to_base64(tmp_path):
+    mod = load_mod()
+    md_path = tmp_path / "x.md"
+    md_path.write_text("# Hi")
+    pdf_path = mod.md_to_pdf(str(md_path), str(tmp_path / "x.pdf"))
+    b64 = mod.pdf_to_base64(pdf_path)
+    assert isinstance(b64, str)
+    assert len(b64) > 100
+
+def test_claude_failure_raises():
+    mod = load_mod()
+    m = MagicMock(); m.returncode = 1; m.stdout = ""; m.stderr = "boom"
+    with patch("subprocess.run", return_value=m):
+        try:
+            mod._call_claude("test")
+            assert False, "should have raised"
+        except RuntimeError as e:
+            assert "boom" in str(e)

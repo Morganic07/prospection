@@ -1,34 +1,178 @@
 #!/usr/bin/env python3
-"""Genere lettre de motivation (Opus 4.7) + PDFs (lettre + CV) via weasyprint."""
-import json, sys, subprocess, argparse, re
+"""Genere lettre de motivation et CV (Opus 4.7), tous deux adaptes a l'offre, puis PDFs via weasyprint."""
+import json, sys, subprocess, argparse, re, base64
 from datetime import date
 from pathlib import Path
 
 import markdown as md_lib
 import weasyprint
 
-PROMPT_TEMPLATE = """\
-Tu es Francois Pina. Genere une lettre de motivation professionnelle en francais \
+# ---------------------------------------------------------------------------
+# Prompt LETTRE - formelle FP, references precises a l'offre, signature complete
+# ---------------------------------------------------------------------------
+
+LETTRE_PROMPT = """\
+Tu es Francois Pina. Genere une lettre de motivation formelle en francais \
 pour le poste ci-dessous, en t'appuyant sur ton profil LinkedIn.
 
-La lettre doit :
-- Etre adressee a l'employeur mentionne
-- Mettre en avant les experiences IA/MLOps/formation les plus pertinentes du profil
-- Etre sobre, directe, sans formule creuse
-- Tenir en une page (400-500 mots)
-- Commencer par "Madame, Monsieur," et finir par une formule de politesse standard
-- N'utiliser AUCUN em dash : remplacer par un tiret simple (-) ou reformuler la phrase
+CONTEXTE
+Tu candidates dans la fonction publique francaise. Les recruteurs FP (DINUM, ANSSI, \
+ministeres, agences) attendent un courrier formel, structure, qui montre que \
+l'offre a ete lue attentivement.
 
-Reponds UNIQUEMENT avec le contenu Markdown de la lettre (pas de commentaires, pas de blocs de code).
+STRUCTURE EXIGEE (Markdown)
+Bloc en-tete :
+- En haut a droite : "Toulouse, le {date_fr}"
+- En haut a gauche : nom + adresse + telephone + email du candidat
+- En dessous : nom de l'employeur
 
-PROFIL LINKEDIN:
+Corps :
+- "Madame, Monsieur,"
+- 1er paragraphe : objet (candidature au poste de [titre exact]) + d'ou tu as vu l'offre
+- 2e paragraphe : ce qui t'attire dans CE poste precisement (cite 1-2 elements de la description, \
+montre que tu l'as lue)
+- 3e paragraphe : 2-3 experiences/competences DU PROFIL qui collent au poste (concret, jamais generique)
+- 4e paragraphe : ce que tu apporterais, posture (architecte / formateur / les deux)
+- Formule de politesse FP : "Je vous prie d'agreer, Madame, Monsieur, l'expression de ma consideration distinguee."
+
+Signature :
+- "Francois Pina" sur une ligne
+
+CONTRAINTES
+- Longueur : 400 a 500 mots, une page max
+- Ton sobre, direct, jamais marketing
+- AUCUN em dash (-) seulement
+- AUCUN emoji, AUCUN superlatif (passionne, dynamique, motive...)
+- Tu peux accepter Paris/IDF en hybride (presentiel partiel ok)
+
+Reponds UNIQUEMENT avec le Markdown de la lettre. Pas de commentaires, pas de bloc de code.
+
+PROFIL LINKEDIN
 {profil}
 
-POSTE:
+OFFRE
+Titre: {titre}
+Employeur: {employeur}
+Lieu: {lieu}
+Description: {description}
+"""
+
+# ---------------------------------------------------------------------------
+# Prompt CV - adapte a l'offre, structure FP propre, hierarchie visuelle
+# ---------------------------------------------------------------------------
+
+CV_PROMPT = """\
+Tu es un specialiste de la redaction de CV pour la fonction publique francaise. \
+A partir du profil LinkedIn ci-dessous et de l'offre cible, redige un CV de Francois Pina \
+en Markdown, propre, structure, **adapte specifiquement a cette offre**.
+
+ADAPTATION A L'OFFRE
+- Reordonne les experiences pour mettre en avant celles qui collent au poste
+- Pour chaque experience pertinente, choisis 2-3 puces qui resonnent avec la description de l'offre
+- Pour les experiences moins pertinentes, condense en une ligne
+- Choisis 8-12 competences qui matchent l'offre (pas toutes)
+
+STRUCTURE EXIGEE (Markdown)
+
+# Francois Pina
+**[Titre de poste cible, ex: "Architecte IA souveraine | MLOps | Formation"]**
+
+Toulouse, France | Remote / France entiere
+0679370505 | francoispina@free.fr | linkedin.com/in/francoispina
+
+---
+
+## Profil
+
+Une seule phrase (max 35 mots) qui te positionne par rapport a l'offre. \
+Concret, factuel, jamais generique.
+
+## Experiences
+
+### [Poste] - [Employeur]
+*[Periode] - [Lieu]*
+
+- Puce 1 (verbe d'action + resultat mesurable si possible)
+- Puce 2
+- Puce 3
+
+(repeter pour chaque experience pertinente, en ordre antichronologique)
+
+## Formation
+
+| Annee | Diplome | Etablissement |
+|-------|---------|---------------|
+| ... | ... | ... |
+
+## Competences
+
+`competence1` `competence2` ... (8-12 max, choisies en fonction de l'offre)
+
+## Langues
+
+Francais (natif), Anglais (professionnel)
+
+## Certifications
+
+- Cert 1 (annee, ecole)
+- Cert 2
+
+CONTRAINTES
+- AUCUN emoji, AUCUN em dash, AUCUN caractere unicode decoratif
+- Markdown standard uniquement
+- Pas de section "A propos" / "About me"
+- Pas de section "Centres d'interet"
+- Si un brevet existe (US 20020041203 A1), le mentionner sous Certifications
+
+Reponds UNIQUEMENT avec le Markdown du CV. Pas de commentaires.
+
+PROFIL LINKEDIN
+{profil}
+
+OFFRE CIBLE
 Titre: {titre}
 Employeur: {employeur}
 Description: {description}
 """
+
+# ---------------------------------------------------------------------------
+# CSS pour rendu PDF propre (lettre + CV)
+# ---------------------------------------------------------------------------
+
+PDF_CSS = """
+@page { size: A4; margin: 2cm 2.2cm; }
+body {
+  font-family: "Source Sans Pro", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  font-size: 10.5pt;
+  line-height: 1.45;
+  color: #222;
+}
+h1 { font-size: 20pt; margin: 0 0 0.2em 0; color: #1a1a1a; letter-spacing: 0.5px; }
+h2 { font-size: 12pt; margin: 1.2em 0 0.3em 0; color: #1a1a1a;
+     border-bottom: 1px solid #999; padding-bottom: 2px;
+     text-transform: uppercase; letter-spacing: 1px; }
+h3 { font-size: 11pt; margin: 0.8em 0 0.1em 0; color: #1a1a1a; }
+p { margin: 0.3em 0; }
+ul { margin: 0.3em 0 0.5em 1.2em; padding: 0; }
+li { margin: 0.15em 0; }
+table { border-collapse: collapse; margin: 0.4em 0; font-size: 10pt; }
+th, td { padding: 3px 10px 3px 0; text-align: left; }
+em { color: #555; font-style: italic; }
+strong { color: #000; }
+hr { border: none; border-top: 1px solid #ccc; margin: 0.4em 0; }
+code { background: #f0f0f0; padding: 1px 6px; border-radius: 3px;
+       font-family: inherit; font-size: 9.5pt; }
+"""
+
+# ---------------------------------------------------------------------------
+# Fonctions
+# ---------------------------------------------------------------------------
+
+MONTHS_FR = ["janvier", "fevrier", "mars", "avril", "mai", "juin",
+             "juillet", "aout", "septembre", "octobre", "novembre", "decembre"]
+
+def date_fr(d: date) -> str:
+    return f"{d.day} {MONTHS_FR[d.month - 1]} {d.year}"
 
 def slugify(text: str) -> str:
     text = text.lower()
@@ -39,46 +183,61 @@ def slugify(text: str) -> str:
     text = re.sub(r'[^a-z0-9]+', '-', text)
     return text.strip('-')
 
-def generate_letter_md(offre: dict, profil_path: str, output_dir: str, date_str: str) -> str:
-    with open(profil_path, "r", encoding="utf-8") as f:
-        profil = f.read()
+def _clean_em_dash(text: str) -> str:
+    return text.replace("—", "-").replace("–", "-")
 
-    prompt = PROMPT_TEMPLATE.format(
+def _call_claude(prompt: str, model: str = "claude-opus-4-7", timeout: int = 180) -> str:
+    result = subprocess.run(
+        ["claude", "-p", prompt, "--model", model],
+        capture_output=True, text=True, timeout=timeout
+    )
+    if result.returncode != 0:
+        raise RuntimeError(f"claude CLI error ({model}): {result.stderr}")
+    return _clean_em_dash(result.stdout.strip())
+
+def generate_letter_md(offre: dict, profil_path: str, output_dir: str, date_str: str) -> str:
+    profil = Path(profil_path).read_text(encoding="utf-8")
+    d = date.fromisoformat(date_str)
+    prompt = LETTRE_PROMPT.format(
+        profil=profil,
+        date_fr=date_fr(d),
+        titre=offre.get("titre", ""),
+        employeur=offre.get("employeur", ""),
+        lieu=offre.get("lieu", ""),
+        description=offre.get("description", ""),
+    )
+    content = _call_claude(prompt)
+    slug = slugify(offre.get("titre", "poste"))
+    out_path = Path(output_dir) / f"{date_str}-{slug}.md"
+    out_path.write_text(content, encoding="utf-8")
+    return str(out_path)
+
+def generate_cv_md(offre: dict, profil_path: str, output_dir: str, date_str: str) -> str:
+    profil = Path(profil_path).read_text(encoding="utf-8")
+    prompt = CV_PROMPT.format(
         profil=profil,
         titre=offre.get("titre", ""),
         employeur=offre.get("employeur", ""),
         description=offre.get("description", ""),
     )
-
-    result = subprocess.run(
-        ["claude", "-p", prompt, "--model", "claude-opus-4-7"],
-        capture_output=True, text=True, timeout=120
-    )
-
-    if result.returncode != 0:
-        raise RuntimeError(f"claude CLI error: {result.stderr}")
-
-    content = result.stdout.strip()
-    # Securite : remplacer les em dashes residuels
-    content = content.replace("—", "-")
-
+    content = _call_claude(prompt)
     slug = slugify(offre.get("titre", "poste"))
-    filename = f"{date_str}-{slug}.md"
-    out_path = Path(output_dir) / filename
+    out_path = Path(output_dir) / f"{date_str}-{slug}-cv.md"
     out_path.write_text(content, encoding="utf-8")
     return str(out_path)
 
 def md_to_pdf(md_path: str, pdf_path: str) -> str:
-    content = Path(md_path).read_text(encoding="utf-8")
-    html = md_lib.markdown(content)
-    styled_html = f"""<!DOCTYPE html>
-<html><head><meta charset="utf-8">
-<style>
-  body {{ font-family: Arial, sans-serif; font-size: 11pt; margin: 2cm; line-height: 1.5; }}
-  h1 {{ font-size: 14pt; }} h2 {{ font-size: 12pt; }}
-</style></head><body>{html}</body></html>"""
-    weasyprint.HTML(string=styled_html).write_pdf(pdf_path)
+    md_content = Path(md_path).read_text(encoding="utf-8")
+    md_content = _clean_em_dash(md_content)
+    html_body = md_lib.markdown(md_content, extensions=["tables"])
+    full_html = f"""<!DOCTYPE html>
+<html><head><meta charset="utf-8"><style>{PDF_CSS}</style></head>
+<body>{html_body}</body></html>"""
+    weasyprint.HTML(string=full_html).write_pdf(pdf_path)
     return pdf_path
+
+def pdf_to_base64(pdf_path: str) -> str:
+    return base64.b64encode(Path(pdf_path).read_bytes()).decode("ascii")
 
 def main():
     parser = argparse.ArgumentParser()
@@ -92,20 +251,24 @@ def main():
     output_dir = Path(args.output_dir)
     output_dir.mkdir(exist_ok=True)
 
-    print("Generation de la lettre via Opus 4.7...")
-    md_path = generate_letter_md(offre, args.profil, str(output_dir), date_str)
-    print(f"Lettre MD : {md_path}")
+    print("Generation de la lettre (Opus 4.7)...", file=sys.stderr)
+    lettre_md = generate_letter_md(offre, args.profil, str(output_dir), date_str)
+    lettre_pdf = lettre_md.replace(".md", ".pdf")
+    md_to_pdf(lettre_md, lettre_pdf)
+    print(f"  Lettre : {lettre_pdf}", file=sys.stderr)
 
-    pdf_path = md_path.replace(".md", ".pdf")
-    md_to_pdf(md_path, pdf_path)
-    print(f"Lettre PDF : {pdf_path}")
+    print("Generation du CV adapte (Opus 4.7)...", file=sys.stderr)
+    cv_md = generate_cv_md(offre, args.profil, str(output_dir), date_str)
+    cv_pdf = cv_md.replace(".md", ".pdf")
+    md_to_pdf(cv_md, cv_pdf)
+    print(f"  CV     : {cv_pdf}", file=sys.stderr)
 
-    # CV depuis profil_linkedin.md
-    cv_pdf = "cv_francois_pina.pdf"
-    md_to_pdf(args.profil, cv_pdf)
-    print(f"CV PDF : {cv_pdf}")
-
-    print(json.dumps({"lettre_md": md_path, "lettre_pdf": pdf_path, "cv_pdf": cv_pdf}))
+    print(json.dumps({
+        "lettre_md": lettre_md,
+        "lettre_pdf": lettre_pdf,
+        "cv_md": cv_md,
+        "cv_pdf": cv_pdf,
+    }, ensure_ascii=False))
 
 if __name__ == "__main__":
     main()

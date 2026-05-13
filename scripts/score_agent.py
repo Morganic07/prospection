@@ -7,9 +7,18 @@ Tu es un recruteur expert. Voici le profil LinkedIn de François Pina \
 et une offre d'emploi dans la fonction publique française.
 
 Évalue la pertinence de cette offre pour ce profil de 0 à 10.
-Sois critique : pénalise si le poste est trop junior/senior, \
-hors domaine principal (IA/MLOps/formation), ou géographiquement \
-incompatible avec le remote.
+
+Critères de notation :
+- Plus : domaine IA / MLOps / formation / architecture souveraine / management technique
+- Plus : poste cadre A ou A+ (le candidat est CTO senior, 20+ ans d'expérience)
+- Moins : poste junior (chargé de mission débutant, alternance, stage)
+- Moins : hors domaine principal (santé, justice, social, éducation primaire/secondaire)
+
+Mobilité du candidat :
+- Basé à Toulouse, accepte le télétravail
+- Accepte aussi Paris / Île-de-France en présentiel partiel (hybride)
+- NE PAS pénaliser une offre parisienne si l'hybride est possible ou non mentionné
+- Pénaliser seulement si présentiel à temps plein imposé hors IDF/Toulouse
 
 Réponds UNIQUEMENT avec ce JSON (pas de texte autour) :
 {{"score": N, "raison": "1-2 phrases expliquant le score"}}
@@ -21,6 +30,7 @@ OFFRE:
 Titre: {titre}
 Employeur: {employeur}
 Domaine: {domaine}
+Lieu: {lieu}
 Description: {description}
 """
 
@@ -33,6 +43,7 @@ def score_offre_with_agent(offre: dict, profil_path: str) -> dict:
         titre=offre.get("titre", ""),
         employeur=offre.get("employeur", ""),
         domaine=offre.get("domaine", ""),
+        lieu=offre.get("lieu", ""),
         description=offre.get("description", ""),
     )
 
