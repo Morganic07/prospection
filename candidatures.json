@@ -288,5 +288,31 @@
     "email": null,
     "statut": "a postuler",
     "date_trouvee": "2026-05-14"
+  },
+  {
+    "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/ingenieure-llmmlops-reference-2025-2023274/",
+    "titre": "Ingenieur.e LLM/MLOps",
+    "employeur": "Secretariat General",
+    "lieu": "Paris (75)",
+    "score_keyword": 8,
+    "score_agent": 9,
+    "raison": "Adéquation quasi-parfaite : LLM on-premise souverain, MLOps, orchestration n8n/Airflow correspondent exactement au profil CTO nocodeia+. Poste cadre A+ au Secrétariat Général à Paris (IDF), compatible avec la localisation du candidat.",
+    "email": "hai-ha.trinh-vu@justice.gouv.fr",
+    "statut": "a postuler",
+    "date_trouvee": "2026-05-14",
+    "gmail_draft_id": "r-1900441669725762125"
+  },
+  {
+    "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/sec-gen--data-scientist-membre-du-projet-d-intelligence-artificielle-generative-du-snum-hf-reference-MEF_2025-26683/",
+    "titre": "Sec Gen Data scientist projet IA generative SNUM",
+    "employeur": "Secretariat general MEF",
+    "lieu": "Paris (75)",
+    "score_keyword": 5,
+    "score_agent": 8,
+    "raison": "Correspondance directe avec l'expertise IA générative, LLM et architecture souveraine du candidat — la mission (choix du LLM, optimisation modèles, architecture technique) est exactement son cœur de métier CTO. Léger bémol sur le titre 'Data Scientist' qui sous-estime le niveau attendu, mais le rôle de task force interdirectionnelle et la conception d'écosystème IA plaident pour un profil senior. Localisation Paris 75 parfaite (IDF).",
+    "email": "vlad.valica@finances.gouv.fr",
+    "statut": "a postuler",
+    "date_trouvee": "2026-05-14",
+    "gmail_draft_id": "r-7720510163834788888"
   }
 ]
