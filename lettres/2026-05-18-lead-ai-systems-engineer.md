@@ -1,0 +1,9 @@
+L'idée d'un poste centré sur une véritable vision système, et pas seulement sur des prompts, correspond exactement à la manière dont j'aborde l'IA : concevoir des architectures exploitables à grande échelle plutôt que des démonstrations isolées.
+
+Comme CTO de nocodeia+, je conçois et déploie des architectures IA sur trois scénarios distincts : SaaS clé en main, self-hosted conforme RGPD, et serving de LLM on-premise sous contraintes NIS2 et ISO 27001. Pour réduire les délais de mise en production, j'orchestre des agents spécialisés dans des workflows agiles, ce qui impose de raisonner systèmes de bout en bout : de l'infrastructure souveraine à l'usage métier final. Avant l'IA, j'ai piloté chez ArianeGroup la commodity Flight Control du programme Ariane 6 - des sous-systèmes de propulsion critiques livrés en build-to-spec - en manageant une équipe de dix personnes dans un contexte de restructuration et de réduction des coûts. J'ai également conduit chez Safran le rapatriement complet d'une activité de développement logiciel de Lisbonne vers Paris, transfert de processus, de connaissances et de données inclus.
+
+Ce que j'apporte à une équipe : la capacité à construire autant qu'à challenger. J'assume la posture d'architecte quand il faut trancher des choix techniques structurants, celle de lead quand il faut cadrer une trajectoire, et celle de formateur quand l'enjeu est que l'équipe s'approprie réellement ce qu'elle déploie. Les valeurs que vous citez, excellence, bienveillance, humilité, recoupent ma conviction de fond : une technologie n'a de valeur que si les gens savent s'en servir.
+
+Construire les prochaines étapes d'une deeptech ambitieuse, dans l'écosystème Station F et SCAI, est précisément le type de défi que je recherche. Je reste disponible pour en échanger de vive voix.
+
+François Pina
