@@ -82,6 +82,47 @@ Quand le canal est **Bouton « Postuler » natif CSP** : le depot du formulaire 
 5. **Clic final « Envoyer ma candidature » laisse a l'utilisateur** (action irreversible). A sa confirmation : `update-status <url> "postulé"`.
 6. Session CSP persistante : les offres natives suivantes ne redemandent pas FranceConnect (sauf expiration).
 
+## Source WTTJ (secteur privé)
+
+Découverte via le skill [[welcometothejungle-search]]. Pipeline :
+
+1. Découverte WTTJ → lignes JSON `source=wttj, secteur=prive`.
+2. Dédoublonnage vs `candidatures.json` (par URL).
+3. Pass 1 : `python3 scripts/score.py --seuil 4 --secteur prive`
+4. Description complète via Playwright (cf. welcometothejungle-search).
+5. Pass 2 : `python3 scripts/score_agent.py --secteur prive`
+6. Tri, présentation, STOP (sélection utilisateur).
+7. Génération : `python3 scripts/generate_letter.py --registre prive '<offre_json>'`
+8. Dépôt handoff WTTJ (ci-dessous).
+9. Tracker : statut + `source=wttj`, `secteur=prive`.
+
+### Dépôt handoff WTTJ
+
+1. `browser_navigate` vers l'offre → bouton « Postuler ».
+2. **Login = handoff manuel.** Non connecté → redirection `/authenticate/signin`.
+   L'utilisateur se connecte lui-même, confirme « connecté ». Cookies
+   persistants : 1 seul login par session (cf. [[feedback-franceconnect-handoff]]
+   pour la philosophie handoff).
+3. Re-navigation vers l'offre, clic « Postuler » (actif) → modale.
+4. Remplissage via `[data-testid="apply-form-field-*"]` :
+   `firstname/lastname/email` pré-remplis (laisser tels quels), `phone`,
+   `subtitle` (poste actuel), `cover_letter` (texte de la lettre `.md`),
+   upload CV via le bouton « Importer un fichier » → `browser_file_upload`.
+5. Cocher « Utiliser uniquement pour cette candidature » si présente ; laisser
+   le consentement RGPD à l'utilisateur (cf. [[feedback-ats-use-once-checkbox]]).
+6. **Questions de présélection :**
+   - Factuelles (salaire, disponibilité, préavis, mobilité, télétravail,
+     autorisation de travail, langues) : `python3 -c "import sys;
+     sys.path.insert(0,'scripts'); import candidature_prefs as c;
+     print(c.get_fact('<cle>'))"`. Si `MissingFactError` : signaler la
+     question précise à l'utilisateur, NE PAS inventer.
+   - Libres/motivationnelles : rédiger depuis `profil_linkedin.md` + l'offre,
+     cohérent avec la lettre ; l'utilisateur relit avant envoi.
+7. **Clic « J'envoie ma candidature ! » par l'utilisateur** (irréversible).
+   À confirmation : `update-status <url> "postulé"`.
+
+Canal : **toujours** handoff WTTJ pour `source=wttj` (jamais d'email / draft Gmail).
+
 ## Pieges connus a eviter
 
 1. **Heredoc Bash quote** : ne PAS utiliser `<<'EOF'` / `<<'PYEOF'`. Ecrire le code Python dans un `.py` temporaire et l'executer (cf. [[feedback-no-quoted-heredoc]]).
