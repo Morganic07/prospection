@@ -37,3 +37,23 @@ def test_score_max_10():
     offres = [{"titre": "IA LLM MLOps architecte intelligence artificielle formateur NLP", "domaine": "IA deep learning gen ai", "url": "https://example.com/6"}]
     res = run_score(offres, seuil=0)
     assert res[0]["score_keyword"] <= 10
+
+def run_score_secteur(offres, seuil, secteur):
+    inp = "\n".join(json.dumps(o) for o in offres)
+    result = subprocess.run(
+        [sys.executable, "scripts/score.py", "--seuil", str(seuil), "--secteur", secteur],
+        input=inp, capture_output=True, text=True,
+        cwd="/home/francoispina/git_projects/postuler-gouv"
+    )
+    assert result.returncode == 0, result.stderr
+    return [json.loads(l) for l in result.stdout.strip().split("\n") if l]
+
+def test_secteur_prive_capte_termes_tech():
+    offres = [{"titre": "Senior Platform Engineer Kubernetes", "domaine": "Tech", "url": "https://wttj/p1"}]
+    res = run_score_secteur(offres, seuil=0, secteur="prive")
+    assert res[0]["score_keyword"] >= 4
+
+def test_secteur_public_inchange():
+    offres = [{"titre": "Expert IA MLOps", "domaine": "Intelligence artificielle", "url": "https://csp/p2"}]
+    res = run_score_secteur(offres, seuil=0, secteur="public")
+    assert res[0]["score_keyword"] >= 6

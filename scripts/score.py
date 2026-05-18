@@ -16,22 +16,37 @@ KEYWORDS = {
 
 WEIGHTS = {"ia_core": 4, "formation": 3, "architecture": 2, "management": 2, "data": 1}
 
+KEYWORDS_PRIVE = {
+    "ia_core":    KEYWORDS["ia_core"] + ["data scientist", "data engineer",
+                  "ml engineer", "computer vision", "generative ai", "agentic"],
+    "tech":       ["software engineer", "platform engineer", "backend", "devops",
+                   "kubernetes", "sre", "staff engineer", "principal engineer"],
+    "architecture": KEYWORDS["architecture"],
+    "management": KEYWORDS["management"] + ["head of", "vp engineering", "engineering manager"],
+    "data":       KEYWORDS["data"],
+}
+
+WEIGHTS_PRIVE = {"ia_core": 4, "tech": 3, "architecture": 2, "management": 2, "data": 1}
+
 def _strip_accents(text: str) -> str:
     nfkd = unicodedata.normalize("NFKD", text)
     return "".join(c for c in nfkd if not unicodedata.combining(c))
 
-def score_offre(offre: dict) -> int:
+def score_offre(offre: dict, secteur: str = "public") -> int:
     raw = (offre.get("titre", "") + " " + offre.get("domaine", "")).lower()
     text = _strip_accents(raw)
+    kw_map = KEYWORDS_PRIVE if secteur == "prive" else KEYWORDS
+    w_map = WEIGHTS_PRIVE if secteur == "prive" else WEIGHTS
     total = 0
-    for cat, kws in KEYWORDS.items():
+    for cat, kws in kw_map.items():
         hits = sum(1 for kw in kws if re.search(r'\b' + re.escape(_strip_accents(kw)) + r'\b', text))
-        total += WEIGHTS[cat] * hits
+        total += w_map[cat] * hits
     return min(10, total)
 
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--seuil", type=int, default=4)
+    parser.add_argument("--secteur", choices=["public", "prive"], default="public")
     args = parser.parse_args()
 
     for line in sys.stdin:
@@ -39,7 +54,7 @@ def main():
         if not line:
             continue
         offre = json.loads(line)
-        s = score_offre(offre)
+        s = score_offre(offre, secteur=args.secteur)
         if s >= args.seuil:
             offre["score_keyword"] = s
             print(json.dumps(offre, ensure_ascii=False))
