@@ -1,0 +1,9 @@
+La création de votre pôle d'expertise IA correspond exactement à ce que je construis depuis deux ans : structurer une offre IA de zéro, du catalogue de services jusqu'au delivery, plutôt que d'empiler des preuves de concept sans suite.
+
+Comme CTO de nocodeia+, j'ai bâti un catalogue d'offres IA articulé sur trois scénarios (SaaS clé en main, self-hosted RGPD, serving LLM on-premise NIS2/ISO 27001), avec le modèle économique et la feuille de route associés. J'ai qualifié les besoins clients, rédigé les propositions techniques et financières et piloté les déploiements jusqu'à la mise en production. Côté management, chez ArianeGroup, j'ai dirigé une organisation de 10 personnes sur le programme Ariane 6 dans un contexte de restructuration, en menant un effort de réduction des coûts et de rationalisation du panel fournisseurs. En parallèle, comme formateur IA freelance, je conçois et anime des formations pour des comités de direction (ORPI, Cronite Group), de l'analyse de besoin au suivi post-formation.
+
+Ce que j'apporte à l'équipe se joue sur deux postures complémentaires : architecte quand il faut cadrer une mission IA/GenAI complexe et orienter des équipes Data/IT, formateur et lead quand il faut faire monter en compétence des consultants et les fidéliser. J'ai l'habitude de tenir à la fois le P&L d'une activité, la qualité des livrables et le développement commercial, sans jamais déléguer la compréhension technique du sujet.
+
+Je serais disponible pour échanger sur la trajectoire que vous donnez à cette practice et la manière dont je peux contribuer à la structurer. Je reste à votre disposition pour un premier entretien.
+
+François Pina

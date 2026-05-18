@@ -370,5 +370,53 @@
     "date_trouvee": "2026-05-18",
     "source": "wttj",
     "secteur": "prive"
+  },
+  {
+    "url": "https://www.linkedin.com/jobs/view/4401455138",
+    "titre": "Practice Manager AI / Responsable d’Offre IA (H/F)",
+    "employeur": "Extia",
+    "domaine": "Head of AI",
+    "lieu": "Paris, Île-de-France, France",
+    "source": "linkedin",
+    "secteur": "prive",
+    "description": "Dans le cadre de la création et du développement stratégique de notre pôle d'expertise en Intelligence Artificielle, EXTIA recherche son/sa futur(e) Practice Manager/Leader IA. Véritable chef d'orchestre et intrapreneur, vous portez la vision stratégique de la practice tout en intervenant sur le conseil, le pilotage de projets complexes et le développement commercial. Piliers: BUILD/Stratégie & Développement de l'Offre (catalogue de services IA/GenAI, modèle économique, roadmap, animation practice, veille). BUSINESS/Développement Commercial & Avant-Vente (qualifier besoins clients, propositions techniques et financières, soutenances, P&L du pôle, KPI). OPERATIONS/Pilotage de Projets & Delivery (piloter missions IA/GenAI, orienter équipes Data/IT, audit/conseil/cadrage en forfaits, qualité livrables). PEOPLE/Management & Leadership RH (recruter, encadrer, fidéliser une équipe de consultants experts IA, gestion des carrières). CDI basé à Sèvres, télétravail possible.",
+    "score_agent": 8,
+    "raison": "Rôle de Practice Manager IA dans une ESN IDF très cohérent avec le profil CTO/architecte IA de François : expertise GenAI/MLOps, leadership, formation et développement commercial déjà démontrés. Légère réserve sur le volet P&L et recrutement intensif en contexte grand groupe ESN, éloigné de la posture freelance/fondateur actuelle.",
+    "statut": "candidature prête",
+    "date_trouvee": "2026-05-18",
+    "lettre_pdf": "lettres/2026-05-18-practice-manager-ai-responsable-d-offre-ia-h-f.pdf",
+    "cv_pdf": "lettres/2026-05-18-practice-manager-ai-responsable-d-offre-ia-h-f-cv.pdf"
+  },
+  {
+    "url": "https://www.linkedin.com/jobs/view/4403466172",
+    "titre": "Lead AI Engineer F/H",
+    "employeur": "ABSYS CYBORG",
+    "domaine": "Staff Machine Learning Engineer",
+    "lieu": "Toulouse, Occitanie, France",
+    "source": "linkedin",
+    "secteur": "prive",
+    "description": "Filiale Flowwa: applications SaaS de dématérialisation et connecteurs. Recrute Lead AI Engineer F/H, référent(e) Intelligence Artificielle de Flowwa, au cœur des enjeux produit, technologiques et stratégiques. Vision & stratégie IA (particulièrement IA générative): comment l'IA crée de la valeur dans nos produits et usages internes. Expertise & choix technologiques: orienter les décisions structurantes (LLM, architectures, frameworks), arbitrer build vs marché. Intégration produit avec Produit et R&D. Diffusion de la culture IA, montée en compétence. Écosystème & innovation (agents, copilotes, automatisation avancée). Représentation externe. Profil: expérience solide IA/data/LLM, hauteur de vue orientée impact, maîtrise architectures et outils IA, vulgarisation, leadership transverse. Référent IA en environnement SaaS un plus. Télétravail possible.",
+    "score_agent": 7,
+    "raison": "Excellent alignement domaine (IA générative, LLM, architectures, SaaS) et séniorité (rôle Lead/référent stratégique cohérent avec profil CTO). Légère réserve sur la localisation Toulouse : le télétravail est « possible » mais non garanti full remote, ce qui peut impliquer des déplacements réguliers hors IDF.",
+    "statut": "candidature prête",
+    "date_trouvee": "2026-05-18",
+    "lettre_pdf": "lettres/2026-05-18-lead-ai-engineer-f-h.pdf",
+    "cv_pdf": "lettres/2026-05-18-lead-ai-engineer-f-h-cv.pdf"
+  },
+  {
+    "url": "https://www.linkedin.com/jobs/view/4410076428",
+    "titre": "Staff AI Engineer",
+    "employeur": "BAO",
+    "domaine": "Staff Machine Learning Engineer",
+    "lieu": "Paris, Île-de-France, France",
+    "source": "linkedin",
+    "secteur": "prive",
+    "description": "Scale-up tech en forte croissance, produit utilisé par des centaines de milliers de développeurs dans le monde, levée de fonds significative récente, IA en focus stratégique majeur. Historiquement modèles ML propriétaires (détection/classification à grande échelle), évolution vers une architecture LLM-first / agentique. Rôle sur des défis IA stratégiques multi-couches: AI Product (classification, enrichissement, priorisation, features LLM); Agentic Systems (workflows multi-étapes, tool calling, orchestration, automatisation); AI Platform (model routing, batching/caching, optimisation coût/latence, infra); Evaluation & Reliability (benchmarks, monitoring, feedback loops); Technical Leadership (définir stratégie IA, décisions techniques, partenariat product & engineering leadership). Profil: forte expérience LLM en production, fondamentaux software, plateforme/infra un plus, workflows agentiques très valorisés, rester hands-on tout en opérant au niveau stratégique. Paris (hybride), jusqu'à 180k€ + equity.",
+    "score_agent": 8,
+    "raison": "Alignement fort sur le domaine (LLM, agentique, platform/infra, technical leadership) et la séniorité Staff/strategic avec un profil CTO 20+ ans en IA souveraine et MLOps. Léger écart potentiel : le rôle attend un ingénieur très hands-on LLM en production, alors que le profil récent de François est davantage orienté architecture/conseil/formation ; Paris hybride ne pose aucun problème.",
+    "statut": "candidature prête",
+    "date_trouvee": "2026-05-18",
+    "lettre_pdf": "lettres/2026-05-18-staff-ai-engineer.pdf",
+    "cv_pdf": "lettres/2026-05-18-staff-ai-engineer-cv.pdf"
   }
 ]

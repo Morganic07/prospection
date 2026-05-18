@@ -1,0 +1,9 @@
+Votre passage d'une architecture historiquement fondée sur des modèles ML propriétaires vers une approche LLM-first et agentique correspond exactement au type de transition que je conduis aujourd'hui, et la perspective de le faire à l'échelle d'un produit utilisé par des centaines de milliers de développeurs est ce qui m'intéresse dans ce poste.
+
+Comme CTO de nocodeia+, je conçois et déploie des architectures IA sur trois scénarios distincts, dont le serving de grands modèles de langage on-premise sous contraintes NIS2 et ISO 27001. Ce travail couvre directement plusieurs des couches de votre rôle : optimisation coût/latence, choix d'infrastructure de serving, et conformité réglementaire des déploiements. J'orchestre également des agents spécialisés en workflows multi-étapes pour comprimer les délais de mise en production, ce qui recoupe vos enjeux d'agentic systems : tool calling, orchestration, automatisation de bout en bout. Mon parcours d'ingénieur, de l'embarqué critique chez Thales et Safran au pilotage de la commodity Flight Control d'Ariane 6, m'a donné les fondamentaux software et l'exigence de fiabilité que demande une plateforme IA en production : benchmarks, monitoring, boucles de retour.
+
+Ce que j'apporte à une équipe, c'est une double posture. Architecte quand il faut trancher des décisions techniques structurantes - model routing, batching, caching - et arbitrer entre coût, latence et qualité. Lead et formateur quand il faut transmettre : j'ai conçu et animé des formations IA pour des équipes métier et des Comex, et managé une organisation de dix personnes en contexte de restructuration. Je reste hands-on sur le code tout en opérant au niveau stratégique, ce qui est précisément l'équilibre que décrit votre offre.
+
+Je serais disponible pour échanger sur vos priorités IA et la façon dont je peux contribuer à les concrétiser.
+
+François Pina
