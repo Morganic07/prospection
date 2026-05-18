@@ -93,6 +93,7 @@ Quand le canal est **Bouton « Postuler » natif CSP** : le depot du formulaire 
 7. **Terminologie ML francaise** : cf. [[feedback-terminologie-fr-ml]]. "modeles de langage" (pas "de langue"), etc.
 8. **Identifiants FranceConnect / impots.gouv.fr** : jamais dans `.env`, jamais manipules. Auth = handoff manuel, clic d'envoi final par l'utilisateur (cf. [[feedback-franceconnect-handoff]]).
 9. **Statut tracker accentue** : la valeur fonctionnelle est `"postulé"` / `"refusé"` (accents) — `update-status` ajoute `date_postulation` sur `"postulé"` exactement.
+10. **Case de portee ATS externe** : cocher « Utiliser uniquement pour cette candidature » (ou equivalent) si presente ; ne PAS cocher a sa place le consentement RGPD obligatoire (cf. [[feedback-ats-use-once-checkbox]]).
 
 ## Couts / latences indicatifs
 
