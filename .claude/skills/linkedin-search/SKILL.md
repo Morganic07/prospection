@@ -159,3 +159,11 @@ Jamais d'email ni candidature auto. Jobs → pipeline privé (cf.
 [[lancer-recherche-fp]]). Posts → tri manuel + contact handoff (message
 LinkedIn au posteur ou lien externe ; cf. [[feedback-franceconnect-handoff]],
 jamais d'identifiants ni de draft Gmail).
+
+## Auto-test du contrat (à lancer après un dry-run)
+
+```bash
+head -1 <(<lignes émises>) | python3 scripts/score.py --seuil 0 --secteur prive
+```
+Doit ressortir la ligne avec `score_keyword` ajouté. Sinon, le contrat JSON
+est cassé : corriger l'extraction avant d'élargir.
