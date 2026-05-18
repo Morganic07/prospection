@@ -10,14 +10,18 @@ Quand l'invitation est **acceptée**, envoyer le message d'approche long ci-dess
 ## Thomas Filly — recruteur IA freelance (Data/ML/GenAI, RPO)
 - provider_id : `ACoAAB_yV34B-3pzu3UyOJusLgttZeKNoHhnrgI`
 - invitation_id : `7462232660522876928` · envoyée 2026-05-18
-- chat_id : `O3dvNqUlWxG-DQULDi2SLg` · **statut : CONNECTÉ — message d'approche envoyé 2026-05-18 (message_id `3FmAoCavW7i-v5lsN475bQ`), en attente de sa réponse**
+- chat_id : `O3dvNqUlWxG-DQULDi2SLg` · **statut : REFUSÉ / CLOS (2026-05-18)**
 - Post source : https://www.linkedin.com/posts/thomas-filly_recrutementia-aitalent-genai-activity-7459881167471808513-Eatj
-- Sa réponse à l'invitation : « Bonsoir François, que puis faire pour vous ? »
 
-**Message d'approche envoyé (2026-05-18) :**
-> Merci Thomas, et bonsoir. Concrètement : je suis CTO IA fractionnel / architecte IA (20 ans d'ingénierie) — infrastructures souveraines, LLM on-premise, MLOps, automatisations métier, avec une obsession du ROI mesurable plutôt que des POC. Double posture build + transmission : je forme aussi les équipes à s'approprier ce qu'elles déploient. Je suis ouvert à des mandats Head of AI / Lead ML / CTO IA, en plein temps ou en fractionnel, IDF + remote. Seriez-vous d'accord pour 15 min afin que je vous présente le profil et qu'on regarde les briefs IA qui passent chez vous en ce moment ?
-
-**Prochaine étape :** attendre sa réponse ; s'il propose un créneau → handoff (François confirme la dispo). S'il pose des questions techniques → y répondre depuis profil_linkedin.md, cohérent avec le positionnement.
+**Issue :** message d'approche envoyé (`3FmAoCavW7i-v5lsN475bQ`). Réponse de
+Thomas : « Pas besoin car pour l'instant je n'ai aucun besoin à ce niveau !
+Je ne cherche que des Data Scientist de lead à manager et en CDI ! Mais je
+vous garde en tête si j'ai un besoin plus à votre niveau ;) ». → Pas de fit
+actuel (il ne place pas de profils CTO/Head of AI ; uniquement Data Scientist
+lead→manager CDI). Clôture polie : « 👍 » envoyé par François. **Lead refusé**,
+mais relation établie — il garde le profil en tête pour un éventuel besoin
+senior futur (relance opportuniste possible dans plusieurs mois, non
+prioritaire).
 
 ---
 
