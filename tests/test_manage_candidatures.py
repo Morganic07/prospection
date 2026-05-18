@@ -65,3 +65,31 @@ def test_stats():
     stats = mod.get_stats()
     assert stats["à postuler"] == 1
     assert stats["postulé"] == 1
+
+def test_add_offre_defaults_source_secteur():
+    p = make_tmp()
+    mod = load_mod(p)
+    mod.add_offre({"url": "https://wttj/x", "titre": "AI Eng", "score": 7,
+                   "statut": "à postuler", "date_trouvee": "2026-05-18"})
+    data = json.loads(p.read_text())
+    assert data[0]["source"] == "csp"
+    assert data[0]["secteur"] == "public"
+
+def test_add_offre_explicit_source_secteur():
+    p = make_tmp()
+    mod = load_mod(p)
+    mod.add_offre({"url": "https://wttj/y", "titre": "AI Eng", "score": 7,
+                   "statut": "à postuler", "date_trouvee": "2026-05-18",
+                   "source": "wttj", "secteur": "prive"})
+    data = json.loads(p.read_text())
+    assert data[0]["source"] == "wttj"
+    assert data[0]["secteur"] == "prive"
+
+def test_list_filtre_par_source():
+    p = make_tmp()
+    mod = load_mod(p)
+    mod.add_offre({"url": "https://csp/a", "titre": "A", "score": 8, "statut": "à postuler", "date_trouvee": "2026-05-18"})
+    mod.add_offre({"url": "https://wttj/b", "titre": "B", "score": 6, "statut": "à postuler", "date_trouvee": "2026-05-18", "source": "wttj"})
+    res = mod.list_offres(source="wttj")
+    assert len(res) == 1
+    assert res[0]["titre"] == "B"

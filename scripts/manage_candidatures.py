@@ -29,6 +29,8 @@ def add_offre(offre: dict) -> bool:
     data = _load()
     if any(o["url"] == offre["url"] for o in data):
         return False
+    offre.setdefault("source", "csp")
+    offre.setdefault("secteur", "public")
     data.append(offre)
     _save(data)
     return True
@@ -45,11 +47,15 @@ def update_statut(url: str, statut: str):
             return
     raise ValueError(f"URL non trouvée : {url}")
 
-def list_offres(statut: str = None) -> list:
-    """Liste toutes les offres, filtrées par statut si fourni."""
+def list_offres(statut: str = None, source: str = None, secteur: str = None) -> list:
+    """Liste toutes les offres, filtrées par statut/source/secteur si fournis."""
     data = _load()
     if statut:
         data = [o for o in data if o["statut"] == statut]
+    if source:
+        data = [o for o in data if o.get("source", "csp") == source]
+    if secteur:
+        data = [o for o in data if o.get("secteur", "public") == secteur]
     return sorted(data, key=lambda o: o.get("score_agent", o.get("score", 0)), reverse=True)
 
 def remove_offre(url: str):
@@ -86,6 +92,8 @@ def main():
 
     p_list = sub.add_parser("list")
     p_list.add_argument("--statut", default=None)
+    p_list.add_argument("--source", default=None)
+    p_list.add_argument("--secteur", default=None)
 
     sub.add_parser("stats")
 
@@ -99,7 +107,7 @@ def main():
         update_statut(args.url, args.statut)
         print("updated")
     elif args.cmd == "list":
-        for o in list_offres(args.statut):
+        for o in list_offres(args.statut, args.source, args.secteur):
             print(json.dumps(o, ensure_ascii=False))
     elif args.cmd == "stats":
         print(json.dumps(get_stats(), ensure_ascii=False))
