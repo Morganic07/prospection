@@ -33,6 +33,19 @@
 - **Domaine** : Beink = **IA générative visuelle / image** (sketch→dessin), pas LLM/NLP pur. Ton point fort = **architecture systèmes IA + MLOps + mise en prod**, transférable ; être transparent sur la profondeur image-gen/diffusion vs systèmes. Valoriser l'angle souveraineté/IP qui colle à leur thèse droit d'auteur.
 - **Seed/petite structure** : pragmatisme, polyvalence, tolérance à l'ambiguïté — le dire explicitement (tu l'as déjà vécu en CTO fractionnel/startup).
 
+## Différenciateur & moat vs modèles de fondation (angle critique — clé)
+**Le risque réel :** Claude/GPT/Gemini/diffusion génèrent déjà une image depuis un croquis → la couche « génération brute » se commoditise. Si Beink = « sketch → jolie image », pas de défense.
+**Pourquoi Beink peut tenir (thèse, à valider) :**
+- **Verticalité industrielle/scientifique** : exactitude technique, normes, fidélité à l'intention ≠ esthétique ; les généralistes hallucinent sur ce registre.
+- **Sécurité juridique / droit d'auteur** : provenance, sortie copyright-clean, auditabilité — douleur B2B/labo que les frontier models n'adressent pas. Leur angle le plus distinctif.
+- **Workflow + human-in-the-loop** : outil de collaboration intégré (langage commun entre experts), pas un générateur one-shot → rétention.
+- **Data moat** : corpus dessins scientifiques/industriels + styles clients + feedback.
+- **Edge fondatrice** : Jeanne = PhD + illustratrice scientifique pro (domaine + métier + réseau).
+
+**Si on te pose « et face à GPT/Claude ? »** → reconnaître la commoditisation de la base, puis : la valeur est dans la **fiabilité verticale + la sécurité IP + le workflow + la donnée propriétaire**, et le rôle d'un Lead AI Systems Engineer est précisément de **construire ce qui n'est pas un appel d'API** (orchestration, garde-fous, éval métier, boucle données). Position d'architecte, pas de wrapper.
+
+**Version « question à poser » (forte, à placer)** : *« Comment vous pensez votre défensibilité à 18-24 mois face aux modèles de fondation qui montent sur la génération visuelle — c'est la verticalité industrielle, la sécurité juridique, la donnée propriétaire, ou la combinaison ? »* → montre que tu penses moat/archi stratégique, pas que tu doutes.
+
 ## Tes questions à poser (signal de séniorité)
 1. **Produit/stade** : où en est le produit (clients payants, pilotes), prochains jalons 6-12 mois ?
 2. **Équipe** : composition actuelle, ce que le Lead AI Systems Engineer débloque, perspective de constituer l'équipe ?
