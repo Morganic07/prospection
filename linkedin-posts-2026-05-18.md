@@ -51,3 +51,11 @@ Post de François Pina lui-même exclu. Score = mot-clé `score.py --secteur pri
 - Post : https://www.linkedin.com/posts/paredo_hiring-deeptech-activity-7462097462871183360-y__r
 - Extrait : BEINK RECRUTE Lead AI Systems Engineer. Deeptech, vision système, transformer idées ambitieuses en systèmes exploitables à grande échelle. Offre: https://lnkd.in/ewfRrRpS Candidatures email team@beink.fr. Station F / SCAI Sorbonne, Paris.
 
+
+## Suivi (2026-05-18)
+
+- **Beink** — Lead AI Systems Engineer → promu flux Jobs, lettre+CV générés, **brouillon Gmail** `team@beink.fr` (draft_id `r7186174866410647511`, envoi final utilisateur). Tracker `candidature prête`.
+- **SmartScan** — CTO Associé/fondateur → **refusé** (amorçage ~6 mois non rémunéré). Tracker `refusé`.
+- **Thomas Filly** — invitation LinkedIn envoyée (id `7462232660522876928`, en attente). Relance préparée dans `relances-linkedin.md`.
+- **Vincent Raynaud** — invitation LinkedIn envoyée (id `7462232710057664512`, en attente). Relance préparée dans `relances-linkedin.md`.
+- Talan Suisse (Head of AI Engineering, Genève) : non traité (à arbitrer — Suisse).
