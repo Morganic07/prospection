@@ -140,12 +140,24 @@ Découverte via le skill [[linkedin-search]]. Pipeline (canal Jobs) :
    le lot continue ; sortie déjà triée). 1 offre isolée : `score_agent.py`.
 6. Tri, présentation, STOP (sélection utilisateur).
 7. Génération : `python3 scripts/generate_letter.py --registre prive '<offre_json>'`
-8. Dépôt : handoff (lien LinkedIn / site employeur ; jamais email/draft).
+8. Dépôt selon le **canal réel de l'offre** :
+   - **Email de candidature fourni** (ex. post « candidatures à `x@y.fr` »,
+     ATS qui n'est qu'un mailto) → poursuivre le workflow comme en FP :
+     `scripts/create_draft.py --to <email> --subject … --body <court> --attach
+     lettre.pdf --attach cv.pdf --save-to-candidature <url>` (dry-run d'abord).
+     Le **brouillon Gmail n'est pas envoyé** : l'utilisateur relit et clique
+     « Envoyer » (handoff). Statut reste `candidature prête` + `gmail_draft_id`
+     stocké ; → `postulé` à la confirmation d'envoi.
+   - **Sinon** (Easy Apply LinkedIn, ATS web, formulaire) → handoff dépôt
+     (lien LinkedIn / site employeur), pas de draft.
+   « Jamais d'email » ne vaut que faute de canal email — un email de
+   candidature explicite **doit** être exploité via brouillon Gmail.
 9. Tracker : statut + `source=linkedin`, `secteur=prive`.
 
 Canal **Posts** : hors pipeline automatisé. `linkedin-search` produit
-`linkedin-posts-AAAA-MM-JJ.md` à trier manuellement (dépôt handoff,
-jamais email). Promotion manuelle possible vers le canal Jobs.
+`linkedin-posts-AAAA-MM-JJ.md` à trier manuellement. Promotion manuelle vers
+le canal Jobs ; si le post fournit un email de candidature, dépôt = brouillon
+Gmail (envoi final utilisateur), sinon handoff message LinkedIn/lien.
 
 ## Pieges connus a eviter
 

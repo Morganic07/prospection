@@ -145,10 +145,17 @@ en query string). Compte Unipile : `J8Wa6cosRSWJwwTpn-RH6Q` (vérifier via
    - `Statut` = selon la règle de l'étape 3.
 
    Trier par score décroissant. `Statut` ∈ {`à vérifier`, `exploitable`}.
-5. **Aucune génération auto.** Dépôt = message LinkedIn au posteur ou lien
-   externe → **handoff utilisateur, jamais email** (cf.
-   [[feedback-franceconnect-handoff]]). Un post portant une vraie URL
-   d'offre externe peut être promu manuellement dans le flux Jobs.
+5. **Aucune génération auto** depuis la table. Promotion **manuelle** d'un
+   post exploitable vers le flux Jobs ([[lancer-recherche-fp]]) → génération
+   lettre+CV puis dépôt **selon le canal réel** :
+   - email de candidature dans le post (ex. `team@x.fr`) → brouillon Gmail
+     `scripts/create_draft.py` (PJ lettre+CV) ; **envoi final par
+     l'utilisateur** (le draft n'est pas envoyé) ;
+   - sinon → handoff message LinkedIn au posteur / lien externe.
+   Handoff = l'utilisateur valide/envoie ; jamais d'identifiants manipulés
+   (cf. [[feedback-franceconnect-handoff]]). « Pas d'email » ne vaut que
+   faute de canal email : un email de candidature explicite **doit** passer
+   par un brouillon Gmail.
 
 ## Pièges connus
 
