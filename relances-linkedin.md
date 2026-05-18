@@ -9,12 +9,15 @@ Quand l'invitation est **acceptée**, envoyer le message d'approche long ci-dess
 
 ## Thomas Filly — recruteur IA freelance (Data/ML/GenAI, RPO)
 - provider_id : `ACoAAB_yV34B-3pzu3UyOJusLgttZeKNoHhnrgI`
-- invitation_id : `7462232660522876928` · envoyée 2026-05-18 · **statut : en attente d'acceptation**
+- invitation_id : `7462232660522876928` · envoyée 2026-05-18
+- chat_id : `O3dvNqUlWxG-DQULDi2SLg` · **statut : CONNECTÉ — message d'approche envoyé 2026-05-18 (message_id `3FmAoCavW7i-v5lsN475bQ`), en attente de sa réponse**
 - Post source : https://www.linkedin.com/posts/thomas-filly_recrutementia-aitalent-genai-activity-7459881167471808513-Eatj
-- Note d'invitation envoyée : « Bonjour Thomas, votre specialisation in-house Data/ML/GenAI me parle. CTO IA fractionnel / architecte IA, IDF+remote. Ravi d'integrer votre vivier. »
+- Sa réponse à l'invitation : « Bonsoir François, que puis faire pour vous ? »
 
-**Message d'approche à envoyer une fois connecté :**
-> Merci pour la connexion Thomas. Pour préciser : CTO IA fractionnel / architecte IA (20 ans d'ingénierie) — infra souveraine, LLM on-premise, MLOps, automatisations métier, avec une obsession ROI mesurable plutôt que POC. Double posture build + transmission (je forme aussi les équipes). Ouvert à des mandats Head of AI / Lead ML / CTO IA, plein temps ou fractionnel, IDF + remote. Seriez-vous d'accord pour 15 min sur les briefs IA que vous voyez passer ?
+**Message d'approche envoyé (2026-05-18) :**
+> Merci Thomas, et bonsoir. Concrètement : je suis CTO IA fractionnel / architecte IA (20 ans d'ingénierie) — infrastructures souveraines, LLM on-premise, MLOps, automatisations métier, avec une obsession du ROI mesurable plutôt que des POC. Double posture build + transmission : je forme aussi les équipes à s'approprier ce qu'elles déploient. Je suis ouvert à des mandats Head of AI / Lead ML / CTO IA, en plein temps ou en fractionnel, IDF + remote. Seriez-vous d'accord pour 15 min afin que je vous présente le profil et qu'on regarde les briefs IA qui passent chez vous en ce moment ?
+
+**Prochaine étape :** attendre sa réponse ; s'il propose un créneau → handoff (François confirme la dispo). S'il pose des questions techniques → y répondre depuis profil_linkedin.md, cohérent avec le positionnement.
 
 ---
 
