@@ -56,3 +56,31 @@ def test_score_agent_json_invalide_leve_exception():
             assert False, "Should have raised"
         except (RuntimeError, json.JSONDecodeError):
             pass
+
+def test_secteur_prive_utilise_prompt_prive(monkeypatch):
+    captured = {}
+    def fake_run(cmd, **kw):
+        captured["prompt"] = cmd[2]
+        return make_mock_run(7, "Bon fit IA privé")
+    import subprocess as sp
+    monkeypatch.setattr(sp, "run", fake_run)
+    mod = load_mod()
+    offre = {"titre": "Head of AI", "employeur": "ScaleUp", "domaine": "IA",
+             "lieu": "Paris", "description": "Lead AI team"}
+    res = mod.score_offre_with_agent(offre, profil_path=PROFIL_PATH, secteur="prive")
+    assert res["score_agent"] == 7
+    assert "fonction publique" not in captured["prompt"].lower()
+    assert "secteur privé" in captured["prompt"].lower()
+
+def test_secteur_public_defaut_prompt_fp(monkeypatch):
+    captured = {}
+    def fake_run(cmd, **kw):
+        captured["prompt"] = cmd[2]
+        return make_mock_run(8, "Bon fit FP")
+    import subprocess as sp
+    monkeypatch.setattr(sp, "run", fake_run)
+    mod = load_mod()
+    offre = {"titre": "Expert IA", "employeur": "ANSSI", "domaine": "IA",
+             "lieu": "Paris", "description": "x"}
+    res = mod.score_offre_with_agent(offre, profil_path=PROFIL_PATH)
+    assert "fonction publique" in captured["prompt"].lower()
