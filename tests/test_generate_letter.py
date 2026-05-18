@@ -82,3 +82,27 @@ def test_claude_failure_raises():
             assert False, "should have raised"
         except RuntimeError as e:
             assert "boom" in str(e)
+
+def _capture_prompt():
+    captured = {}
+    def side(cmd, **kw):
+        captured["prompt"] = cmd[2]
+        return _mock_claude("# Lettre")
+    return captured, side
+
+def test_registre_prive_selectionne_prompt_prive(tmp_path):
+    mod = load_mod()
+    captured, side = _capture_prompt()
+    with patch("subprocess.run", side_effect=side):
+        offre = {"titre": "Head of AI", "employeur": "ScaleUp", "lieu": "Paris", "description": "x"}
+        mod.generate_letter_md(offre, PROFIL_PATH, str(tmp_path), "2026-05-18", registre="prive")
+    assert "secteur privé" in captured["prompt"]
+    assert "fonction publique française" not in captured["prompt"]
+
+def test_registre_public_defaut_prompt_fp(tmp_path):
+    mod = load_mod()
+    captured, side = _capture_prompt()
+    with patch("subprocess.run", side_effect=side):
+        offre = {"titre": "Expert IA", "employeur": "ANSSI", "lieu": "Paris", "description": "x"}
+        mod.generate_letter_md(offre, PROFIL_PATH, str(tmp_path), "2026-05-18")
+    assert "fonction publique française" in captured["prompt"]

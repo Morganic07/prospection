@@ -79,6 +79,52 @@ Lieu: {lieu}
 Description: {description}
 """
 
+LETTRE_PROMPT_PRIVE = """\
+Tu es François Pina. Génère une lettre de motivation en français pour le poste \
+ci-dessous (secteur privé), en t'appuyant sur ton profil LinkedIn.
+
+CONTEXTE
+Tu candidates dans une entreprise privée (scale-up, éditeur, ESN, grand groupe). \
+Le registre est professionnel mais direct, orienté proposition de valeur, sans \
+formalisme administratif.
+
+STRUCTURE EXIGÉE (Markdown)
+- Pas de bloc en-tête postal. Commencer directement par le corps.
+- Accroche : 1 phrase qui dit pourquoi ce poste / cette entreprise t'intéresse \
+(cite 1 élément concret de l'offre)
+- Paragraphe valeur : 2-3 réalisations DU PROFIL qui répondent au besoin (concret, chiffré si possible)
+- Paragraphe apport : ce que tu apportes à l'équipe (posture architecte/lead/formateur)
+- Clôture brève et professionnelle, sans "Madame, Monsieur" ni "considération distinguée"
+- Signature : "François Pina"
+
+CONTRAINTES
+- 250 à 350 mots
+- Ton direct, factuel, jamais marketing, aucun superlatif
+- AUCUN em dash (—) : tiret simple (-) uniquement
+- AUCUN emoji
+
+ACCENTS - CRITIQUE
+Utilise systématiquement les accents français corrects (à â ä é è ê ë î ï ô ö ù û ü ç). \
+Aucun mot accentué écrit en ASCII (« François » pas « Francois »).
+
+TERMINOLOGIE TECHNIQUE
+- "modèles de langage" (PAS "modèles de langue")
+- "grands modèles de langage" ou "LLM"
+- "apprentissage profond" pour "deep learning"
+- En cas de doute : terme anglais en italique plutôt qu'un calque inventé.
+
+Réponds UNIQUEMENT avec le Markdown de la lettre. Pas de commentaires.
+
+PROFIL LINKEDIN
+{profil}
+
+OFFRE
+Titre: {titre}
+Employeur: {employeur}
+Lieu: {lieu}
+Description: {description}
+"""
+
 # ---------------------------------------------------------------------------
 # Prompt CV - adapte a l'offre, structure FP propre, hierarchie visuelle
 # ---------------------------------------------------------------------------
@@ -244,17 +290,27 @@ def _call_claude(prompt: str, model: str = "claude-opus-4-7", timeout: int = 180
         raise RuntimeError(f"claude CLI error ({model}): {result.stderr}")
     return _clean_em_dash(result.stdout.strip())
 
-def generate_letter_md(offre: dict, profil_path: str, output_dir: str, date_str: str) -> str:
+def generate_letter_md(offre: dict, profil_path: str, output_dir: str, date_str: str,
+                       registre: str = "public") -> str:
     profil = Path(profil_path).read_text(encoding="utf-8")
     d = date.fromisoformat(date_str)
-    prompt = LETTRE_PROMPT.format(
-        profil=profil,
-        date_fr=date_fr(d),
-        titre=offre.get("titre", ""),
-        employeur=offre.get("employeur", ""),
-        lieu=offre.get("lieu", ""),
-        description=offre.get("description", ""),
-    )
+    if registre == "prive":
+        prompt = LETTRE_PROMPT_PRIVE.format(
+            profil=profil,
+            titre=offre.get("titre", ""),
+            employeur=offre.get("employeur", ""),
+            lieu=offre.get("lieu", ""),
+            description=offre.get("description", ""),
+        )
+    else:
+        prompt = LETTRE_PROMPT.format(
+            profil=profil,
+            date_fr=date_fr(d),
+            titre=offre.get("titre", ""),
+            employeur=offre.get("employeur", ""),
+            lieu=offre.get("lieu", ""),
+            description=offre.get("description", ""),
+        )
     content = _call_claude(prompt)
     slug = slugify(offre.get("titre", "poste"))
     out_path = Path(output_dir) / f"{date_str}-{slug}.md"
@@ -292,6 +348,7 @@ def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--profil", default="profil_linkedin.md")
     parser.add_argument("--output-dir", default="lettres")
+    parser.add_argument("--registre", choices=["public", "prive"], default="public")
     parser.add_argument("offre_json")
     args = parser.parse_args()
 
@@ -301,7 +358,8 @@ def main():
     output_dir.mkdir(exist_ok=True)
 
     print("Generation de la lettre (Opus 4.7)...", file=sys.stderr)
-    lettre_md = generate_letter_md(offre, args.profil, str(output_dir), date_str)
+    lettre_md = generate_letter_md(offre, args.profil, str(output_dir), date_str,
+                                   registre=args.registre)
     lettre_pdf = lettre_md.replace(".md", ".pdf")
     md_to_pdf(lettre_md, lettre_pdf)
     print(f"  Lettre : {lettre_pdf}", file=sys.stderr)
