@@ -4,3 +4,4 @@ scripts/__pycache__/
 tests/__pycache__/
 venv/
 .scratch/
+candidature_prefs.json
