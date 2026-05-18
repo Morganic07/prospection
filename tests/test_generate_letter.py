@@ -106,3 +106,38 @@ def test_registre_public_defaut_prompt_fp(tmp_path):
         offre = {"titre": "Expert IA", "employeur": "ANSSI", "lieu": "Paris", "description": "x"}
         mod.generate_letter_md(offre, PROFIL_PATH, str(tmp_path), "2026-05-18")
     assert "fonction publique française" in captured["prompt"]
+
+def test_strip_code_fence_markdown_wrapper():
+    mod = load_mod()
+    raw = "```markdown\n# Madame, Monsieur\n\nCorps de lettre.\n```"
+    assert mod._strip_code_fence(raw) == "# Madame, Monsieur\n\nCorps de lettre."
+
+def test_strip_code_fence_variants():
+    mod = load_mod()
+    assert mod._strip_code_fence("```\nTexte\n```") == "Texte"
+    assert mod._strip_code_fence("```md\nA\n\nB\n```") == "A\n\nB"
+    # clôture seule en fin (cas signalé : ``` à la fin du courrier)
+    assert mod._strip_code_fence("Bonjour\n\nCordialement\n```") == "Bonjour\n\nCordialement"
+    # ouverture seule
+    assert mod._strip_code_fence("```markdown\nBonjour") == "Bonjour"
+
+def test_strip_code_fence_noop_sur_lettre_normale():
+    mod = load_mod()
+    txt = "# Objet\n\nMadame, Monsieur,\n\nTexte ``inline`` non concerné.\n\nCordialement"
+    assert mod._strip_code_fence(txt) == txt
+
+def test_call_claude_retire_la_cloture_markdown():
+    mod = load_mod()
+    with patch("subprocess.run", return_value=_mock_claude("```markdown\n# Lettre\n\nCorps.\n```")):
+        out = mod._call_claude("prompt")
+    assert "```" not in out
+    assert out.startswith("# Lettre")
+
+def test_generate_letter_md_sans_cloture(tmp_path):
+    mod = load_mod()
+    with patch("subprocess.run", return_value=_mock_claude("```markdown\n# Lettre\n\nCorps de lettre.\n```")):
+        offre = {"titre": "Lead AI Engineer", "employeur": "Flowwa", "lieu": "Paris", "description": "LLM"}
+        md_path = mod.generate_letter_md(offre, PROFIL_PATH, str(tmp_path), "2026-05-18", registre="prive")
+    content = Path(md_path).read_text(encoding="utf-8")
+    assert "```" not in content
+    assert content.startswith("# Lettre")

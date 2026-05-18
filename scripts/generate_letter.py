@@ -281,6 +281,23 @@ def slugify(text: str) -> str:
 def _clean_em_dash(text: str) -> str:
     return text.replace("—", "-").replace("–", "-")
 
+def _strip_code_fence(text: str) -> str:
+    """Retire une clôture de bloc de code enveloppant la sortie du LLM.
+
+    Le modèle emballe parfois la lettre dans ```` ```markdown ... ``` ````
+    malgré la consigne du prompt. On ne se fie pas au prompt : on neutralise
+    une ligne d'ouverture ``` (avec tag de langue optionnel : markdown, md…)
+    en première ligne et/ou une ligne de fermeture ``` en dernière ligne,
+    indépendamment (le cas signalé incluait un ``` seul en fin de courrier).
+    Sans effet sur une lettre normale (qui ne commence jamais par ```).
+    """
+    lines = text.strip().split("\n")
+    if lines and re.match(r"^```[a-zA-Z0-9_+-]*$", lines[0].strip()):
+        lines = lines[1:]
+    if lines and lines[-1].strip() == "```":
+        lines = lines[:-1]
+    return "\n".join(lines).strip()
+
 def _call_claude(prompt: str, model: str = "claude-opus-4-7", timeout: int = 180) -> str:
     result = subprocess.run(
         ["claude", "-p", prompt, "--model", model],
@@ -288,7 +305,7 @@ def _call_claude(prompt: str, model: str = "claude-opus-4-7", timeout: int = 180
     )
     if result.returncode != 0:
         raise RuntimeError(f"claude CLI error ({model}): {result.stderr}")
-    return _clean_em_dash(result.stdout.strip())
+    return _clean_em_dash(_strip_code_fence(result.stdout.strip()))
 
 def generate_letter_md(offre: dict, profil_path: str, output_dir: str, date_str: str,
                        registre: str = "public") -> str:
