@@ -344,5 +344,31 @@
     "source": "wttj",
     "secteur": "prive",
     "date_postulation": "2026-05-18"
+  },
+  {
+    "url": "https://www.welcometothejungle.com/fr/companies/reddit/jobs/senior-staff-machine-learning-engineer_fr_zj6z56w6",
+    "titre": "Senior Staff ML Engineer (GenAI Platform)",
+    "employeur": "Reddit",
+    "lieu": "Remote/FR (CDI)",
+    "score_keyword": 8,
+    "score_agent": 8,
+    "raison": "LLM Gateway, RAG, agentic, MLOps/LLMOps - coeur de profil. Reserve: intitule ML Engineer = hands-on intense.",
+    "statut": "refusé",
+    "date_trouvee": "2026-05-18",
+    "source": "wttj",
+    "secteur": "prive"
+  },
+  {
+    "url": "https://www.welcometothejungle.com/fr/companies/connectly-ai/jobs/staff-ai-engineer_fr_7aguzsqf",
+    "titre": "Staff AI Engineer",
+    "employeur": "Connectly.ai",
+    "lieu": "Remote/FR (CDI)",
+    "score_keyword": 8,
+    "score_agent": 8,
+    "raison": "Strategie IA + archi systemes IA grande echelle, reporte au CTO, hands-on+lead. Full remote FR.",
+    "statut": "refusé",
+    "date_trouvee": "2026-05-18",
+    "source": "wttj",
+    "secteur": "prive"
   }
 ]
