@@ -90,7 +90,10 @@ Découverte via le skill [[welcometothejungle-search]]. Pipeline :
 2. Dédoublonnage vs `candidatures.json` (par URL).
 3. Pass 1 : `python3 scripts/score.py --seuil 4 --secteur prive`
 4. Description complète via Playwright (cf. welcometothejungle-search).
-5. Pass 2 : `python3 scripts/score_agent.py --secteur prive`
+5. Pass 2 (parallèle) : tableau JSON sur stdin →
+   `python3 scripts/score_agent_batch.py --secteur prive --workers 8`
+   (offre en échec → `score_agent=-1`, lot continu, sortie triée).
+   1 offre isolée : `score_agent.py`.
 6. Tri, présentation, STOP (sélection utilisateur).
 7. Génération : `python3 scripts/generate_letter.py --registre prive '<offre_json>'`
 8. Dépôt handoff WTTJ (ci-dessous).
@@ -131,7 +134,10 @@ Découverte via le skill [[linkedin-search]]. Pipeline (canal Jobs) :
 2. Dédoublonnage vs `candidatures.json` (par URL).
 3. Pass 1 : `python3 scripts/score.py --seuil 4 --secteur prive`
 4. Description complète via `GET /api/v1/linkedin/jobs/{id}` (cf. linkedin-search).
-5. Pass 2 : `python3 scripts/score_agent.py --secteur prive`
+5. Pass 2 (parallèle) : agréger les offres en **tableau JSON** sur stdin →
+   `python3 scripts/score_agent_batch.py --secteur prive --workers 8`
+   (≈ latence d'1 appel au lieu de N×20 s ; offre en échec → `score_agent=-1`,
+   le lot continue ; sortie déjà triée). 1 offre isolée : `score_agent.py`.
 6. Tri, présentation, STOP (sélection utilisateur).
 7. Génération : `python3 scripts/generate_letter.py --registre prive '<offre_json>'`
 8. Dépôt : handoff (lien LinkedIn / site employeur ; jamais email/draft).
