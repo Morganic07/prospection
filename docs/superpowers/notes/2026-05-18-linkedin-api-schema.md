@@ -189,3 +189,79 @@ Contrairement à `category:"jobs"`, une entrée POST **n'a AUCUN champ structur�
   "profile_picture_url": "https://media.licdn.com/dms/image/v2/.../profile-displayphoto-scale_400_400/..."
 }
 ```
+
+## GET /api/v1/linkedin/jobs/{id} — détail offre (pass 2)
+
+> Section AJOUTÉE le 2026-05-18. Vérifiée sur une offre réelle.
+
+### Requête vérifiée
+- `GET https://api2.unipile.com:13465/api/v1/linkedin/jobs/<id>?account_id=J8Wa6cosRSWJwwTpn-RH6Q`
+- Header `Accept: application/json`. `<id>` = `.items[].id` d'une recherche jobs.
+
+### Réponse (objet `LinkedinJobPosting`)
+- `.object` = `"LinkedinJobPosting"`
+- `.id`, `.title`, `.company` (string nom, pas objet), `.company_id`
+- `.state` : `"active"` si l'offre est ouverte ; toute autre valeur ⇒ offre
+  retirée → classer `refusé`
+- `.location` (string, sans les parenthèses de mode de travail ici)
+- `.description` : **texte complet de l'offre** (multi-ligne `\n`) — c'est
+  l'entrée du scoring agent (pass 2)
+- `.apply_url` : **lien de candidature externe** (ex. ATS employeur /
+  France Travail) — sert au dépôt handoff ; absent si Easy Apply pur
+- `.applicants_counter` (int), `.cost` (int), `.hiring_team` (array,
+  souvent `[]`)
+- `.created_at`, `.published_at` : epoch **millisecondes** (int)
+
+### Exemple brut (description tronquée)
+```json
+{
+  "object": "LinkedinJobPosting",
+  "id": "4416274532",
+  "title": "Ref SI CAML CHARGE d'AFFAIRES METHODES TUYAUTERIE-CHAUDRONNERIE N (H/F)",
+  "company": "France Travail",
+  "company_id": "412401",
+  "state": "active",
+  "location": "Loyettes, Auvergne-Rhône-Alpes, France",
+  "cost": 0,
+  "applicants_counter": 0,
+  "description": "Ref SI CAML CHARGE d'AFFAIRES ... Lieu de Travail : Loyettes (01)",
+  "created_at": 1779123877000,
+  "apply_url": "https://candidat.francetravail.fr/offres/recherche/detail/208JXYM?src=LinkedIn",
+  "published_at": 1779123876000,
+  "hiring_team": []
+}
+```
+
+## GET /api/v1/users/{id}/posts — flux de posts d'un compte
+
+> Section AJOUTÉE le 2026-05-18. Vérifiée. **PAS** sous `/linkedin/`.
+
+### Requête vérifiée
+- `GET https://api2.unipile.com:13465/api/v1/users/<id>/posts?account_id=J8Wa6cosRSWJwwTpn-RH6Q&limit=<n>`
+- **`<id>` = ID interne provider** (forme `ACoAA…`, = `.items[].id` d'une
+  recherche `people` ou `.author.id` d'un post). Le vanity /
+  `public_identifier` renvoie **HTTP 422** `errors/invalid_recipient`.
+
+### Réponse (objet `PostList`)
+- `.object` = `"PostList"` ; `.items[]` d'objets `.object` = `"Post"`
+- Champs Post identiques à la recherche posts : `social_id`, `share_url`,
+  `text`, `author{public_identifier,id,name,is_company,headline}`,
+  `parsed_datetime`, `date` (relatif, ex. `"4yr"`), compteurs,
+  `is_repost` (bool). Si repost : `repost_id` + `repost_content` (objet
+  Post imbriqué avec son propre `text`/`author`).
+- Pagination : `.cursor` (objet `pagination_token`+`start`) + `.paging`
+  (`page_count`). Param `limit` accepté en query string.
+- Le flux remonte loin (posts « 4yr » mêlés aux récents) → filtrer sur
+  `parsed_datetime` récent côté consommateur.
+
+## POST /api/v1/linkedin/search — category:"people" (bonus)
+
+> Section AJOUTÉE le 2026-05-18. Vérifiée. Sert à découvrir les IDs
+> provider des chasseurs de tête à mettre dans `CHASSEURS`.
+
+- Body : `{"api":"classic","category":"people","keywords":"<...>"}`
+- `.items[]` `.type` = `"PEOPLE"` : `.id` (ID interne provider `ACoAA…`,
+  réutilisable pour `/users/<id>/posts`), `.name`, `.member_urn`
+  (`urn:li:member:<num>`), `.public_identifier`, `.headline`,
+  `.location`, `.network_distance` (ex. `DISTANCE_2`), `.premium` (bool)
+- `.paging.total_count` plafonné à `1000`. Pagination cursor identique.

@@ -19,6 +19,13 @@ en query string). Compte Unipile : `J8Wa6cosRSWJwwTpn-RH6Q` (vérifier via
 
 - Passage `account_id` : paramètre `account_id` dans la query string (pas
   dans le body).
+- Détail offre (pass 2) : `GET /api/v1/linkedin/jobs/<id>` vérifié — renvoie
+  `.description` (texte complet), `.apply_url` (lien de candidature externe),
+  `.state` (`active` / sinon offre retirée → `refusé`), `.company`.
+- Posts ciblés : `GET /api/v1/users/<id>/posts` vérifié — `<id>` doit être
+  l'**ID interne provider** (`ACoAA…`), PAS le vanity/public_identifier
+  (sinon HTTP 422). Ces IDs s'obtiennent via `category:"people"`
+  (champ `.items[].id`, avec `.headline`/`.name`/`.location`).
 - Jobs — liste des offres : `.items[]` (chaque entrée a `.type` = `"JOB"`) ;
   URL publique : `.items[].url`, déjà au format complet
   `https://www.linkedin.com/jobs/view/<id>`.
@@ -70,6 +77,11 @@ en query string). Compte Unipile : `J8Wa6cosRSWJwwTpn-RH6Q` (vérifier via
    du dédoublonnage.
 7. Agréger toutes les lignes, dédoublonner par URL. La suite (scoring,
    génération) est pilotée par [[lancer-recherche-fp]].
+8. Détail (pass 2, pour `score_agent` et le dépôt) : pour une offre retenue,
+   `GET https://api2.unipile.com:13465/api/v1/linkedin/jobs/<id>?account_id=J8Wa6cosRSWJwwTpn-RH6Q`
+   → `.description` (texte complet pour le scoring agent), `.apply_url`
+   (lien de candidature externe → handoff), `.state` (≠ `active` → offre
+   retirée, classer `refusé`).
 
 ## Canal Posts (best-effort, tri manuel)
 
@@ -86,13 +98,17 @@ en query string). Compte Unipile : `J8Wa6cosRSWJwwTpn-RH6Q` (vérifier via
    Termes recrutement : combiner signal d'embauche + rôle, ex. « recrute
    Head of AI », « we're hiring machine learning », « poste CTO IA »,
    « #hiring data scientist ».
-2. Option (NON VÉRIFIÉE) : suivre des chasseurs de tête ciblés via
-   `GET /api/v1/users/{identifier}/posts?account_id=J8Wa6cosRSWJwwTpn-RH6Q`.
-   **Cet endpoint n'a PAS été sondé/vérifié** (seul `POST /search` l'a été) :
-   ne l'utiliser qu'**après vérification manuelle** de l'endpoint. Garder
-   `CHASSEURS = []` au départ et tant que l'endpoint n'est pas prouvé :
+2. Option (VÉRIFIÉE) : suivre des chasseurs de tête ciblés via
+   `GET https://api2.unipile.com:13465/api/v1/users/<id>/posts?account_id=J8Wa6cosRSWJwwTpn-RH6Q&limit=<n>`.
+   `<id>` = **ID interne provider** (`ACoAA…`), PAS le vanity (sinon HTTP
+   422). Réponse : `object:"PostList"`, `.items[]` d'objets `Post`
+   (mêmes champs que les posts de recherche : `share_url`, `text`,
+   `author`, `parsed_datetime`, `is_repost` + `repost_content` si repost).
+   Pour peupler `CHASSEURS`, lancer une recherche `category:"people"`
+   (`{"api":"classic","category":"people","keywords":"<recruteur ...>"}`)
+   et récupérer les `.items[].id` pertinents (filtrer sur `.headline`) :
    ```
-   CHASSEURS = []   # identifiants LinkedIn, ex. "jdupont-recruteur"
+   CHASSEURS = []   # IDs provider LinkedIn (ACoAA…), pas le vanity
    ```
 3. Pour chaque post `.items[]` : extraire URL = `.items[].share_url`,
    auteur = `.items[].author.name`, texte = `.items[].text`, date =
@@ -149,9 +165,11 @@ en query string). Compte Unipile : `J8Wa6cosRSWJwwTpn-RH6Q` (vérifier via
 6. Posts : faible signal/bruit (beaucoup d'entrées non exploitables :
    #OpenToWork, agrégateurs, partages divers) → rester en `à vérifier`,
    jamais promus auto.
-7. Endpoint `GET /users/{id}/posts` non prouvé fonctionnel (seul
-   `POST /search` est vérifié) — conserver `CHASSEURS = []` tant que non
-   testé.
+7. `GET /users/<id>/posts` exige l'ID interne provider (`ACoAA…`) : le
+   vanity/public_identifier renvoie HTTP 422 (`invalid_recipient`).
+8. `category:"people"` plafonne `total_count` à 1000 ; les flux de posts
+   d'un compte remontent loin dans le temps (posts anciens « 4yr » mêlés) —
+   filtrer sur `parsed_datetime` récent côté consommateur.
 
 ## Canal de candidature
 
