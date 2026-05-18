@@ -114,3 +114,78 @@ Vérifié par double appel réel le 2026-05-18 :
 - La recherche `classic` ne filtre pas finement sur la pertinence : `total_count` ≈ 7000+ pour `keywords=Machine Learning`, mais beaucoup d'offres hors sujet remontent (management, BTP, ventes, RH, commerce). Un filtrage côté consommateur sur `title`/`location` est nécessaire.
 - `total_count` est une **estimation instable** : trois appels quasi identiques à quelques secondes d'intervalle ont renvoyé 7282, 7199 puis 7249. Ne pas s'en servir comme un compteur fiable ni comme borne de pagination exacte.
 - `reference_id` n'est pas un identifiant d'offre : il est constant sur une page entière et change à chaque page. N'utiliser que `.items[].id` pour identifier une offre de façon unique.
+
+## POST /api/v1/linkedin/search — category:"posts"
+
+> Section AJOUTÉE le 2026-05-18. Même endpoint que `category:"jobs"` ci-dessus.
+
+### Requête vérifiée
+- URL : `https://api2.unipile.com:13465/api/v1/linkedin/search`
+- Méthode : `POST`
+- Query string : `account_id=J8Wa6cosRSWJwwTpn-RH6Q`
+- Header : `Content-Type: application/json`
+- Body (JSON) : `{"api":"classic","category":"posts","keywords":"recrute Machine Learning","date_posted":"past_week","sort_by":"date"}`
+
+### Structure racine de la réponse
+Identique à `category:"jobs"` : `{ "object":"LinkedinSearch", "items":[...], "config":{"params":{...}}, "paging":{...}, "cursor":"..." }`. Chaque entrée de `.items[]` a `.type` = `"POST"` (et non `"JOB"`).
+
+### Chemins des champs (vérifiés sur réponse réelle)
+- Chemin liste des posts : `.items[]` (tableau ; chaque entrée a `type` = `"POST"`, `provider` = `"LINKEDIN"`)
+- Champ URL du post : `.items[].share_url` (permalien complet avec paramètres `utm_*`/`rcm`). Il y a aussi `.items[].social_id` (URN, ex. `urn:li:activity:7462072056122126336`) et `.items[].id` (= la partie numérique de l'URN, ex. `"7462072056122126336"`).
+- Champ auteur (nom) : `.items[].author.name`
+- Champ headline/titre auteur : `.items[].author.headline` — **présent uniquement quand `.items[].author.is_company` est `false`** (personnes). Pour les auteurs entreprise (`is_company: true`), `headline` est **absent** ; utiliser `.items[].author.public_identifier` à la place. Autres champs auteur toujours présents : `author.public_identifier`, `author.id`, `author.is_company` (bool), `author.profile_picture_url`.
+- Champ texte du post : `.items[].text` (texte libre complet, retours à la ligne `\n` inclus, hashtags inclus)
+- Champ date : deux champs distincts —
+  - `.items[].parsed_datetime` : timestamp ISO 8601 absolu, ex. `"2026-05-18T09:30:16.774Z"` (à utiliser pour trier/filtrer)
+  - `.items[].date` : âge relatif sous forme de **string numérique sans unité**, ex. `"7"`, `"10"`, `"2"` (ambigu — jours probables ; préférer `parsed_datetime`)
+- Valeurs valides observées pour date_posted : `past_day`, `past_week`, `past_month` (avec underscore — confirmé par le schéma de l'API. La forme à tiret `past-week` est **rejetée en HTTP 400** ; c'est `past_week` qui a fonctionné en HTTP 200).
+- Autres champs par entrée (toujours présents) : `social_id`, `comment_counter`, `impressions_counter`, `reaction_counter`, `repost_counter`, `is_repost` (bool), `permissions` (objet : `can_post_comments`, `can_react`, `can_share`), `mentions` (array, souvent `[]` ; entrées = `{url,length,start}`), `attachments` (array, souvent `[]` ; entrées image = `{id,sticker,size,unavailable,type:"img",url}`).
+
+### Pagination
+Même mécanisme que `category:"jobs"` (`.cursor` base64 auto-suffisant + `.paging` `{start,page_count,total_count}` ; renvoyer `{"cursor":"..."}` dans le body pour la page suivante). Vérifié identique : `page_count` = 10, `paging.start` = 0 en page 1, `cursor` décodable contient `params` avec `category:"posts"`.
+
+### Pas de champ structuré employeur/intitulé/lieu (point important pour le skill)
+Contrairement à `category:"jobs"`, une entrée POST **n'a AUCUN champ structuré** pour : intitulé de poste, entreprise qui recrute, lieu, type de contrat, URL de candidature, salaire. Ce sont des publications en texte libre : tout (poste, lieu, email de contact, lien de candidature) est **noyé dans `.items[].text`** et doit être extrait par parsing/NLP côté consommateur. L'objet `author` décrit l'**auteur du post** (souvent un cabinet de recrutement, une page entreprise, un particulier en recherche, un agrégateur d'offres), **pas nécessairement l'employeur** du poste mentionné. Beaucoup d'entrées remontées ne sont pas des offres exploitables (ex. partage de cours Stanford, post #OpenToWork d'un candidat, agrégateur "offres du jour au Maroc"). `total_count` observé = 23 pour cette requête (bien plus faible que pour `jobs`).
+
+### Exemple brut d'une entrée réelle (texte tronqué)
+```json
+{
+  "type": "POST",
+  "provider": "LINKEDIN",
+  "social_id": "urn:li:activity:7460991974649790465",
+  "share_url": "https://www.linkedin.com/posts/ipratech-sa_hiring-machinelearning-computervision-activity-7460991974649790465-9k0d?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAABb6KwUB28l9WXYLQaY8LsN4wFzy6yj4elg",
+  "date": "3",
+  "comment_counter": 1,
+  "impressions_counter": 0,
+  "reaction_counter": 9,
+  "repost_counter": 5,
+  "permissions": { "can_post_comments": true, "can_react": true, "can_share": true },
+  "text": "🔬 [FR] IPRATECH recrute — Ingénieur·e Informatique (H/F) Analyse & traitement d'images · Machine Learning · Biotech [...] 📧 job@ipratech.be · Ref. R&D / IMG-ML / 26-05 #Hiring #MachineLearning #ComputerVision #Biotech",
+  "mentions": [],
+  "attachments": [
+    { "id": "D4E22AQGl8Tr7pVtwrA", "sticker": false, "size": { "height": 418, "width": 800 }, "unavailable": false, "type": "img", "url": "https://media.licdn.com/dms/image/v2/.../feedshare-shrink_800/..." }
+  ],
+  "author": {
+    "public_identifier": "ipratech-sa",
+    "id": "2404405",
+    "name": "IPRATECH",
+    "is_company": true,
+    "profile_picture_url": "https://media.licdn.com/dms/image/v2/.../company-logo_200_200/..."
+  },
+  "id": "7460991974649790465",
+  "is_repost": false,
+  "parsed_datetime": "2026-05-15T09:58:25.284Z"
+}
+```
+
+### Exemple d'auteur de type personne (avec `headline`)
+```json
+"author": {
+  "public_identifier": "marya-bachil-181881171",
+  "id": "ACoAACjiv7EBqqgWWxNMDTnaGSiveSDo9fuxyKE",
+  "name": "Marya Bachil",
+  "is_company": false,
+  "headline": "Group Talent Acquisition Specialist at ArrabetHolding",
+  "profile_picture_url": "https://media.licdn.com/dms/image/v2/.../profile-displayphoto-scale_400_400/..."
+}
+```
