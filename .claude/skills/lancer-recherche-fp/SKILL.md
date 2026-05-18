@@ -123,6 +123,24 @@ Découverte via le skill [[welcometothejungle-search]]. Pipeline :
 
 Canal : **toujours** handoff WTTJ pour `source=wttj` (jamais d'email / draft Gmail).
 
+## Source LinkedIn (secteur privé)
+
+Découverte via le skill [[linkedin-search]]. Pipeline (canal Jobs) :
+
+1. Découverte LinkedIn Jobs → lignes JSON `source=linkedin, secteur=prive`.
+2. Dédoublonnage vs `candidatures.json` (par URL).
+3. Pass 1 : `python3 scripts/score.py --seuil 4 --secteur prive`
+4. Description complète via `GET /api/v1/linkedin/jobs/{id}` (cf. linkedin-search).
+5. Pass 2 : `python3 scripts/score_agent.py --secteur prive`
+6. Tri, présentation, STOP (sélection utilisateur).
+7. Génération : `python3 scripts/generate_letter.py --registre prive '<offre_json>'`
+8. Dépôt : handoff (lien LinkedIn / site employeur ; jamais email/draft).
+9. Tracker : statut + `source=linkedin`, `secteur=prive`.
+
+Canal **Posts** : hors pipeline automatisé. `linkedin-search` produit
+`linkedin-posts-AAAA-MM-JJ.md` à trier manuellement (dépôt handoff,
+jamais email). Promotion manuelle possible vers le canal Jobs.
+
 ## Pieges connus a eviter
 
 1. **Heredoc Bash quote** : ne PAS utiliser `<<'EOF'` / `<<'PYEOF'`. Ecrire le code Python dans un `.py` temporaire et l'executer (cf. [[feedback-no-quoted-heredoc]]).
