@@ -18,15 +18,16 @@ Workspace d'aide à la candidature aux offres d'emploi de la fonction publique f
 ## MCP disponibles
 
 ### LinkedIn (Unipile)
-- **MCP :** `mcp__claude_ai_LINKEDIN_FRANCOIS__*`
+- **MCP :** `mcp__mcp-linkedin__*` (serveur `mcp-linkedin`, scope user, HTTP `https://mcp-linkedin.deers.fr`, OAuth). Outil principal : `mcp__mcp-linkedin__execute-request` (passe-plat API Unipile via objet HAR) ; voir aussi `get_current_account`, `search-endpoints`, `get-endpoint`.
 - **account_id :** `J8Wa6cosRSWJwwTpn-RH6Q`
 - **Identifiant :** `francoispina`
-- Endpoint profil complet :
+- Endpoint profil complet — appeler `mcp__mcp-linkedin__execute-request` avec un HAR :
   ```
-  POST https://api2.unipile.com:13465/api/v1/linkedin
+  POST https://api2.unipile.com:13465/api/v1/linkedin?account_id=J8Wa6cosRSWJwwTpn-RH6Q
   body: { "account_id": "J8Wa6cosRSWJwwTpn-RH6Q", "request_url": "https://www.linkedin.com/voyager/api/identity/dash/profiles?q=memberIdentity&memberIdentity=francoispina&decorationId=com.linkedin.voyager.dash.deco.identity.profile.FullProfileWithEntities-93" }
   ```
-- La réponse est volumineuse (>100 000 chars) — toujours la lire via Python depuis le fichier temporaire.
+- La réponse est volumineuse (>100 000 chars) — toujours la lire via Python depuis le fichier temporaire (lignes très longues : découper par tranches de caractères).
+- Schéma API vérifié (recherche Jobs/Posts) : `docs/superpowers/notes/2026-05-18-linkedin-api-schema.md`.
 
 ### Playwright
 - **MCP :** `mcp__plugin_playwright_playwright__*`
