@@ -13,6 +13,7 @@ Workspace d'aide à la candidature aux offres d'emploi de la fonction publique f
 | `profil_linkedin.md` | CV de François Pina extrait depuis LinkedIn (source de vérité) |
 | `.claude/skills/choisirleservicepublic-search/` | Skill : scraping d'offres sur choisirleservicepublic.gouv.fr |
 | `.claude/skills/linkedin-profile-sync/` | Skill : mise à jour de profil_linkedin.md depuis LinkedIn |
+| `.claude/skills/linkedin-search/` | Skill : découverte d'offres/posts LinkedIn privé via Unipile (MCP `mcp-linkedin`) |
 
 ## MCP disponibles
 
@@ -41,3 +42,4 @@ Activer avec `/choisirleservicepublic-search` ou `/linkedin-profile-sync` selon 
 - **Profil LinkedIn** : la clé des positions est `profilePositionInPositionGroup` (pas `profilePositionInGroup`). Les `dateRange` peuvent être `None` — toujours faire `pos.get('dateRange', {}) or {}`.
 - **Canaux de dépôt** : 3 cas — bouton « Postuler » natif CSP (formulaire `/candidature/`, upload automatisable, auth FranceConnect manuelle), lien « Postuler sur le site employeur » (ATS externe, 1 compte/plateforme), redirection `/offre-depubliee/` (offre retirée → classer `refusé`). Procédure détaillée dans le skill `lancer-recherche-fp`.
 - **Identifiants FranceConnect/impots.gouv.fr** : jamais stockés ni manipulés, clic d'envoi final laissé à l'utilisateur (cf. mémoire `feedback-franceconnect-handoff`).
+- **MCP `mcp-linkedin`** (scope user, HTTP `https://mcp-linkedin.deers.fr`, OAuth) : passe-plat API Unipile. `account_id` = `J8Wa6cosRSWJwwTpn-RH6Q`. Tous les appels via `mcp__mcp-linkedin__execute-request` ; schéma vérifié dans `docs/superpowers/notes/2026-05-18-linkedin-api-schema.md`.
