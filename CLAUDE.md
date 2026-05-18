@@ -39,3 +39,5 @@ Activer avec `/choisirleservicepublic-search` ou `/linkedin-profile-sync` selon 
 
 - **choisirleservicepublic.gouv.fr** : le champ de recherche par mot-clé ne fonctionne pas via l'UI Playwright. Toujours construire l'URL directement avec les segments `/filtres/mot-cles/.../categorie/.../teletravail/.../`.
 - **Profil LinkedIn** : la clé des positions est `profilePositionInPositionGroup` (pas `profilePositionInGroup`). Les `dateRange` peuvent être `None` — toujours faire `pos.get('dateRange', {}) or {}`.
+- **Canaux de dépôt** : 3 cas — bouton « Postuler » natif CSP (formulaire `/candidature/`, upload automatisable, auth FranceConnect manuelle), lien « Postuler sur le site employeur » (ATS externe, 1 compte/plateforme), redirection `/offre-depubliee/` (offre retirée → classer `refusé`). Procédure détaillée dans le skill `lancer-recherche-fp`.
+- **Identifiants FranceConnect/impots.gouv.fr** : jamais stockés ni manipulés, clic d'envoi final laissé à l'utilisateur (cf. mémoire `feedback-franceconnect-handoff`).

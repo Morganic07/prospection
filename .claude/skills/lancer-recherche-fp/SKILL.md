@@ -63,8 +63,24 @@ Les offres FP ne passent pas toutes par email. Verifier toujours via `urllib + r
 |---|---|
 | **Email mailto: present** | Pipeline complet : lettre + CV + draft Gmail via `scripts/create_draft.py` |
 | **Email dans le texte** (sans mailto:) | Idem : pipeline complet, l'email est dans `Personnes a contacter` |
-| **Lien externe Postuler** (talent-soft, welcometothejungle, passerelles.economie.gouv.fr...) | Generer seulement lettre + CV en PDF. Indiquer a l'utilisateur le lien du portail et les chemins des PDFs a uploader manuellement. **NE PAS** creer de draft Gmail. |
-| **Aucun email, aucun lien clair** | Generer PDFs + recommander de cliquer "Postuler" sur la page source pour decouvrir la procedure |
+| **Bouton « Postuler » natif CSP** (aucun lien externe sur la page) | Depot sur le formulaire `/candidature/...` de choisirleservicepublic. Upload automatisable APRES auth (cf. section *Depot natif CSP*). **NE PAS** creer de draft Gmail. |
+| **Lien « Postuler sur le site employeur »** (jobs.inria.fr, short.sg/Softgarden, welcometothejungle, jobs.layan.eu, recrutement.education.gouv.fr Salesforce, passerelles.economie.gouv.fr Bercy...) | ATS externe, **un compte par plateforme**. Generer lettre + CV PDF, traiter a l'unite avec l'utilisateur present (login + CAPTCHA probable). **NE PAS** creer de draft Gmail. |
+| **Redirection vers `/offre-depubliee/`** | Offre retiree, plus candidatable : classer `refusé` dans le tracker, ne rien envoyer. |
+
+Detecter le canal via le bouton/lien d'action sur la page : texte exact `Postuler` (BUTTON, natif) vs `Postuler sur le site employeur` (A, externe avec `href`) vs URL finale `/offre-depubliee/`.
+
+## Depot natif CSP (post-FranceConnect)
+
+Quand le canal est **Bouton « Postuler » natif CSP** : le depot du formulaire est automatisable, mais **pas l'authentification**.
+
+1. `browser_navigate` vers l'offre, fermer le bandeau cookies, cliquer le bouton dont le texte est exactement « Postuler ».
+2. **Auth = handoff manuel OBLIGATOIRE.** L'auth passe par FranceConnect → souvent impots.gouv.fr (numero fiscal + mot de passe). **Ne jamais saisir, stocker (`.env` inclus) ni manipuler ces identifiants** ; FranceConnect bloque l'automatisation. Rendre la main a l'utilisateur, attendre sa confirmation « connecté » (cf. [[feedback-franceconnect-handoff]]).
+3. Session active → URL `/candidature/...`, profil pre-rempli (nom, prenom, CP, tel). Joindre les 2 PDF (clic input → `browser_file_upload`, ordre **CV puis lettre**) :
+   - CV → input `#form-apply-cv_files`
+   - Lettre → input `#form-apply-motivation_letter_files`
+4. Verifier : 2 fichiers attaches + bouton « Envoyer ma candidature » actif (les champs requis vides detectes appartiennent aux formulaires dormants connexion/inscription, pas a la candidature).
+5. **Clic final « Envoyer ma candidature » laisse a l'utilisateur** (action irreversible). A sa confirmation : `update-status <url> "postulé"`.
+6. Session CSP persistante : les offres natives suivantes ne redemandent pas FranceConnect (sauf expiration).
 
 ## Pieges connus a eviter
 
@@ -75,6 +91,8 @@ Les offres FP ne passent pas toutes par email. Verifier toujours via `urllib + r
 5. **Body Gmail = lettre dupliquee** : NE PAS utiliser `--body-file <lettre.md>`. Le body Gmail doit etre court (4-5 lignes) ; la lettre complete est en PJ (cf. skill `generate-candidature`).
 6. **Coordonnees obsoletes du LinkedIn** : profil source dit Toulouse + free.fr, mais [[user-coordonnees]] dit Saint-Germain-en-Laye + francois@deers.fr. Le `profil_linkedin.md` a deja ete corrige, mais verifier que les nouvelles entrees ne reintroduisent pas l'erreur.
 7. **Terminologie ML francaise** : cf. [[feedback-terminologie-fr-ml]]. "modeles de langage" (pas "de langue"), etc.
+8. **Identifiants FranceConnect / impots.gouv.fr** : jamais dans `.env`, jamais manipules. Auth = handoff manuel, clic d'envoi final par l'utilisateur (cf. [[feedback-franceconnect-handoff]]).
+9. **Statut tracker accentue** : la valeur fonctionnelle est `"postulé"` / `"refusé"` (accents) — `update-status` ajoute `date_postulation` sur `"postulé"` exactement.
 
 ## Couts / latences indicatifs
 
