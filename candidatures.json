@@ -453,5 +453,61 @@
     "statut": "refusé",
     "date_trouvee": "2026-05-18",
     "raison": "Refusé par le candidat : phase d'amorçage ~6 mois sans rémunération fixe avant levée."
+  },
+  {
+    "url": "https://www.linkedin.com/jobs/view/4395194040",
+    "titre": "Head of Data & AI",
+    "employeur": "OSS Ventures",
+    "domaine": "Head of AI",
+    "lieu": "Paris, Île-de-France, France (Hybride)",
+    "source": "linkedin",
+    "secteur": "prive",
+    "statut": "candidature prête",
+    "date_trouvee": "2026-05-19",
+    "canal_depot": "handoff ATS/InMail (https://jobs.oss.ventures/head-of-data)",
+    "lettre_pdf": "lettres/2026-05-19-head-of-data-ai.pdf",
+    "cv_pdf": "lettres/2026-05-19-head-of-data-ai-cv.pdf"
+  },
+  {
+    "url": "https://www.linkedin.com/jobs/view/4412016645",
+    "titre": "Senior Manager AI Architect",
+    "employeur": "Accenture",
+    "domaine": "Director Machine Learning",
+    "lieu": "Île-de-France, France (Hybride)",
+    "source": "linkedin",
+    "secteur": "prive",
+    "statut": "candidature prête",
+    "date_trouvee": "2026-05-19",
+    "canal_depot": "handoff ATS/InMail (InMail Magdalena Gurau (hiring team))",
+    "lettre_pdf": "lettres/2026-05-19-senior-manager-ai-architect.pdf",
+    "cv_pdf": "lettres/2026-05-19-senior-manager-ai-architect-cv.pdf"
+  },
+  {
+    "url": "https://www.linkedin.com/jobs/view/4389448155",
+    "titre": "Lead Engineer - AI & Systèmes de Connaissance",
+    "employeur": "NeoXam",
+    "domaine": "Lead AI Engineer",
+    "lieu": "Paris, Île-de-France, France (Hybride)",
+    "source": "linkedin",
+    "secteur": "prive",
+    "statut": "candidature prête",
+    "date_trouvee": "2026-05-19",
+    "canal_depot": "handoff ATS/InMail (https://careers.neoxam.com/fr/jobs/7447676)",
+    "lettre_pdf": "lettres/2026-05-19-lead-engineer-ai-systemes-de-connaissance.pdf",
+    "cv_pdf": "lettres/2026-05-19-lead-engineer-ai-systemes-de-connaissance-cv.pdf"
+  },
+  {
+    "url": "https://www.linkedin.com/jobs/view/4413101194",
+    "titre": "Lead AI (F/H)",
+    "employeur": "Studi",
+    "domaine": "Lead AI Engineer",
+    "lieu": "Pérols / Montpellier, Occitanie, France (Hybride)",
+    "source": "linkedin",
+    "secteur": "prive",
+    "statut": "candidature prête",
+    "date_trouvee": "2026-05-19",
+    "canal_depot": "handoff ATS/InMail (https://career.studi.com/jobs/7719154)",
+    "lettre_pdf": "lettres/2026-05-19-lead-ai-f-h.pdf",
+    "cv_pdf": "lettres/2026-05-19-lead-ai-f-h-cv.pdf"
   }
 ]

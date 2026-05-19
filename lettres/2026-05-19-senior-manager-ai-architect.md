@@ -1,0 +1,9 @@
+Le poste de Senior Manager AI Architect au sein de la practice AI & Data m'intéresse pour un point précis de votre cadrage : positionner l'architecture IA à l'intersection de la stratégie, du modèle opérationnel et de la conformité (AI Act, GDPR), plutôt que comme une simple brique technique. C'est exactement la façon dont je travaille aujourd'hui.
+
+Comme CTO de nocodeia+, je conçois et déploie des architectures IA sur trois scénarios distincts : SaaS clé en main, self-hosted RGPD et serving de LLM on-premise sous contraintes NIS2 et ISO 27001. J'y orchestre des agents spécialisés en workflows pour réduire les délais de mise en production, en gardant la conformité réglementaire intégrée dès la conception et non ajoutée après coup. En parallèle, j'anime des formations d'acculturation IA auprès de comités exécutifs (ORPI, Cronite Group), ce qui m'oblige à traduire des choix d'architecture (RAG, systèmes agentiques, LLMOps) en décisions lisibles pour des dirigeants non techniques. Avant l'IA, j'ai piloté chez ArianeGroup la commodity Flight Control du programme Ariane 6 et managé une organisation de dix personnes en pleine restructuration, sur des sous-systèmes critiques avec des objectifs de réduction de coûts : diriger des programmes à grande échelle face à des interlocuteurs seniors est un terrain connu.
+
+Ce que j'apporte à une équipe pluridisciplinaire : une posture d'architecte qui tranche les arbitrages cibles (ML traditionnel, GenAI, agentique), un rôle de lead capable de cadrer un programme et d'en tenir la conformité, et une capacité de transmission pour que le client s'approprie ce qu'il déploie. Le conseil de confiance auprès du C-level, je le pratique des deux côtés, technique et métier.
+
+Je suis disponible pour échanger sur vos programmes en cours et la manière dont je peux y contribuer.
+
+François Pina

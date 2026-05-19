@@ -1,0 +1,9 @@
+Votre positionnement de venture builder industriel, avec un portefeuille de 22 sociétés à accompagner du POC 0→1 au scaling, recoupe exactement la double posture que j'exerce aujourd'hui : construire des architectures IA et faire monter les équipes en compétence.
+
+Comme CTO de nocodeia+, je conçois et déploie des architectures IA sur trois scénarios (SaaS clé en main, self-hosted RGPD, serving LLM on-premise sous contraintes NIS2/ISO 27001), en orchestrant des agents spécialisés pour comprimer les délais de mise en production. Cette pratique du RAG et des frameworks agentiques en conditions réelles répond directement à votre besoin de superviser l'exécution MLOps/LLMOps et de mitiger les risques IA (hallucinations, biais, sécurité des données). En parallèle, comme formateur IA, j'ai conçu et animé des formations d'acculturation jusqu'au niveau Comex (ORPI, Cronite Group) : transformer un sujet technique en capacité d'usage autonome est précisément ce qu'attend une communauté tech AI-First.
+
+Ce que j'apporte à votre équipe tient à cette articulation entre construire et transmettre. Mon parcours chez ArianeGroup (management d'une organisation de dix personnes sur un programme critique, en lien direct avec des interlocuteurs C-level) m'a appris à arbitrer sous contrainte business et à tenir un cap dans des contextes early-stage où le pragmatisme prime sur la perfection. Je sais formaliser des playbooks réutilisables (architectures multi-agents, MVP RAG) et intervenir en due diligence technique, parce que j'ai pratiqué les deux : l'estimation de valeur et la livraison.
+
+Le format hybride parisien et le reporting direct au CTO correspondent à la façon dont je travaille le mieux : proche de la décision, hands-on sur l'exécution. Je serais heureux d'échanger sur la manière dont je peux contribuer à l'excellence Data & IA de votre portefeuille.
+
+François Pina

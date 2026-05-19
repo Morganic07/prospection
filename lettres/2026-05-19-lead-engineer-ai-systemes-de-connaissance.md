@@ -1,0 +1,11 @@
+Le poste de Lead Engineer AI & Systèmes de Connaissance chez NeoXam m'intéresse parce qu'il porte exactement sur ce que je construis aujourd'hui : rendre une connaissance technique hétérogène fiable et actionnable via une architecture RAG, en mode greenfield et avec un ownership end-to-end.
+
+En tant que CTO de nocodeia+, je conçois et déploie des architectures IA souveraines, dont du serving LLM on-premise sous contraintes NIS2 et ISO 27001. Cela inclut des pipelines d'ingestion sur des sources mêlant bases de code, documentation et données structurées, puis des couches de récupération et de synthèse au-dessus. J'orchestre par ailleurs des agents spécialisés dans des workflows agiles pour comprimer les délais de mise en production tout en gardant la conformité réglementaire, ce qui rejoint directement le besoin d'outils agentiques raisonnant sur de larges corpus. Mon travail quotidien s'appuie sur des environnements de développement agentiques type Claude Code, que je pratique en production et non en démonstration.
+
+Sur la partie transmission, j'interviens comme formateur IA auprès d'équipes métier et techniques (ORPI, Cronite Group) : ingénierie pédagogique, cas pratiques, intégration d'agents dans des workflows existants. Cette double posture, architecte qui construit et formateur qui transmet, correspond à un rôle de contributeur individuel senior amené à constituer puis diriger une équipe.
+
+Ce que j'apporte à NeoXam : la capacité à porter une initiative de bout en bout, de l'architecture au déploiement, sans déléguer la décision technique, tout en préparant le passage à l'échelle humaine. J'ai dirigé une organisation de dix personnes chez ArianeGroup sur des sous-systèmes critiques, donc le pilotage d'équipe en environnement exigeant ne m'est pas étranger. Le contexte B2B enterprise et le reporting direct CPO/CTO sont un cadre dans lequel je sais opérer.
+
+Je serais disponible pour échanger sur la trajectoire de ce service de connaissance et la manière dont je peux y contribuer.
+
+François Pina
