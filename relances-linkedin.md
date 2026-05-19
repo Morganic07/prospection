@@ -27,12 +27,15 @@ prioritaire).
 
 ## Vincent Raynaud — NeoSapiens Executive Search (Data/IA/Cloud/Cyber)
 - provider_id : `ACoAAAAJCm0BcyexjnMfbGvJcpGO5cEIfvd83ZA`
-- invitation_id : `7462232710057664512` · envoyée 2026-05-18 · **statut : en attente d'acceptation**
+- invitation_id : `7462232710057664512` · envoyée 2026-05-18
+- chat_id : `_O-0F4PhV3KIPu3EYm52Wg` · **statut : CONNECTÉ — message d'approche envoyé 2026-05-19 (message_id `hh5ET64AX_Cp9yl9AV1_eg`), en attente de sa réponse**
 - Post source : https://www.linkedin.com/posts/vraynaud_dsi-cto-ia-activity-7459617303702261761-LIDW
-- Note d'invitation envoyée : « Bonjour Vincent, votre post sur les briefs IA "on recrute de l'espoir" m'a parle. Architecte IA + formateur, le batisseur decrit. Ravi d'echanger. »
+- A accepté l'invitation sans message (lu le 2026-05-19 09:25).
 
-**Message d'approche à envoyer une fois connecté :**
-> Merci Vincent. Votre constat — « on recrute de l'espoir » faute de fondations (data, gouvernance, sponsor Codir) — décrit exactement ce que je résous : architecte IA (infra souveraine, LLM on-premise, MLOps) ET formateur capable de parler au Codir comme aux équipes techniques, ancrage ROI. 20 ans d'ingénierie, IDF + remote. Ravi d'être référencé chez NeoSapiens pour des mandats Head of AI / CTO / Lead Data-IA où le sujet est autant organisationnel que technique.
+**Message d'approche envoyé (2026-05-19) :**
+> Merci Vincent pour la connexion. Votre constat — « on recrute de l'espoir » faute de fondations (data, gouvernance, sponsor Codir) — décrit exactement ce que je résous au quotidien : architecte IA (infrastructures souveraines, LLM on-premise, MLOps) ET formateur capable de parler au Codir comme aux équipes techniques, avec un ancrage ROI mesurable plutôt que des POC. 20 ans d'ingénierie, IDF + remote. Je serais ravi d'être référencé chez NeoSapiens pour des mandats Head of AI / CTO / Lead Data-IA où le sujet est autant organisationnel que technique. Seriez-vous d'accord pour 15 min d'échange ?
+
+**Prochaine étape :** attendre sa réponse ; s'il propose un échange → handoff (François confirme dispo) ; s'il pose des questions → réponse depuis profil_linkedin.md, validée avant envoi.
 
 ---
 
