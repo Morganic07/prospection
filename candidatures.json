@@ -492,11 +492,12 @@
     "lieu": "Paris, Île-de-France, France (Hybride)",
     "source": "linkedin",
     "secteur": "prive",
-    "statut": "candidature prête",
+    "statut": "postulé",
     "date_trouvee": "2026-05-19",
     "canal_depot": "handoff ATS/InMail (https://careers.neoxam.com/fr/jobs/7447676)",
     "lettre_pdf": "lettres/2026-05-19-lead-engineer-ai-systemes-de-connaissance.pdf",
-    "cv_pdf": "lettres/2026-05-19-lead-engineer-ai-systemes-de-connaissance-cv.pdf"
+    "cv_pdf": "lettres/2026-05-19-lead-engineer-ai-systemes-de-connaissance-cv.pdf",
+    "date_postulation": "2026-05-19"
   },
   {
     "url": "https://www.linkedin.com/jobs/view/4413101194",
