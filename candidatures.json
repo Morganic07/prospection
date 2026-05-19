@@ -506,10 +506,11 @@
     "lieu": "Pérols / Montpellier, Occitanie, France (Hybride)",
     "source": "linkedin",
     "secteur": "prive",
-    "statut": "candidature prête",
+    "statut": "postulé",
     "date_trouvee": "2026-05-19",
     "canal_depot": "handoff ATS/InMail (https://career.studi.com/jobs/7719154)",
     "lettre_pdf": "lettres/2026-05-19-lead-ai-f-h.pdf",
-    "cv_pdf": "lettres/2026-05-19-lead-ai-f-h-cv.pdf"
+    "cv_pdf": "lettres/2026-05-19-lead-ai-f-h-cv.pdf",
+    "date_postulation": "2026-05-19"
   }
 ]
