@@ -462,11 +462,12 @@
     "lieu": "Paris, Île-de-France, France (Hybride)",
     "source": "linkedin",
     "secteur": "prive",
-    "statut": "candidature prête",
+    "statut": "postulé",
     "date_trouvee": "2026-05-19",
     "canal_depot": "handoff ATS/InMail (https://jobs.oss.ventures/head-of-data)",
     "lettre_pdf": "lettres/2026-05-19-head-of-data-ai.pdf",
-    "cv_pdf": "lettres/2026-05-19-head-of-data-ai-cv.pdf"
+    "cv_pdf": "lettres/2026-05-19-head-of-data-ai-cv.pdf",
+    "date_postulation": "2026-05-19"
   },
   {
     "url": "https://www.linkedin.com/jobs/view/4412016645",
