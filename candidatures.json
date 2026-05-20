@@ -399,11 +399,13 @@
     "description": "Filiale Flowwa: applications SaaS de dématérialisation et connecteurs. Recrute Lead AI Engineer F/H, référent(e) Intelligence Artificielle de Flowwa, au cœur des enjeux produit, technologiques et stratégiques. Vision & stratégie IA (particulièrement IA générative): comment l'IA crée de la valeur dans nos produits et usages internes. Expertise & choix technologiques: orienter les décisions structurantes (LLM, architectures, frameworks), arbitrer build vs marché. Intégration produit avec Produit et R&D. Diffusion de la culture IA, montée en compétence. Écosystème & innovation (agents, copilotes, automatisation avancée). Représentation externe. Profil: expérience solide IA/data/LLM, hauteur de vue orientée impact, maîtrise architectures et outils IA, vulgarisation, leadership transverse. Référent IA en environnement SaaS un plus. Télétravail possible.",
     "score_agent": 7,
     "raison": "Excellent alignement domaine (IA générative, LLM, architectures, SaaS) et séniorité (rôle Lead/référent stratégique cohérent avec profil CTO). Légère réserve sur la localisation Toulouse : le télétravail est « possible » mais non garanti full remote, ce qui peut impliquer des déplacements réguliers hors IDF.",
-    "statut": "postulé",
+    "statut": "refusé",
     "date_trouvee": "2026-05-18",
     "lettre_pdf": "lettres/2026-05-18-lead-ai-engineer-f-h.pdf",
     "cv_pdf": "lettres/2026-05-18-lead-ai-engineer-f-h-cv.pdf",
-    "date_postulation": "2026-05-18"
+    "date_postulation": "2026-05-18",
+    "raison_refus": "Refusé par le candidat (salaire trop bas, appel Julien recruteur 2026-05-20)",
+    "date_refus": "2026-05-20"
   },
   {
     "url": "https://www.linkedin.com/jobs/view/4410076428",
