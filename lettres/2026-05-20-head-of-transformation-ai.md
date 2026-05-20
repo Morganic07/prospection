@@ -1,0 +1,9 @@
+Le poste de Head of Transformation & AI chez REEMIND m'intéresse parce qu'il combine exactement ce que je pratique au quotidien : définir une trajectoire IA crédible au niveau Comex, puis la transformer en cas d'usage adoptés par les métiers, dans un environnement fintech encore en construction.
+
+Côté réalisations, trois éléments répondent directement à votre besoin. Comme CTO de nocodeia+, je conçois et déploie des architectures IA sur trois scénarios distincts (SaaS, self-hosted RGPD, LLM on-premise NIS2/ISO 27001), ce qui couvre la palette de contraintes que rencontre une fintech. En parallèle, j'interviens en tant que formateur IA auprès d'ORPI et de Cronite Group : conception et animation de parcours de plusieurs jours, du Comex aux opérationnels, avec un focus assumé sur l'adoption plutôt que sur la démonstration technique. Enfin, chez ArianeGroup, j'ai piloté la commodity Flight Control du programme Ariane 6 et managé une équipe de 10 personnes dans un contexte de restructuration, avec des objectifs explicites de réduction de coûts et de rationalisation - un exercice de pilotage transverse comparable à celui d'un portefeuille de transformation.
+
+Ce que j'apporterais à l'équipe : une posture d'architecte qui sait cadrer une roadmap IA en lien étroit avec l'IT et la sécurité, doublée d'une capacité de vulgarisation testée en formation et en COPIL. Je suis à l'aise pour structurer une équipe IA dédiée, prioriser les cas d'usage sur des cycles courts orientés impact, et tenir des KPI de ROI et d'adoption sans rester dans la promesse. Mon parcours, de l'embarqué aérospatial à l'IA générative en passant par la transformation numérique chez Safran, m'a habitué aux environnements exigeants où la technologie doit s'effacer derrière l'usage.
+
+Disponible pour échanger sur le contexte de la fintech et vos premiers chantiers prioritaires.
+
+François Pina

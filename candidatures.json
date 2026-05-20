@@ -628,5 +628,19 @@
     "raison": "Domaine IA/GenAI/agents aligné, séniorité création de BU cohérente avec profil CTO entrepreneur, et Centrale Nantes satisfait le critère Grande École (Centrale = éliminatoire levé). Légère réserve sur le présentiel Levallois et l'accent Power Platform/Copilot Microsoft assez éloigné de son stack souverain/LLM on-premise.",
     "canal_depot": "handoff cabinet (CENTURION SEARCH)",
     "statut": "a postuler"
+  },
+  {
+    "url": "https://www.linkedin.com/jobs/view/4406072359",
+    "titre": "Head of Transformation & AI",
+    "employeur": "REEMIND",
+    "domaine": "Head of AI",
+    "lieu": "Paris et périphérie (Hybride)",
+    "source": "linkedin",
+    "secteur": "prive",
+    "score_keyword": 0,
+    "score_agent": 8,
+    "raison": "Cabinet REEMIND pour Fintech parisienne, rattaché COO. Pilote transformation IA-powered (stratégie, cas d'usage, déploiement, adoption), conduite du changement Comex→opérationnels, structuration équipe IA dédiée. 10+ ans transformation data/IA. Match très fort profil CTO IA fractionnel/architecte+formateur.",
+    "canal_depot": "handoff cabinet REEMIND (Fintech parisienne, rattaché COO)",
+    "statut": "a postuler"
   }
 ]
