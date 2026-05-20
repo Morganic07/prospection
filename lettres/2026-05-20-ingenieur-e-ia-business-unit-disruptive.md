@@ -1,0 +1,9 @@
+L'opportunité de créer et piloter une BU IA disruptive chez Centurion Search retient toute mon attention : c'est exactement la posture que j'occupe aujourd'hui chez nocodeia+, où je construis des offres IA souveraines de zéro pour des PME et grands comptes.
+
+Trois éléments de mon parcours répondent directement à votre besoin. D'abord, en tant que CTO de nocodeia+, je conçois et déploie des architectures IA sur trois scénarios industrialisés : SaaS clé en main, self-hosted RGPD, et serving LLM on-premise conforme NIS2/ISO 27001 - exactement le type de solutions sur mesure que vous voulez porter en interne et chez vos clients. Ensuite, mon expérience d'animation de formations IA (ORPI, Cronite Group) couvre toute la chaîne, de l'acculturation Comex aux ateliers techniques sur agents, Copilot et automatisation de workflows : je sais transformer une techno en usage adopté. Enfin, mes 16 ans en aérospatial (ArianeGroup, Safran, Thales) m'ont donné une discipline d'industrialisation et de pilotage d'équipes pluridisciplinaires - j'ai notamment managé 10 acheteurs sur la commodity Flight Control d'Ariane 6 dans un contexte de restructuration majeure.
+
+Ce que j'apporte à une BU naissante : la posture d'architecte qui sait arbitrer entre time-to-market et dette technique, l'expérience de cadrage d'offres commerciales (trois scénarios chez nocodeia+, deux co-fondations), et une capacité à former les équipes internes pour qu'elles deviennent autonomes plutôt que dépendantes du sachant initial. Sur la dimension Grande École, je suis ingénieur Centrale Nantes (1996), complété par un Bloc 3 Titre Dirigeant emlyon (2024) sur finance et gouvernance - utile pour structurer une BU en P&L propre.
+
+Je suis disponible pour échanger sur votre roadmap et la trajectoire de la BU sur les 12-24 prochains mois.
+
+François Pina

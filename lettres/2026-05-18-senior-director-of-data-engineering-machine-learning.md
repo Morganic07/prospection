@@ -1,0 +1,9 @@
+Modus Create cherche à structurer et faire grandir une practice Data & ML mondiale, en accompagnant des équipes distribuées sur l'architecture de plateformes data et la livraison de produits ML mesurables : c'est exactement le double rôle, technique et stratégique, que j'exerce aujourd'hui.
+
+Comme CTO de nocodeia+, je conçois et déploie des architectures IA sur trois scénarios distincts : SaaS clé en main, self-hosted RGPD, et serving de LLM on-premise sous contraintes NIS2 et ISO 27001. J'orchestre des agents spécialisés en workflows agiles pour comprimer les délais de mise en production tout en garantissant la conformité réglementaire. Côté pilotage d'équipes, j'ai dirigé chez ArianeGroup une organisation de dix acheteurs sur des sous-systèmes critiques du programme Ariane 6, dans un contexte de restructuration majeure avec objectif de réduction des coûts et de rationalisation du panel fournisseurs. Plus tôt, chez Thales, j'ai divisé par deux l'estimation de coût d'un projet par une stratégie d'achats massifs : des résultats chiffrés, pas des intentions.
+
+Ce que j'apporte à une équipe Data & ML : une posture d'architecte qui sait trancher sur l'infrastructure et le serving, doublée d'une pratique régulière de formation et de transmission. Je conçois et anime des programmes IA pour des comités de direction et des équipes techniques (ORPI, Cronite Group), ce qui me rend efficace en accompagnement de leaders comme en avant-vente : traduire une capacité technique en valeur métier est mon quotidien. Le travail de conseiller de confiance que décrit l'offre, je le fais déjà, sur des projets où la technologie disparaît derrière l'usage.
+
+Le poste est en télétravail total : j'ai l'habitude de piloter des activités distribuées entre sites et pays, et je serais disponible pour en discuter à votre convenance.
+
+François Pina

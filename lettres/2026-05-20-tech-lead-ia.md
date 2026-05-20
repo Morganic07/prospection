@@ -1,0 +1,9 @@
+Le poste de Tech Lead IA chez Bloomays m'intéresse parce que vous cherchez quelqu'un capable d'aller au-delà du POC pour construire une IA verticale éducation en production, avec les contraintes réelles de latence, de coûts et de fiabilité - exactement le terrain sur lequel je travaille au quotidien.
+
+Comme CTO de nocodeia+, je conçois et déploie des architectures IA pour des PME et grands comptes sur trois scénarios : SaaS clé en main, self-hosted RGPD et serving LLM on-premise sous contraintes NIS2/ISO 27001. Je traite directement les sujets que vous décrivez : pipelines RAG avancés, systèmes agentiques (planification, génération, vérification), gestion du contexte et de la mémoire, orchestration d'agents spécialisés en workflows pour comprimer les délais de mise en production. Côté stack, je travaille en Python avec Claude et OpenAI, vector DBs, Docker et CI/CD sur AWS et GCP. En parallèle, j'interviens comme formateur IA auprès d'équipes Comex et techniques (ORPI, Cronite Group), ce qui m'oblige à structurer des frameworks d'évaluation et des guardrails compréhensibles par des non-spécialistes.
+
+Côté posture, je viens d'un parcours d'architecte et de chef de programme - dix ans chez Safran puis ArianeGroup, dont quatre à la tête d'une équipe de dix acheteurs sur les sous-systèmes critiques d'Ariane 6. J'apporte une capacité à cadrer une roadmap technique, à arbitrer entre dette et fiabilité, et à faire monter une équipe en compétences sur des sujets GenAI encore peu stabilisés. La dimension formation/transmission est pour moi indissociable du rôle de Tech Lead.
+
+Le présentiel full Paris ne pose pas de difficulté : je suis basé à Saint-Germain-en-Laye. Je suis disponible rapidement pour échanger sur le contexte du projet et vos priorités des prochains mois.
+
+François Pina

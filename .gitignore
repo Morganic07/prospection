@@ -5,3 +5,5 @@ tests/__pycache__/
 venv/
 .scratch/
 candidature_prefs.json
+.data/
+.claude/scheduled_tasks.lock

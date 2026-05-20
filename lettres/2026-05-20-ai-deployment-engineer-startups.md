@@ -1,0 +1,9 @@
+Le rôle d'AI Deployment Engineer - Startups chez OpenAI me parle directement : aider des fondateurs à transformer un prototype d'agent en système évalué, reproductible, qui tient en production, c'est exactement ce que je fais aujourd'hui au quotidien depuis Paris.
+
+Côté terrain, je dirige nocodeia+ où je conçois et déploie des architectures IA pour PME et grands comptes, sur trois scénarios complémentaires : SaaS clé en main, self-hosted RGPD et serving LLM on-premise NIS2/ISO 27001. J'orchestre des agents spécialisés en workflows agiles pour comprimer les délais de mise en production, ce qui implique de prototyper rapidement des prompts et des chaînes, puis de les durcir via des évaluations reproductibles avant industrialisation. En parallèle, j'interviens comme formateur IA auprès d'équipes Comex et techniques (ORPI, Cronite Group), où je traduis les comportements des grands modèles de langage en décisions produit concrètes. Avant cela, j'ai piloté chez ArianeGroup la commodity Flight Control d'Ariane 6 et managé 10 acheteurs sur des sous-systèmes critiques : la rigueur des programmes spatiaux m'a appris à raisonner end-to-end, du signal faible jusqu'à la mise en service.
+
+Ce que j'apporte à l'équipe : une posture d'architecte capable de s'asseoir avec un CTO de startup, de lire son code, de challenger ses choix de pipeline, de prototyper avec lui un agent ou une boucle d'évaluation, puis de remonter des signaux utiles à Product et Research. Je suis à l'aise avec la production réelle, les contraintes de latence et de coût, et avec le rôle de partenaire technique de confiance plutôt que de prestataire. La culture high agency d'OpenAI correspond à ma façon de travailler : avancer vite, mesurer, itérer.
+
+Disponible pour échanger sur les prochains cas concrets que vous souhaitez débloquer côté startups françaises.
+
+François Pina

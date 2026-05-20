@@ -1,0 +1,9 @@
+Le poste de Head of Agentic - AI chez Yotta retient mon attention parce qu'il combine deux dimensions que je pratique au quotidien : structurer une stratégie IA groupe et construire les architectures agentiques qui la rendent opérationnelle.
+
+Depuis deux ans chez nocodeia+, je conçois et déploie des architectures IA pour PME et grands comptes sur trois scénarios (SaaS, self-hosted RGPD, LLM on-premise NIS2/ISO 27001), avec une orchestration d'agents spécialisés en workflows agiles pour comprimer les délais de mise en production. En parallèle, j'interviens comme formateur IA auprès de Comex et d'équipes métier (ORPI, Cronite Group), ce qui m'a appris à traduire des sujets LLM/agentiques en cas d'usage à fort impact, compris et adoptés en interne. Avant cela, j'ai dirigé chez ArianeGroup la commodity Flight Control du programme Ariane 6, en pilotant une organisation de 10 acheteurs dans une restructuration majeure, avec rationalisation du panel fournisseurs et réduction des coûts. Cette double trajectoire - 15 ans de management de programmes industriels critiques chez Safran, Thales et ArianeGroup, puis 2 ans à plein temps sur l'IA générative - me donne la lecture tech/business que demande le poste.
+
+Ce que j'apporte à une task force IA groupe : la posture d'architecte qui choisit les bons composants (modèles, orchestration, garde-fous, observabilité) plutôt que d'empiler des briques, la capacité à instaurer une gouvernance IA crédible côté DSI/risques/métiers, et un mode formateur pour que les équipes s'approprient ce qu'on déploie. J'ai l'habitude des environnements transverses où il faut aligner direction, IT, sécurité et opérations sur un cap commun, et avancer par cas d'usage mesurables plutôt que par effets d'annonce.
+
+Je serais ravi d'échanger sur les premiers chantiers prioritaires et la feuille de route à 12 mois.
+
+François Pina
