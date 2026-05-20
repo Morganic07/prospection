@@ -405,7 +405,13 @@
     "cv_pdf": "lettres/2026-05-18-lead-ai-engineer-f-h-cv.pdf",
     "date_postulation": "2026-05-18",
     "raison_refus": "Refusé par le candidat (salaire trop bas, appel Julien recruteur 2026-05-20)",
-    "date_refus": "2026-05-20"
+    "date_refus": "2026-05-20",
+    "contact_recruteur": {
+      "nom": "Julien",
+      "telephone": "06 08 63 20 90",
+      "employeur": "ABSYS CYBORG",
+      "note": "A qualifié le profil avant retour (refus côté candidat, salaire trop bas) — contact à conserver pour opportunités futures niveau senior."
+    }
   },
   {
     "url": "https://www.linkedin.com/jobs/view/4410076428",
