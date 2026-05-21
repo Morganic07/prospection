@@ -670,8 +670,11 @@
     "lieu": "Paris, France (Hybride)",
     "source": "linkedin",
     "secteur": "prive",
-    "statut": "a postuler",
-    "score_keyword": 10
+    "statut": "postulé",
+    "score_keyword": 10,
+    "score_agent": 8,
+    "raison": "Excellent alignement : domaine agentique/RAG/LLM correspond exactement au profil CTO IA souveraine, séniorité Lead Tech/Staff cohérente avec 20+ ans d expérience, Paris hybride idéal depuis Saint-Germain-en-Laye.",
+    "date_postulation": "2026-05-21"
   },
   {
     "url": "https://www.linkedin.com/jobs/view/4416324813",
@@ -681,8 +684,10 @@
     "lieu": "Normandie, France (Hybride)",
     "source": "linkedin",
     "secteur": "prive",
-    "statut": "a postuler",
-    "score_keyword": 8
+    "statut": "refusé",
+    "score_keyword": 8,
+    "score_agent": 2,
+    "raison": "Domaine SEO/GEO = marketing digital, aucun rapport avec IA technique. Location Normandie pénalisante."
   },
   {
     "url": "https://www.linkedin.com/jobs/view/4417496206",
@@ -693,7 +698,9 @@
     "source": "linkedin",
     "secteur": "prive",
     "statut": "a postuler",
-    "score_keyword": 8
+    "score_keyword": 8,
+    "score_agent": 5,
+    "raison": "Centré gouvernance IT classique (COBIT, ITIL, PMO) sans composante IA/LLM, en décalage avec le repositionnement CTO IA souveraine/MLOps."
   },
   {
     "url": "https://www.linkedin.com/jobs/view/4416312545",
@@ -704,7 +711,9 @@
     "source": "linkedin",
     "secteur": "prive",
     "statut": "a postuler",
-    "score_keyword": 8
+    "score_keyword": 8,
+    "score_agent": 5,
+    "raison": "Rôle gouvernance/pilotage fintech sans lien avec IA/LLM/MLOps ; aucune expertise paiements."
   },
   {
     "url": "https://www.linkedin.com/jobs/view/4413674630",
@@ -824,7 +833,9 @@
     "lieu": "Ile-de-France, France",
     "source": "linkedin",
     "secteur": "prive",
-    "statut": "a postuler",
-    "score_keyword": 10
+    "statut": "candidature prête",
+    "score_keyword": 10,
+    "score_agent": 8,
+    "raison": "Correspondance technique quasi-parfaite : LLM, RAG, agents IA, LLMOps, architectures souveraines — exactement le cœur de l activité actuelle. Réserve : contexte ESN avec CDI imposé."
   }
 ]
