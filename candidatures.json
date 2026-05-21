@@ -20,9 +20,10 @@
     "score_agent": 8,
     "raison": "Correspondance très forte : IA souveraine, RGPD/ANSSI, transformation numérique, Agile/gestion de projet — tous des points forts du profil. Localisation Paris (75) sans contrainte pour François basé en IDF. Légère réserve : le rôle de 'chef de produits' est plus product-manager que CTO/architecte, ce qui le positionne légèrement en-dessous du niveau habituel du candidat.",
     "email": null,
-    "statut": "postulé",
+    "statut": "refusé",
     "date_trouvee": "2026-05-13",
-    "date_postulation": "2026-05-18"
+    "date_refus": "2026-05-20",
+    "raison_refus": "Refus FP (réponse négative reçue 2026-05-20)"
   },
   {
     "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/cheffe-de-projets-donnees-et-ia--sep-sdt-179-hf-reference-MEF_2026-29724/",
@@ -548,7 +549,8 @@
     "score_agent": 9,
     "raison": "Correspondance quasi-parfaite : profil CTO/fondateur IA + formateur IA = exactement le 'chef d'orchestre intrapreneur' recherché pour créer la practice. Les 4 piliers (Build/Business/Operations/People) recoupent directement l'expérience de François (architecture IA souveraine, avant-vente, management, formation). Paris/remote sans contrainte présentiel total.",
     "canal_depot": "handoff LinkedIn / portail employeur",
-    "statut": "a postuler"
+    "statut": "postulé",
+    "date_postulation": "2026-05-20"
   },
   {
     "url": "https://www.linkedin.com/jobs/view/4412117469",
@@ -562,7 +564,8 @@
     "score_agent": 8,
     "raison": "Alignement fort : Head of = séniorité CTO 20 ans, domaine AI + digital transformation que François maîtrise (architectures IA, MLOps, gouvernance), Massy IDF hybride sans contrainte de présentiel total. Légère spécificité du périmètre IP/brevets chez Nokia, mais le cœur du poste (stratégie AI, data foundations, workflows IA, cross-functional leadership) colle parfaitement au profil.",
     "canal_depot": "handoff LinkedIn / portail employeur",
-    "statut": "a postuler"
+    "statut": "postulé",
+    "date_postulation": "2026-05-20"
   },
   {
     "url": "https://www.linkedin.com/jobs/view/4407593780",
@@ -590,7 +593,8 @@
     "score_agent": 7,
     "raison": "Profil startup CTO / IA souveraine / agents très aligné avec le brief OpenAI (conseil frontier startups, prototypage prompts/agents/workflows, Paris hybride OK). Léger déficit sur les exigences de profondeur ML engineering : model training pipelines et RL sont mentionnés comme requis, domaines absents du profil François qui reste architecte/consultant IA plutôt qu'ingénieur ML hands-on.",
     "canal_depot": "handoff LinkedIn / portail employeur",
-    "statut": "a postuler"
+    "statut": "postulé",
+    "date_postulation": "2026-05-20"
   },
   {
     "url": "https://www.linkedin.com/jobs/view/4412013877",
@@ -604,8 +608,11 @@
     "score_agent": 7,
     "raison": "Alignement fort sur le domaine (GenAI, LLM, MLOps, AI Agents, governance IA), la posture consultant freelance et la localisation IDF/remote. Légère friction sur le stack technique très bas niveau demandé (PEFT/LoRA fine-tuning, K8s, Terraform, Python prod) qui dépasse ce que le profil affiche explicitement — François se positionne davantage architecte IA / conseil que software engineer hands-on.",
     "canal_depot": "email contact@ecaris.com + handoff LinkedIn",
-    "statut": "a postuler",
-    "gmail_draft_id": "r1096000055770776165"
+    "statut": "refusé",
+    "gmail_draft_id": "r1096000055770776165",
+    "note_canal": "Email contact@ecaris.com a bounce (NDR 2026-05-20). Canal de repli : LinkedIn message à Tancrède Cohet (recruteur), ou trouver autre email sur ecaris.com.",
+    "date_refus": "2026-05-20",
+    "raison_refus": "Offre retirée — candidatures plus acceptées (constat LinkedIn 2026-05-20, après bounce email)"
   },
   {
     "url": "https://www.linkedin.com/jobs/view/4403211508",
@@ -647,6 +654,7 @@
     "score_agent": 8,
     "raison": "Cabinet REEMIND pour Fintech parisienne, rattaché COO. Pilote transformation IA-powered (stratégie, cas d'usage, déploiement, adoption), conduite du changement Comex→opérationnels, structuration équipe IA dédiée. 10+ ans transformation data/IA. Match très fort profil CTO IA fractionnel/architecte+formateur.",
     "canal_depot": "handoff cabinet REEMIND (Fintech parisienne, rattaché COO)",
-    "statut": "a postuler"
+    "statut": "postulé",
+    "date_postulation": "2026-05-20"
   }
 ]
