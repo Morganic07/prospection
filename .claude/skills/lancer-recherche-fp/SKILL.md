@@ -77,10 +77,28 @@ Les offres FP ne passent pas toutes par email. Verifier toujours via `urllib + r
 | **Email mailto: present** | Pipeline complet : lettre + CV + draft Gmail via `scripts/create_draft.py` |
 | **Email dans le texte** (sans mailto:) | Idem : pipeline complet, l'email est dans `Personnes a contacter` |
 | **Bouton « Postuler » natif CSP** (aucun lien externe sur la page) | Depot sur le formulaire `/candidature/...` de choisirleservicepublic. Upload automatisable APRES auth (cf. section *Depot natif CSP*). **NE PAS** creer de draft Gmail. |
-| **Lien « Postuler sur le site employeur »** (jobs.inria.fr, short.sg/Softgarden, welcometothejungle, jobs.layan.eu, recrutement.education.gouv.fr Salesforce, passerelles.economie.gouv.fr Bercy...) | ATS externe, **un compte par plateforme**. Generer lettre + CV PDF, traiter a l'unite avec l'utilisateur present (login + CAPTCHA probable). **NE PAS** creer de draft Gmail. |
+| **Lien « Postuler sur le site employeur »** (Workday, Greenhouse, Lever, Softgarden, Salesforce, Taleo, WTTJ, etc.) | ATS externe, **un compte par plateforme**. Claude navigue, attend le login de l'utilisateur, puis **remplit tous les champs** (informations personnelles, upload CV + lettre, questions de présélection). Seul le **clic final « Envoyer »** est laissé à l'utilisateur. Voir section *Dépôt ATS externe*. **NE PAS** créer de draft Gmail. |
 | **Redirection vers `/offre-depubliee/`** | Offre retiree, plus candidatable : classer `refusé` dans le tracker, ne rien envoyer. |
 
 Detecter le canal via le bouton/lien d'action sur la page : texte exact `Postuler` (BUTTON, natif) vs `Postuler sur le site employeur` (A, externe avec `href`) vs URL finale `/offre-depubliee/`.
+
+## Dépôt ATS externe (Workday, Greenhouse, Lever, Softgarden, etc.)
+
+Pour **tout ATS externe** (hors FranceConnect) : Claude gère la navigation et le remplissage complet.
+
+1. `browser_navigate` vers l'URL de candidature (depuis `apply_url` LinkedIn, ou lien de l'offre).
+2. **Auth = handoff manuel.** Si la page demande un login : rendre la main à l'utilisateur, attendre sa confirmation « connecté ». Cookies persistants : 1 seul login par session par plateforme.
+3. Session active → Claude remplit **tous les champs** du formulaire :
+   - Informations personnelles (nom, prénom, email, téléphone, ville) depuis `profil_linkedin.md`
+   - Upload CV via `browser_file_upload` sur le champ dédié
+   - Upload lettre de motivation de même
+   - **Questions de présélection factuelles** (salaire, préavis, mobilité, télétravail, autorisation de travail, langues) : lire depuis `candidature_prefs.py`. Si `MissingFactError` → signaler à l'utilisateur, NE PAS inventer.
+   - **Questions libres/motivationnelles** : rédiger depuis `profil_linkedin.md` + contenu de la lettre générée, cohérent avec la lettre ; l'utilisateur relit.
+4. Cocher « Utiliser uniquement pour cette candidature » si présente ; laisser le consentement RGPD obligatoire à l'utilisateur.
+5. **Snapshot avant envoi** : `browser_snapshot()` pour que l'utilisateur voie le formulaire complété.
+6. **Clic final « Envoyer » / « Submit » laissé à l'utilisateur** (action irréversible). À sa confirmation : `update-status <url> "postulé"`.
+
+**Exception :** FranceConnect (impots.gouv.fr) reste un handoff complet — ne jamais saisir ces identifiants (cf. [[feedback-franceconnect-handoff]]).
 
 ## Depot natif CSP (post-FranceConnect)
 
@@ -161,8 +179,9 @@ Découverte via le skill [[linkedin-search]]. Pipeline (canal Jobs) :
      Le **brouillon Gmail n'est pas envoyé** : l'utilisateur relit et clique
      « Envoyer » (handoff). Statut reste `candidature prête` + `gmail_draft_id`
      stocké ; → `postulé` à la confirmation d'envoi.
-   - **Sinon** (Easy Apply LinkedIn, ATS web, formulaire) → handoff dépôt
-     (lien LinkedIn / site employeur), pas de draft.
+   - **Sinon** (Easy Apply LinkedIn, ATS web, formulaire) → dépôt ATS complet :
+     naviguer vers l'URL, handoff login, **remplir tous les champs**, clic final
+     par l'utilisateur (cf. section *Dépôt ATS externe*). Pas de draft Gmail.
    « Jamais d'email » ne vaut que faute de canal email — un email de
    candidature explicite **doit** être exploité via brouillon Gmail.
 9. Tracker : statut + `source=linkedin`, `secteur=prive`.
