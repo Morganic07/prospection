@@ -1,0 +1,9 @@
+Votre Business Unit Data & IA couvre exactement le spectre sur lequel je travaille aujourd'hui - de la gouvernance des données à l'industrialisation de services GenAI (LLM, MLOps, DataOps) - et le poste de Directeur Data/IA correspond à la posture que je tiens depuis plusieurs années : construire l'offre, la vendre, et piloter les équipes qui la livrent.
+
+Côté réalisations, trois éléments me semblent pertinents pour Niji. En tant que CTO de nocodeia+, j'ai structuré une offre IA articulée autour de trois scénarios de déploiement (SaaS, self-hosted RGPD, LLM on-premise NIS2/ISO 27001) et j'orchestre les missions clients de bout en bout, du cadrage à la mise en production. En parallèle, je conçois et anime des formations IA pluri-jours pour des Comex et équipes techniques (ORPI, Cronite Group), ce qui me met en permanence au contact des décideurs et des enjeux d'appropriation. Enfin, mon parcours antérieur chez ArianeGroup (management de 10 acheteurs sur la commodity Flight Control d'Ariane 6) et Safran (transferts d'activités logicielles entre sites, déploiement de SI métier) m'a donné une expérience solide du pilotage d'équipes et de la conduite du changement dans des environnements exigeants.
+
+Ce que j'apporterais à votre BU : une double casquette architecte/commerciale rare sur le marché. Je sais cadrer une architecture data/IA souveraine avec les contraintes de conformité que vos clients grands comptes exigent, et je sais aussi porter la proposition de valeur en avant-vente, animer un panel de consultants, et transmettre - condition nécessaire pour qu'une offre Data/IA tienne dans le temps. Mon ancrage récent sur l'IA générative et les LLM on-premise complète bien les expertises déjà présentes chez Niji.
+
+Je serais ravi d'échanger sur la trajectoire de la BU et la façon dont je pourrais contribuer à son développement.
+
+François Pina

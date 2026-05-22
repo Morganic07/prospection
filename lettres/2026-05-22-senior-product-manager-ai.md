@@ -1,0 +1,9 @@
+Le positionnement IA de LSEG, avec des produits conversationnels pour traders et analystes appuyés sur des LLM et du RAG sur données financières propriétaires, correspond exactement au type de chantier que je conduis aujourd'hui : transformer une capacité IA en produit utilisable, gouverné et adopté.
+
+En tant que CTO de nocodeia+, je conçois et déploie des architectures IA sur trois scénarios (SaaS, self-hosted RGPD, serving LLM on-premise NIS2/ISO 27001) et j'orchestre des agents spécialisés pour comprimer les délais de mise en production. Ce travail m'a placé à l'interface permanente entre data science, ingénierie et métier, en arbitrant la roadmap selon la valeur réelle livrée. Côté industriel, j'ai dirigé chez ArianeGroup la commodity Flight Control du programme Ariane 6 avec une équipe de dix acheteurs, dans un contexte de restructuration majeure : alignement de parties prenantes hétérogènes (programme, fournisseurs critiques, qualité, finance) sur des décisions à fort enjeu réglementaire et financier. Plus tôt, chez Safran, j'ai piloté plusieurs initiatives de transformation numérique entre sites français et allemands, dont l'insourcing complet d'une activité de développement logiciel depuis Lisbonne vers Paris.
+
+Ce que j'apporterais à l'équipe Product AI de LSEG : une lecture précise des contraintes techniques des LLM, des agents et des pipelines RAG (capacité à challenger une équipe engineering sans la doubler), une discipline de cadrage produit issue de quinze ans de programmes industriels régulés, et la posture d'architecte-formateur qui aide les clients institutionnels et les équipes internes à s'approprier ce qu'ils déploient. Je suis à l'aise pour travailler en anglais dans des contextes multi-sites, comme je l'ai fait pendant la majeure partie de ma carrière aéronautique et spatiale.
+
+Je serais heureux d'échanger sur les priorités de la roadmap IA et la manière dont je pourrais y contribuer.
+
+François Pina

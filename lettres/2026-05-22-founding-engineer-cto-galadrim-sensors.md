@@ -1,0 +1,11 @@
+L'annonce du lancement de Galadrim Sensors, et particulièrement le choix d'ancrer la plateforme sur des agents IA appliqués à la donnée capteurs avec une exigence forte de souveraineté, correspond exactement au type de projet que je construis aujourd'hui chez nocodeia+.
+
+Comme CTO de nocodeia+, je conçois et déploie des architectures IA sur trois scénarios qui recoupent directement votre cahier des charges : SaaS clé en main, self-hosted RGPD, et serving de LLM on-premise sous contraintes NIS2 / ISO 27001. J'orchestre des agents spécialisés en workflows agiles pour comprimer les délais de mise en production tout en garantissant la conformité réglementaire. En parallèle, j'interviens comme formateur IA auprès de comités de direction (ORPI, Cronite Group), ce qui me donne l'habitude de traduire des choix d'architecture en valeur business compréhensible côté client.
+
+Avant l'IA, j'ai piloté la commodity Flight Control d'Ariane 6 chez ArianeGroup : management d'une équipe de 10 acheteurs sur des sous-systèmes critiques (vannes, électronique de navigation, moteurs électriques), avec un effort soutenu de rationalisation des coûts et du panel fournisseurs. Plus tôt, chez Safran, j'ai mené l'insourcing complet d'une activité de développement logiciel depuis Lisbonne vers Paris : analyse des flux, refonte des processus, transfert de connaissances et de données. Ces deux expériences m'ont appris à structurer une organisation technique en partant de zéro, sous contrainte de délai et de criticité.
+
+Ce que je peux apporter à Galadrim Sensors : une posture d'architecte capable de poser dès le départ une stack agents IA cohérente (orchestration, RAG, traitement temps réel) et soutenable côté souveraineté, doublée d'une vraie expérience de construction d'équipe et de relation client. Je suis également à l'aise avec le rôle hybride technique / go-to-market que vous décrivez.
+
+Je serais ravi d'échanger sur la feuille de route de la division et sur la façon dont je pourrais contribuer à son lancement.
+
+François Pina

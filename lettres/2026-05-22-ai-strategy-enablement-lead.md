@@ -1,0 +1,9 @@
+Le rôle d'AI Strategy & Enablement Lead correspond exactement à ce que je fais depuis deux ans : structurer l'adoption de l'IA générative en partant des usages métier plutôt que de la techno, et embarquer les Comex sur des cas concrets à fort impact.
+
+Trois éléments de mon parcours répondent directement au besoin. Comme CTO de nocodeia+, je conçois et déploie des architectures IA souveraines pour PME et grands comptes sur trois scénarios (SaaS, self-hosted RGPD, LLM on-premise NIS2/ISO 27001), en orchestrant des agents spécialisés pour comprimer les délais de mise en production. En parallèle, comme formateur IA freelance, j'ai conçu et animé des programmes d'acculturation IA pour les Comex d'ORPI et de Cronite Group, de l'analyse de besoins à l'animation et au suivi post-formation, sur des publics dirigeants comme opérationnels. Enfin, mes années chez ArianeGroup (management de 10 acheteurs sur Ariane 6, restructuration de panel, rationalisation des coûts) et Safran (transformation numérique, insourcing Lisbonne-Paris, déploiement de SI en V model) m'ont donné une lecture business et opérationnelle de la conduite du changement à grande échelle.
+
+Ce que j'apporte à l'équipe : une posture d'architecte qui pense la stratégie IA en termes d'usage et de ROI, pas de POC. Je sais cartographier des cas d'usage, prioriser ceux qui ont un impact mesurable, structurer une gouvernance IA proportionnée au risque, et surtout transmettre. Mon point d'attention constant : faire en sorte que la technologie disparaisse derrière l'usage, pour que les équipes deviennent autonomes sur leurs propres workflows. Je travaille en remote depuis Saint-Germain-en-Laye et je suis disponible pour démarrer rapidement.
+
+Je serais ravi d'échanger sur vos cas d'usage prioritaires et la maturité IA de l'organisation cible.
+
+François Pina

@@ -1,0 +1,9 @@
+Le rôle de Director IA & Data chez Deloitte Consulting retient mon attention par son positionnement de trusted advisor C-level couplé à un mandat opérationnel sur l'industrialisation, l'IA générative et la gouvernance Data - exactement le périmètre que je couvre depuis trois ans à la jonction du conseil stratégique et de la mise en production.
+
+En tant que CTO de nocodeia+, je conçois et déploie des architectures IA souveraines sur trois scénarios (SaaS, self-hosted RGPD, LLM on-premise NIS2 / ISO 27001) pour des PME et grands comptes. Cette pratique couvre la chaîne complète : cadrage stratégique, choix d'architecture, MLOps, gouvernance, conformité, jusqu'à la conduite du changement. En parallèle, j'interviens en formation IA auprès de Comex et d'équipes métier (ORPI, Cronite Group), ce qui m'amène régulièrement à dialoguer avec des directions exécutives sur leurs cas d'usage, leur trajectoire data et leur ROI. Avant cela, j'ai dirigé chez ArianeGroup la commodity Flight Control d'Ariane 6 et managé une organisation de dix acheteurs sur un programme critique en restructuration : pilotage de programmes complexes, rationalisation de panel, négociations C-level et tenue d'engagements budgétaires sous contrainte de conformité.
+
+J'apporte une posture d'architecte-lead capable d'articuler vision stratégique et exécution : cadrer un schéma directeur Data & IA, arbitrer entre cloud hyperscaler et souveraineté, structurer la gouvernance (MDM, data quality, cataloging), industrialiser des solutions à base de grands modèles de langage et embarquer les équipes. Mon parcours mixte conseil, industrie aérospatiale et entrepreneuriat me permet de tenir le double registre attendu : crédibilité technique et représentation commerciale, en français comme en anglais professionnel.
+
+Je serais heureux d'échanger sur la manière dont mon profil peut contribuer au développement de la practice IA & Data de Deloitte Consulting.
+
+François Pina
