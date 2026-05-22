@@ -10,15 +10,20 @@ Découverte privée via l'API Unipile, en amont du pipeline (scoring
 
 Transport : `mcp__mcp-linkedin__execute-request` est le **broker MCP**
 (`https://mcp-linkedin.deers.fr`, OAuth déjà fait) ; le backend réellement
-appelé est l'**API Unipile** (`https://api2.unipile.com:13465`, `account_id`
-en query string). Compte Unipile : `J8Wa6cosRSWJwwTpn-RH6Q` (vérifier via
-`mcp__mcp-linkedin__get_current_account`). Endpoint pivot :
-`POST /api/v1/linkedin/search`.
+appelé est l'**API Unipile** (`https://api2.unipile.com:13465`). Toujours
+appeler `mcp__mcp-linkedin__get_current_account` en premier pour obtenir
+l'`account_id` dynamique. Endpoint pivot : `POST /api/v1/linkedin/search`.
 
-## Contraintes vérifiées (2026-05-18)
+**⚠ CRITIQUE — account_id** : le proxy `mcp-linkedin.deers.fr` injecte
+automatiquement l'`account_id` dans chaque requête. Ne **JAMAIS** inclure
+`?account_id=...` dans l'URL — cela cause HTTP 400 "account_id passed twice".
+L'URL doit être `https://api2.unipile.com:13465/api/v1/linkedin/search` sans
+paramètre supplémentaire.
 
-- Passage `account_id` : paramètre `account_id` dans la query string (pas
-  dans le body).
+## Contraintes vérifiées (2026-05-22)
+
+- **Passage `account_id`** : NE PAS mettre dans l'URL. Le proxy l'injecte
+  automatiquement. L'inclure manuellement → HTTP 400 "account_id passed twice".
 - Détail offre (pass 2) : `GET /api/v1/linkedin/jobs/<id>` vérifié — renvoie
   `.description` (texte complet), `.apply_url` (lien de candidature externe),
   `.state` (`active` / sinon offre retirée → `refusé`), `.company`.
@@ -47,14 +52,15 @@ en query string). Compte Unipile : `J8Wa6cosRSWJwwTpn-RH6Q` (vérifier via
    `mcp__mcp-linkedin__execute-request` :
 
    ```
-   POST https://api2.unipile.com:13465/api/v1/linkedin/search?account_id=J8Wa6cosRSWJwwTpn-RH6Q
+   POST https://api2.unipile.com:13465/api/v1/linkedin/search
    header: Content-Type: application/json
    body: {"api":"classic","category":"jobs","keywords":"<libellé>",
           "sort_by":"date"}
    ```
+   Pas d'`account_id` dans l'URL — le proxy l'injecte.
 
 2. Paginer : pour la page suivante, **réémettre exactement le même POST**
-   (même query string `account_id=J8Wa6cosRSWJwwTpn-RH6Q`, même header
+   (même URL sans `account_id`, même header
    `Content-Type: application/json`) avec pour body **`{"cursor":"<valeur>"}`
    SEUL** — `<valeur>` = la string `.cursor` de la réponse précédente. Le
    curseur réencode déjà les `params` (api/category/keywords/sort_by) : ne PAS

@@ -1,15 +1,28 @@
 ---
 name: lancer-recherche-fp
-description: Lancer ou poursuivre le workflow complet de candidature aux offres de la fonction publique (choisirleservicepublic.gouv.fr). Utiliser ce skill quand l'utilisateur dit "lance la recherche", "poursuis le wf", "continue le workflow candidatures", "fais les prochaines offres", "passe a la page suivante", ou demande de reprendre ou de scaler le pipeline candidatures. Pour une candidature individuelle ciblée, preferer le skill `generate-candidature`.
+description: Lancer ou poursuivre le workflow complet de recherche et candidature. Utiliser ce skill quand l'utilisateur dit "lance la recherche", "poursuis le wf", "continue le workflow candidatures", "fais les prochaines offres", "passe a la page suivante", "scanne de nouvelles opportunités", ou demande de reprendre ou de scaler le pipeline candidatures. Pour une candidature individuelle ciblée, preferer le skill `generate-candidature`.
 ---
 
-# Lancer / Poursuivre le workflow candidatures FP
+# Lancer / Poursuivre le workflow candidatures
 
 Orchestrateur du pipeline complet : recherche d'offres → scoring 2 passes → generation lettre+CV → drafts Gmail. S'appuie sur les 3 skills atomiques existants :
 
 - `choisirleservicepublic-search` : navigation + scraping des pages
 - `generate-candidature` : generation individuelle lettre+CV+draft pour une offre donnee
 - `tracker-candidatures` : lecture/ecriture de `candidatures.json`
+
+## Plateformes à scanner — TOUTES obligatoires
+
+Quand l'utilisateur demande de "scanner des opportunités" ou "lancer la recherche", **scanner toutes les plateformes disponibles** :
+
+| Plateforme | Type | Skill / méthode |
+|---|---|---|
+| **LinkedIn Jobs** | Privé | `mcp__mcp-linkedin__execute-request` — POST `/api/v1/linkedin/search` (cf. [[linkedin-search]]) |
+| **Welcome to the Jungle** | Privé | Playwright → `welcometothejungle.com/fr/jobs` (cf. [[welcometothejungle-search]]) |
+| **choisirleservicepublic.gouv.fr** | Public (FP) | Playwright (cf. [[choisirleservicepublic-search]]) |
+| **LinkedIn Posts** | Privé (best-effort) | `mcp__mcp-linkedin__execute-request` — POST `/api/v1/linkedin/search` category:posts (cf. [[linkedin-search]]) |
+
+Ne se limiter à une seule plateforme que si l'utilisateur le précise explicitement. Consolider toutes les offres brutes avant de scorer (dédoublonnage par URL vs `candidatures.json`).
 
 ## Etat avant de lancer
 
