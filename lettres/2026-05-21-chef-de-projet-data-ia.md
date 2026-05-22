@@ -1,0 +1,9 @@
+Le poste de Chef de Projet Data & IA chez Atos retient mon attention : piloter des projets data/IA dans un contexte grand groupe, avec les exigences de delivery et de conformité que cela implique, correspond exactement à ce que je fais aujourd'hui en tant que CTO de nocodeia+ et architecte IA souveraine.
+
+Trois éléments de mon parcours répondent directement à ce besoin. D'abord, je conçois et déploie des architectures IA sur trois scénarios (SaaS, self-hosted RGPD, serving LLM on-premise NIS2/ISO 27001) pour des PME et grands comptes : je sais arbitrer entre cloud public, hybride et souverain selon les contraintes réglementaires et budgétaires. Ensuite, j'ai dirigé pendant trois ans la commodity Flight Control du programme Ariane 6 chez ArianeGroup, en pilotant 10 acheteurs et un panel de fournisseurs critiques dans un contexte de restructuration : je suis rodé aux environnements multi-parties prenantes, aux jalons contractuels serrés et au reporting exécutif. Enfin, mes années chez Safran (insourcing Lisbonne-Paris, déploiement de SI en V model, Scrum sur 5 projets pluriannuels) m'ont donné une vraie pratique de la conduite du changement côté équipes techniques et métier.
+
+Ce que j'apporte concrètement à l'équipe : une posture d'architecte qui cadre les choix techniques (LLM, RAG, MLOps, orchestration d'agents) sans perdre de vue le ROI métier, doublée d'une capacité à former et acculturer les sponsors et les utilisateurs finaux. J'ai animé récemment des sessions Comex chez ORPI et Cronite Group : faire descendre la valeur d'un projet IA jusqu'à l'usage est devenu une part importante de mon métier.
+
+Je suis disponible pour échanger sur vos projets en cours et les enjeux spécifiques de la practice Data & IA d'Atos à Bezons.
+
+François Pina

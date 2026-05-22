@@ -12,7 +12,7 @@ Workflow complet : offre -> lettre + CV adaptes -> PDFs -> draft Gmail avec piec
 - `profil_linkedin.md` a la racine du projet
 - `scripts/generate_letter.py` disponible
 - `scripts/manage_candidatures.py` disponible
-- Gmail MCP : `mcp__claude_ai_Gmail__create_draft` (supporte les `attachments` base64)
+- `scripts/create_draft.py` + Apps Script webapp (URL + secret dans `.env`)
 
 ## Etapes
 
@@ -30,7 +30,10 @@ Extraire et structurer :
 - **Description complete** (concatener tous les paragraphes pertinents)
 - **Email de contact** : chercher `mailto:` dans les liens, ou pattern `[\w.+-]+@[\w-]+\.[a-z]{2,}` dans le texte
 
-Si aucun email trouve : informer l'utilisateur et lui demander l'email a utiliser.
+Si aucun email trouve dans l'offre :
+1. Chercher dans **Google Calendar** : `list_events(fullText="<nom contact ou entreprise>")` — l'email figure dans `attendees[].email`
+2. Chercher dans les **messages LinkedIn** (fil du chat Unipile) si la candidature vient d'une mise en relation
+3. En dernier recours seulement : demander a l'utilisateur
 
 ### 2. Generer la lettre + le CV (adapte) + les PDFs
 
@@ -73,7 +76,7 @@ Je vous prie d'agreer, Madame, Monsieur, l'expression de ma consideration distin
 
 Francois Pina
 0679370505
-francoispina@free.fr
+francois@deers.fr
 ```
 
 **Important** : taper le body avec les accents francais corrects (a, e, e, c, etc.) — pas d'ASCII.

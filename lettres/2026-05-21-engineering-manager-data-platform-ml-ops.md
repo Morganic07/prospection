@@ -1,0 +1,9 @@
+Le poste d'Engineering Manager Data Platform & ML Ops m'intéresse parce qu'il combine deux axes que je pratique au quotidien : structurer une plateforme data/ML robuste et faire monter une équipe en maturité opérationnelle, le tout en 100% remote - un mode de travail que j'ai déjà éprouvé sur mes missions actuelles.
+
+Sur le volet plateforme et MLOps, je conçois et déploie chez nocodeia+ des architectures IA sur trois scénarios (SaaS, self-hosted RGPD, serving LLM on-premise NIS2/ISO 27001), avec les contraintes de conformité, d'industrialisation et de coût qui vont avec. Côté management d'équipe technique, j'ai piloté pendant trois ans une organisation de 10 acheteurs sur la commodity Flight Control d'Ariane 6, dans un contexte de restructuration programme et de pression coûts. Plus tôt chez Safran, j'ai géré un portefeuille de 5 projets pluriannuels avec une équipe de 5 chefs de projet, en déployant des pratiques Scrum sur des cycles historiquement en V. Je sais donc structurer une équipe, arbitrer un backlog technique sous contrainte et accompagner une transition de pratiques.
+
+Ce que j'apporte concrètement : une posture d'architecte qui reste proche du code et des choix d'infrastructure (orchestration d'agents, MLOps, serving LLM), doublée d'une posture de formateur - je conçois et anime des formations IA de plusieurs jours pour des Comex et des équipes techniques (ORPI, Cronite Group). Cette double casquette est utile pour un EM : challenger les choix techniques de l'équipe sans déléguer la décision, et faire monter en compétence des profils data/ML sur les sujets LLM et industrialisation. J'ai aussi l'habitude d'interfacer avec des stakeholders métier non techniques, ce qui compte quand la plateforme data doit servir plusieurs lignes produit.
+
+Je suis disponible pour un échange à votre convenance afin de préciser le contexte et les priorités du poste.
+
+François Pina

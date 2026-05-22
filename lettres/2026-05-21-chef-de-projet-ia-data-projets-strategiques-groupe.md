@@ -1,0 +1,9 @@
+Votre poste de Chef de projet IA & Data au sein des projets stratégiques Groupe Ramsay Santé m'intéresse particulièrement : piloter des initiatives IA et data dans un environnement santé hybride correspond exactement à ce que je construis depuis trois ans, à la croisée de l'architecture technique et de la conduite du changement métier.
+
+Trois éléments de mon parcours répondent directement à votre besoin. En tant que CTO de nocodeia+, je conçois et déploie des architectures IA souveraines pour PME et grands comptes selon trois scénarios (SaaS clé en main, self-hosted RGPD, serving LLM on-premise conforme NIS2/ISO 27001) - une expérience directement transposable à un environnement santé où la confidentialité des données est non négociable. Chez ArianeGroup, j'ai piloté la commodity Flight Control du programme Ariane 6 et managé une équipe de 10 acheteurs sur des sous-systèmes critiques, dans un contexte de restructuration et de réduction des coûts : j'y ai appris à tenir un planning, un budget et une qualité dans un environnement multi-acteurs sous forte contrainte réglementaire. En parallèle, j'ai conçu et animé des formations IA complètes pour les comex d'ORPI et Cronite Group, de l'analyse des besoins à l'animation : je sais embarquer des équipes métier qui n'avaient jamais touché à l'IA.
+
+Ce que j'apporterais à vos projets stratégiques : une posture d'architecte capable de cadrer un cas d'usage IA de bout en bout (faisabilité, conformité, intégration aux SI existants), couplée à une vraie pratique du pilotage projet (PMP, expérience Safran et ArianeGroup sur des programmes pluriannuels) et à une exigence pédagogique - faire en sorte que les équipes métier s'approprient ce qui est déployé, pas seulement qu'on le leur livre.
+
+Je serais ravi d'échanger sur vos chantiers prioritaires et la manière dont je pourrais y contribuer.
+
+François Pina

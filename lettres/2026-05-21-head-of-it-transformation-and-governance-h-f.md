@@ -1,0 +1,9 @@
+Votre annonce m'a retenu sur un point précis : piloter la gouvernance, la performance financière et l'efficacité structurelle de la DSI d'un groupe de 55 000 collaborateurs réparti en multi-entités, dans un contexte où NIS2 et AI Act deviennent des contraintes opérationnelles concrètes. C'est exactement le terrain où j'ai construit ma valeur ces dernières années.
+
+Trois éléments de mon parcours résonnent avec votre cahier des charges. Chez ArianeGroup, j'ai dirigé la commodity Flight Control du programme Ariane 6 et managé une équipe de dix acheteurs en pleine restructuration, avec un effort soutenu de réduction des coûts et de rationalisation du panel fournisseurs - vendor & sourcing management appliqué à un environnement build-to-spec exigeant. Chez Safran, j'ai piloté un portefeuille de cinq programmes pluri-annuels et conduit l'insourcing d'une activité de développement logiciel entre Lisbonne et Paris : redesign des processus, transfert de connaissances, refonte du workflow. Aujourd'hui, comme CTO de nocodeia+, je conçois des architectures IA on-premise alignées RGPD, NIS2 et ISO 27001 pour des PME et grands comptes, ce qui m'amène quotidiennement à arbitrer entre Run et Build, à cadrer des design authorities et à transposer COBIT/ITIL/Lean IT en routines exploitables.
+
+Ce que j'apporte à l'équipe : une posture d'architecte qui sait tenir une feuille de route stratégique sans perdre la maille opérationnelle, une capacité à fédérer des acteurs hétérogènes (métier, IT, achats, conformité) et une lecture financière du SI - transparence des coûts, démontrabilité du ROI, discipline portfolio. J'ajoute une vraie posture de formateur : la gouvernance ne tient que si les équipes se l'approprient, et j'ai pris l'habitude de transmettre les cadres autant que de les imposer.
+
+Je serai disponible pour échanger sur la manière dont je peux contribuer à structurer cette fonction chez SPIE.
+
+François Pina

@@ -1,0 +1,9 @@
+Le positionnement d'Estreem - processeur de paiements souverain européen issu de BNP Paribas et BPCE, avec un objectif TOP 3 et un lancement opérationnel en février 2025 - est exactement le type de contexte où la fonction Head of Tech Office prend tout son sens : structurer la Direction Technology pendant qu'elle scale.
+
+Mon parcours croise les trois dimensions du poste. Chez ArianeGroup, j'ai piloté la commodity Flight Control du programme Ariane 6 avec une équipe de 10 acheteurs, en pleine restructuration : rationalisation du panel fournisseurs, réduction des coûts, consolidation des risques sur des sous-systèmes critiques livrés en build-to-spec. Côté delivery et transformation, j'ai dirigé chez Safran l'insourcing d'une activité de développement logiciel de Lisbonne vers Paris (analyse des workflows, redesign de processus, transfert complet de connaissances), puis géré un portefeuille de 5 programmes pluriannuels avec une équipe de chefs de projet, en déployant les pratiques Scrum sur des cycles V historiquement rigides. Côté pilotage économique, j'ai porté le bloc 3 Dirigeant (RNCP) emlyon sur la finance et la gouvernance, complément direct à l'expérience Capex/Opex acquise sur les programmes spatiaux.
+
+Ce que j'apporte au Tech Office : une posture d'architecte qui sait traduire les enjeux stratégiques du CTO en rituels, KPI et standards opérationnels, sans empiler la bureaucratie. Je structure les comités, j'instrumente la performance (trajectoires, reporting consolidé), je coordonne PMO, Product et Finance autour d'un même langage de pilotage. Ma double casquette actuelle - CTO de nocodeia+ sur les architectures IA souveraines et formateur auprès de Comex - m'a entraîné à articuler vision technique et conduite du changement à l'échelle d'une Direction.
+
+Je serais ravi d'échanger sur la structuration du Tech Office et les premiers chantiers à instruire.
+
+François Pina

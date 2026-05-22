@@ -1,0 +1,9 @@
+Le positionnement de Team.is sur la donnée comme moteur produit me parle directement : c'est exactement le terrain où j'opère depuis trois ans, à la croisée de l'architecture data/IA et de l'appropriation par les équipes.
+
+Trois réalisations récentes recoupent votre besoin. Chez nocodeia+, je conçois et déploie des architectures IA pour PME et grands comptes sur trois scénarios (SaaS, self-hosted RGPD, LLM on-premise NIS2/ISO 27001), ce qui suppose une maîtrise de bout en bout de la pile data, du stockage à la mise en production des modèles. Chez ArianeGroup, j'ai piloté une organisation de dix personnes sur la commodity Flight Control d'Ariane 6, avec des objectifs de réduction de coûts et de rationalisation du panel fournisseurs : management d'équipe technique dans un contexte de restructuration, avec des livrables critiques. Et en parallèle, j'interviens comme formateur IA auprès de Comex et d'équipes métier (ORPI, Cronite Group) pour transformer des déploiements techniques en usages concrets - c'est souvent le maillon manquant entre une plateforme data et son ROI.
+
+Ce que j'apporterais à Team.is : une posture d'architecte qui sait à la fois cadrer une roadmap data (gouvernance, MLOps, serving LLM, conformité), structurer une équipe, et embarquer les métiers. Je ne crois pas aux plateformes data qui restent l'affaire d'une équipe centrale - mon réflexe est de construire des outils que les équipes produit et opérations s'approprient. J'ai l'habitude de travailler en mode hybride entre vision long terme et exécution rapide, ce qui est généralement le rythme d'une scale-up.
+
+Je serais heureux d'échanger sur vos enjeux actuels - structuration de l'équipe data, priorités produit, choix d'architecture - et sur la manière dont je pourrais y contribuer.
+
+François Pina

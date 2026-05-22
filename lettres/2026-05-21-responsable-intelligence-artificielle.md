@@ -1,0 +1,9 @@
+Votre recherche d'un Responsable Intelligence Artificielle en hybride à Servon retient mon attention : structurer une fonction IA de bout en bout, du cadrage des cas d'usage au déploiement opérationnel, correspond précisément à ce que je fais aujourd'hui pour mes clients.
+
+En tant que CTO de nocodeia+, je conçois et déploie des architectures IA sur trois scénarios complémentaires : SaaS clé en main, self-hosted RGPD et serving LLM on-premise conforme NIS2/ISO 27001. Cette approche multi-scénarios me permet d'arbitrer rapidement entre time-to-market et souveraineté selon le contexte métier. En parallèle, j'interviens comme formateur IA auprès d'équipes Comex et opérationnelles (ORPI, Cronite Group) sur l'IA générative, l'automatisation de process et l'intégration d'agents dans les workflows existants. Avant cela, j'ai piloté chez ArianeGroup une commodity critique du programme Ariane 6 avec un management de 10 acheteurs, dans un contexte de restructuration et de réduction de coûts - une expérience directement transposable au pilotage d'une fonction transverse sous contraintes.
+
+Ce que j'apporte : une double posture d'architecte et de formateur. Côté architecture, je sais cadrer une feuille de route IA réaliste, choisir entre LLM propriétaires et modèles ouverts auto-hébergés, et orchestrer des agents spécialisés pour comprimer les délais de mise en production. Côté transmission, je structure la montée en compétence des équipes pour que l'IA ne reste pas un sujet d'expert isolé mais devienne un levier que les métiers s'approprient. C'est cette articulation entre construire et faire adopter qui détermine, à mon sens, le ROI réel d'une fonction IA.
+
+Je serais heureux d'échanger sur vos priorités et la trajectoire que vous envisagez pour ce poste.
+
+François Pina

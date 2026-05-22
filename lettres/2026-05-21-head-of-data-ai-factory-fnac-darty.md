@@ -1,0 +1,9 @@
+Le poste de Head of Data & AI Factory chez Fnac Darty m'intéresse parce qu'il combine deux exigences que je traite au quotidien : industrialiser une fabrique data/IA à l'échelle d'un groupe omnicanal et transformer des cas d'usage en valeur métier mesurable, sans céder à l'effet de mode.
+
+Trois éléments de mon parcours répondent directement à ce besoin. Comme CTO de nocodeia+, j'ai conçu et déployé des architectures IA sur trois scénarios différents - SaaS, self-hosted RGPD et serving LLM on-premise NIS2/ISO 27001 - en orchestrant des agents spécialisés pour comprimer les délais de mise en production. Chez ArianeGroup, j'ai piloté une organisation de dix acheteurs sur la commodity Flight Control d'Ariane 6 dans un contexte de restructuration majeure, avec un effort soutenu de réduction des coûts et de rationalisation fournisseurs : j'ai l'habitude des arbitrages budgétaires et de la tenue d'engagements industriels. Côté transmission, j'anime des formations IA de plusieurs jours pour des Comex et des équipes métier (ORPI, Cronite Group), de l'analyse des besoins jusqu'au suivi post-formation.
+
+Ce que j'apporte à une AI Factory : une posture d'architecte qui sait industrialiser (MLOps, plateformes LLM, conformité), une expérience de management dans des organisations matricielles exigeantes, et la conviction que l'adoption métier est ce qui fait la différence entre un POC et un produit. Je sais cadrer un portefeuille, prioriser sur la valeur, et embarquer des équipes techniques et non-techniques sur des objectifs communs. Mon réflexe est de faire disparaître la technologie derrière l'usage : c'est ce qui permet aux directions métier de s'approprier réellement l'IA.
+
+Je serais ravi d'échanger sur la trajectoire que vous donnez à la Factory et sur la façon dont je peux contribuer à vos prochaines étapes.
+
+François Pina

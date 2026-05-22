@@ -1,0 +1,9 @@
+Le poste de Manager Data & AI dédié au secteur public chez Bull résonne directement avec mon parcours : j'ai bâti chez nocodeia+ une offre d'IA souveraine pensée pour des contraintes RGPD, NIS2 et ISO 27001, exactement le terrain de jeu des administrations et opérateurs publics que vous accompagnez.
+
+Côté réalisations, je conçois et déploie aujourd'hui des architectures de serving LLM on-premise pour des PME et grands comptes, sur trois scénarios (SaaS, self-hosted, on-premise souverain), avec une orchestration d'agents spécialisés qui réduit sensiblement les délais de mise en production. En parallèle, j'interviens comme formateur IA auprès d'équipes Comex et opérationnelles (ORPI, Cronite Group) : analyse des besoins, ingénierie pédagogique, animation et suivi - de la stratégie à l'adoption terrain. Avant cela, dix ans chez ArianeGroup et Safran m'ont donné une expérience solide du management d'équipes pluridisciplinaires (jusqu'à 10 personnes), du pilotage de programmes critiques et de la relation avec des donneurs d'ordre publics et institutionnels.
+
+Ce que j'apporte concrètement à votre équipe : une double posture d'architecte et de lead capable de cadrer une trajectoire Data & IA bout en bout (cas d'usage, infrastructure, MLOps, conduite du changement), une exigence forte sur la conformité et la souveraineté des données - sujet incontournable côté public - et une vraie capacité à faire monter en compétence les équipes clientes pour qu'elles s'approprient les solutions livrées. Je suis également à l'aise pour intervenir en avant-vente, structurer des réponses à appel d'offres et arbitrer entre approches LLM, apprentissage profond classique et automatisation pure selon le besoin métier.
+
+Je serais ravi d'échanger sur la feuille de route de votre practice secteur public et la manière dont mon profil peut s'y inscrire.
+
+François Pina
