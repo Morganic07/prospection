@@ -60,12 +60,12 @@ Quand l'utilisateur demande de lancer la recherche sans plus de precision :
 Quand l'utilisateur demande de reprendre / continuer :
 
 1. Lire `candidatures.json` et identifier l'etat :
-   - Combien postulees / candidature prete / a postuler / refusees
+   - Combien postulees / candidature prête / à postuler / refusees
    - Quelle est la derniere page traitee (deduire des URLs)
 2. Proposer les options en respectant le contexte :
-   - **Traiter les "a postuler"** restantes (generer lettre+CV+draft pour celles qui n'ont pas de PDF)
+   - **Traiter les "à postuler"** restantes (generer lettre+CV+draft pour celles qui n'ont pas de PDF)
    - **Passer a la page suivante**
-   - **Generer les drafts manquants** pour les "candidature prete"
+   - **Generer les drafts manquants** pour les "candidature prête"
    - **Stats / vue d'ensemble**
 
 ## Methodes de candidature observees
@@ -228,10 +228,10 @@ Une page = 20 offres. Strategie recommandee pour ne pas exploser le cout Opus :
 python3 scripts/manage_candidatures.py stats
 
 # Liste filtree
-python3 scripts/manage_candidatures.py list --statut "a postuler"
+python3 scripts/manage_candidatures.py list --statut "à postuler"
 
 # Marquer postule
-python3 scripts/manage_candidatures.py update-status "<url>" "postule"
+python3 scripts/manage_candidatures.py update-status "<url>" "postulé"
 
 # Dry-run draft Gmail (sans envoyer)
 python3 scripts/create_draft.py --dry-run --to ... --subject ... --attach ...

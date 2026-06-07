@@ -4,7 +4,25 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## Objectif du projet
 
-Workspace d'aide à la candidature aux offres d'emploi de la fonction publique française. Pas de code applicatif — uniquement des documents, scripts d'extraction et skills Claude.
+Workspace de recherche d'emploi pour François Pina (Head of AI / CTO / Lead Data-IA). Automatisation du workflow complet : veille offres → scoring → lettre + CV adaptés → dépôt ATS → suivi.
+
+## Second cerveau — Routing des informations
+
+| Information | Fichier destination |
+|-------------|---------------------|
+| Profil candidat, préférences, anti-patterns | `ME.md` |
+| Outils, scripts, ATS, conventions nommage | `TOOLS.md` |
+| Contacts recruteurs, DRH, chasseurs de tête | `contacts.jsonl` |
+| Événements globaux (entretiens, relances, décisions) | `history.md` |
+| Info stable sur une entreprise cible | `Entreprises/[X]/knowledge.md` |
+| Historique événements d'une entreprise | `Entreprises/[X]/history.md` |
+| Stratégie candidature, positionnement, cibles | `Strategie/knowledge.md` |
+| Décisions stratégiques datées | `Strategie/history.md` |
+| Statuts candidatures | `candidatures.json` (via `manage_candidatures.py`) |
+| CV source de vérité | `profil_linkedin.md` |
+| Lettres et CV adaptés | `lettres/YYYY-MM-DD-<slug>.md` / `.pdf` |
+
+**Règle :** à la fin de chaque session significative, appeler `/update-memory` pour persister le contexte.
 
 ## Fichiers clés
 
@@ -44,3 +62,4 @@ Activer avec `/choisirleservicepublic-search` ou `/linkedin-profile-sync` selon 
 - **Canaux de dépôt** : 3 cas — bouton « Postuler » natif CSP (formulaire `/candidature/`, upload automatisable, auth FranceConnect manuelle), lien « Postuler sur le site employeur » (ATS externe, 1 compte/plateforme), redirection `/offre-depubliee/` (offre retirée → classer `refusé`). Procédure détaillée dans le skill `lancer-recherche-fp`.
 - **Identifiants FranceConnect/impots.gouv.fr** : jamais stockés ni manipulés, clic d'envoi final laissé à l'utilisateur (cf. mémoire `feedback-franceconnect-handoff`).
 - **MCP `mcp-linkedin`** (scope user, HTTP `https://mcp-linkedin.deers.fr`, OAuth) : passe-plat API Unipile. `account_id` = `J8Wa6cosRSWJwwTpn-RH6Q`. Tous les appels via `mcp__mcp-linkedin__execute-request` ; schéma vérifié dans `docs/superpowers/notes/2026-05-18-linkedin-api-schema.md`.
+- **Statut d'une candidature — croiser avec la source de vérité, pas seulement Gmail** : avant de déclarer un statut (en cours / entretien / refusé), vérifier `history.md`, `Entreprises/[X]/history.md`, `contacts.jsonl` et `candidatures.json`. Gmail ne capture pas les refus donnés à l'oral en fin d'entretien. Why : synthèse du 2026-06-07, Beink classé « entretien en cours » sur la foi du dernier email positif (18 mai) alors que l'entretien du 22 mai s'était soldé par un refus tracé dans `history.md`.

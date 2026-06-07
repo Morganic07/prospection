@@ -134,12 +134,12 @@ Le script retourne `{"ok": true, "draft_id": "...", "draft_url": "..."}`.
 
 Si l'offre est deja dans candidatures.json :
 ```bash
-python3 scripts/manage_candidatures.py update-status "<url>" "candidature prete"
+python3 scripts/manage_candidatures.py update-status "<url>" "candidature prête"
 ```
 
 Sinon ajouter d'abord :
 ```bash
-python3 scripts/manage_candidatures.py add '{"url": "...", "titre": "...", "score_agent": N, "statut": "candidature prete", "date_trouvee": "YYYY-MM-DD"}'
+python3 scripts/manage_candidatures.py add '{"url": "...", "titre": "...", "score_agent": N, "statut": "candidature prête", "date_trouvee": "YYYY-MM-DD"}'
 ```
 
 ### 5. Resume a l'utilisateur
@@ -149,7 +149,7 @@ Candidature preparee pour : [titre] - [employeur]
 - Lettre  : lettres/YYYY-MM-DD-<slug>.md (.pdf)
 - CV      : lettres/YYYY-MM-DD-<slug>-cv.md (.pdf)
 - Draft Gmail cree avec les 2 PDFs en pieces jointes -> [email_destinataire]
-- candidatures.json : statut "candidature prete"
+- candidatures.json : statut "candidature prête"
 ```
 
 ## Pieges a eviter

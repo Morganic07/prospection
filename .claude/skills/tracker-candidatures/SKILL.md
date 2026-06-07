@@ -12,10 +12,10 @@ Toutes les operations lisent/ecrivent `candidatures.json` via `scripts/manage_ca
 | Phrase utilisateur | Commande |
 |---|---|
 | "montre mes candidatures" | `python3 scripts/manage_candidatures.py list` |
-| "montre mes candidatures a postuler" | `python3 scripts/manage_candidatures.py list --statut "a postuler"` |
-| "marque [titre/URL] comme postule" | `python3 scripts/manage_candidatures.py update-status "<url>" "postule"` |
-| "marque [titre/URL] comme refuse" | `python3 scripts/manage_candidatures.py update-status "<url>" "refuse"` |
-| "marque [titre/URL] comme candidature prete" | `python3 scripts/manage_candidatures.py update-status "<url>" "candidature prete"` |
+| "montre mes candidatures a postuler" | `python3 scripts/manage_candidatures.py list --statut "à postuler"` |
+| "marque [titre/URL] comme postule" | `python3 scripts/manage_candidatures.py update-status "<url>" "postulé"` |
+| "marque [titre/URL] comme refuse" | `python3 scripts/manage_candidatures.py update-status "<url>" "refusé"` |
+| "marque [titre/URL] comme candidature prete" | `python3 scripts/manage_candidatures.py update-status "<url>" "candidature prête"` |
 | "supprime [titre/URL]" | Identifier l'URL puis appeler `remove_offre` via python3 -c |
 | "combien j'ai postule ?" | `python3 scripts/manage_candidatures.py stats` |
 
@@ -41,16 +41,18 @@ Presenter sous forme de tableau markdown :
 ```markdown
 | Score | Titre | Statut | Date |
 |-------|-------|--------|------|
-| 8/10  | Expert IA ANSSI | a postuler | 2026-05-13 |
+| 8/10  | Expert IA ANSSI | à postuler | 2026-05-13 |
 ```
 
 Grouper par statut si toutes les candidatures sont affichees.
 
 ## Statuts possibles
 
-`a postuler` -> `candidature prete` -> `postule` -> `refuse`
+`à postuler` -> `candidature prête` -> `postulé` -> `entretien` -> `refusé`
 
-- `date_postulation` est ajoute automatiquement au passage au statut `postule`
+Formes accentuées obligatoires (le script déclenche `date_postulation` sur `"postulé"` exactement). Ne jamais écrire `postule`/`refuse`/`candidature prete` sans accent : cela crée des doublons de statut.
+
+- `date_postulation` est ajoute automatiquement au passage au statut `postulé`
 
 ## Anti-doublon
 
