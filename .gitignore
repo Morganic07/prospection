@@ -7,3 +7,4 @@ venv/
 candidature_prefs.json
 .data/
 .claude/scheduled_tasks.lock
+.superpowers/
