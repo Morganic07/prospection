@@ -8,3 +8,5 @@ candidature_prefs.json
 .data/
 .claude/scheduled_tasks.lock
 .superpowers/
+dashboard.html
+dashboard-preview.png
