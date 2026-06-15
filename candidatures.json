@@ -1981,5 +1981,35 @@
     "cv_pdf": "lettres/2026-06-15-manager-change-ai-m-f-cv.pdf",
     "description": "Change AI Manager - Augmented Change Factory (industrialisation conduite du changement, agents IA, adoption). Paris.",
     "date_postulation": "2026-06-15"
+  },
+  {
+    "url": "https://datawords.hire.trakstar.com/jobs/fk0vpo7",
+    "titre": "Responsable de Projets en IA",
+    "employeur": "Datawords Group",
+    "lieu": "Levallois-Perret (IDF)",
+    "source": "linkedin",
+    "secteur": "prive",
+    "score_agent": 6,
+    "statut": "postulé",
+    "canal": "Trakstar (public)",
+    "lettre_pdf": "lettres/2026-06-15-responsable-de-projets-en-ia.pdf",
+    "cv_pdf": "lettres/2026-06-15-responsable-de-projets-en-ia-cv.pdf",
+    "description": "Responsable de Projets IA - orchestration IA/MCP, Levallois IDF.",
+    "date_postulation": "2026-06-15"
+  },
+  {
+    "url": "https://www.welcometothejungle.com/fr/companies/saegus/jobs/directeur-trice-design-tech-factory_paris_SAEGU_DGjQ6AX",
+    "titre": "Directeur·trice Design & Développement Digital",
+    "employeur": "Saegus",
+    "lieu": "Paris (IDF)",
+    "source": "wttj",
+    "secteur": "prive",
+    "score_agent": 5,
+    "statut": "postulé",
+    "canal": "Teamtailor careers.saegus.com (public)",
+    "lettre_pdf": "lettres/2026-06-15-directeur-trice-design-developpement-digital.pdf",
+    "cv_pdf": "lettres/2026-06-15-directeur-trice-design-developpement-digital-cv.pdf",
+    "description": "Direction Tech Factory (design + dev digital, Data/IA), Paris.",
+    "date_postulation": "2026-06-15"
   }
 ]

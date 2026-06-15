@@ -1,0 +1,9 @@
+Le poste de Senior Product Manager - AI & Digital Workplace chez Pragmatike retient mon attention parce que la promesse - cadrer des cas d'usage IA appliqués et mesurer leur adoption réelle - recoupe précisément ce que je fais depuis deux ans entre nocodeia+ et mes missions de formation.
+
+Comme CTO de nocodeia+, je conçois et déploie des architectures IA pour des PME et des grands comptes sur trois scénarios : SaaS clé en main, self-hosted RGPD, et serving LLM on-premise NIS2/ISO 27001. Mon travail ne s'arrête pas à la livraison technique : j'orchestre des agents spécialisés en workflows agiles pour comprimer le délai entre l'idée et la mise en production, puis je mesure l'usage côté métier. En parallèle, je conçois et anime des formations IA de plusieurs jours pour des comex et des équipes opérationnelles (ORPI, Cronite Group), de l'analyse des besoins jusqu'au suivi post-formation. Avant ça, chez ArianeGroup, j'ai piloté la commodity Flight Control du programme Ariane 6 avec une équipe de 10 acheteurs, dans un contexte de restructuration majeure : cadrer des besoins, arbitrer entre fournisseurs, embarquer engineering et métiers est mon quotidien depuis longtemps.
+
+Ce que je peux apporter à votre éditeur : une double posture architecte IA et product, qui me permet de challenger les cas d'usage proposés par les équipes (faisabilité, coût d'inférence, contraintes RGPD) tout en gardant la mesure de la valeur côté utilisateur. Je sais aussi former et embarquer des équipes qui n'ont jamais touché à un grand modèle de langage, ce qui aide quand l'adoption est l'enjeu principal d'une digital workplace augmentée par l'IA.
+
+Je serais ravi d'échanger sur la roadmap envisagée et sur la trajectoire produit que vous voulez donner à cet éditeur B2B.
+
+François Pina
