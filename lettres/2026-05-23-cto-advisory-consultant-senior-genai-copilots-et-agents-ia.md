@@ -1,0 +1,9 @@
+L'annonce de votre équipe GenAI, qui a généré plus de 10 M€ de chiffre d'affaires en un an autour des Copilots et agents autonomes, correspond exactement au type de mission que je conduis aujourd'hui auprès de CTO et de comités exécutifs.
+
+En tant que CTO de nocodeia+, je conçois et déploie des architectures IA sur trois scénarios : SaaS clé en main, self-hosted RGPD et serving LLM on-premise sous contraintes NIS2 / ISO 27001. J'orchestre des agents spécialisés en workflows pour comprimer les délais de mise en production. En parallèle, j'interviens en formation acculturation IA auprès de comités de direction (ORPI, Cronite Group) sur l'identification d'opportunités Copilot et l'intégration d'agents dans les processus métier. Côté grand compte, j'ai piloté chez ArianeGroup une commodity de 10 acheteurs sur Ariane 6, dans un contexte de restructuration programme avec objectifs forts de réduction de coûts et de rationalisation de panel - un terrain proche de ce que vivent vos clients CTO sur leurs plans de transformation.
+
+Ce que j'apporte à votre practice : une posture d'architecte capable de cadrer un plan de transformation IA bout en bout (cartographie des cas d'usage, choix d'architecture Azure / Power Platform vs. agents sur mesure, trajectoire de déploiement, conduite du changement), doublée d'une vraie expérience pédagogique pour embarquer les sponsors et les équipes métier. Mon parcours ingénieur (Centrale Nantes, ISAE-SUPAERO) et mes responsabilités successives chez Thales, Safran et ArianeGroup me permettent de dialoguer en confiance avec des CTO de grands groupes sur des sujets de gouvernance, de sécurité et de ROI.
+
+Je serais ravi d'échanger sur la manière dont je pourrais contribuer à vos missions CTO Advisory et au passage à l'échelle de l'offre GenAI de Wavestone.
+
+François Pina

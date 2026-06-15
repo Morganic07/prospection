@@ -1,0 +1,9 @@
+Le positionnement d'INOCO sur les plateformes agentiques en production et les architectures RAG à l'échelle correspond exactement à ce que je construis depuis deux ans chez nocodeia+, et le rôle de Lead Tech en squad mixte est la posture où j'apporte le plus de valeur.
+
+Côté réalisations concrètes : chez nocodeia+, j'ai conçu et déployé des architectures IA souveraines selon trois scénarios (SaaS, self-hosted RGPD, serving LLM on-premise conforme NIS2/ISO 27001), avec orchestration d'agents spécialisés en workflows pour comprimer les délais de mise en production. Sur le volet GenAI appliqué, j'interviens en formation auprès d'équipes Comex (ORPI, Cronite Group) et tech, ce qui m'oblige à structurer en permanence les bonnes pratiques : évaluation, guardrails, gestion des hallucinations, maîtrise des coûts d'inférence. Côté pilotage de programmes complexes, mon parcours antérieur (Head of Procurement Flight Control Ariane 6, management d'une équipe de 10, programmes Safran et Thales en environnement critique) m'a forgé une discipline d'architecte : choix structurants assumés, observabilité, sécurité, scalabilité non négociables.
+
+Ce que j'apporte à une squad INOCO : une double posture architecte / formateur qui sert directement la mission. Référent technique capable de trancher sur les choix structurants (LangChain/LangGraph, BDD vectorielles, MCP/A2A, Kubernetes, OTEL, Langfuse/MLflow) et de tenir la barre face au client. Mentor d'AI Engineers sur la rigueur d'ingénierie GenAI (évaluation systématique, guardrails, coûts), avec l'habitude de transmettre. Et contributeur naturel à la structuration du pôle expertise : standards, montée en compétences, animation de meet-ups - c'est ce que je fais déjà, en interne comme en externe.
+
+Disponible pour échanger sur vos sujets agentiques en cours et la dynamique du pôle.
+
+François Pina

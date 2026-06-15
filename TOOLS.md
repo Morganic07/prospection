@@ -1,0 +1,64 @@
+# TOOLS.md — Workflow et conventions du projet postuler-gouv
+
+## Scripts principaux
+
+| Script | Usage |
+|--------|-------|
+| `scripts/generate_letter.py` | Génère lettre + CV adapté + PDFs via Opus 4.7 |
+| `scripts/manage_candidatures.py` | CRUD sur `candidatures.json` (add, list, update-status, stats) |
+| `scripts/create_draft.py` | Crée un brouillon Gmail avec PJ via Apps Script webapp |
+
+## Nommage des fichiers
+
+- **Lettres/CV :** `lettres/YYYY-MM-DD-<slug-poste>.md` / `.pdf`
+- **CV adapté :** `lettres/YYYY-MM-DD-<slug-poste>-cv.md` / `.pdf`
+- **Entretiens :** `entretiens/YYYY-MM-DD-<entreprise>.md`
+
+## Canaux de dépôt de candidatures
+
+| Canal | Workflow |
+|-------|----------|
+| choisirleservicepublic.gouv.fr (natif) | Playwright → formulaire `/candidature/` → FranceConnect manuel par l'utilisateur |
+| ATS externe (SmartRecruiters, SAP SF, Workday) | Playwright → formulaire ATS → Claude remplit tout sauf login initial + clic final |
+| Email direct | `scripts/create_draft.py` → brouillon Gmail → l'utilisateur envoie |
+| FranceConnect / impots.gouv.fr | **Auth manuelle uniquement** — jamais stocker identifiants |
+
+## ATS connus par entreprise
+
+| Entreprise | ATS |
+|------------|-----|
+| Eviden/Atos | SAP SuccessFactors (`career5.successfactors.eu`) — compte `francois@deers.fr` / mdp dans gestionnaire |
+| Accenture | Workday |
+| Devoteam | SmartRecruiters |
+| Capgemini | SmartRecruiters probable |
+| Sopra Steria | Taleo probable |
+| Wavestone | Greenhouse probable |
+
+## MCP disponibles
+
+- **Playwright** : `mcp__plugin_playwright_playwright__*` — scraping, remplissage ATS
+- **LinkedIn (Unipile)** : `mcp__mcp-linkedin__*` — profil, messages, posts, offres
+- **Gmail** : `mcp__claude_ai_Gmail__*` — lecture drafts (NE PAS utiliser pour créer des drafts avec PJ)
+- **Google Calendar** : `mcp__claude_ai_Google_Calendar__*` — entretiens, RDV recruteurs
+
+## Conventions drafts Gmail
+
+- **Toujours** utiliser `scripts/create_draft.py` (pas le MCP Gmail) pour les candidatures avec PJ
+- Corps du mail : **court** (6 lignes max) — la lettre est en PJ, ne pas la dupliquer
+- Sujet : `Candidature - [Titre] (Réf. XXX) - François Pina` (tirets simples, pas d'em-dash)
+
+## Skills disponibles
+
+| Skill | Commande | Usage |
+|-------|----------|-------|
+| Recherche FP | `/choisirleservicepublic-search` | Scraping offres fonction publique |
+| Recherche LinkedIn | `/linkedin-search` | Veille offres/posts LinkedIn via Unipile |
+| Sync profil | `/linkedin-profile-sync` | Mise à jour profil_linkedin.md |
+| Générer candidature | `/generate-candidature` | Lettre + CV adapté + draft Gmail |
+| Tracker | `/tracker-candidatures` | Statuts candidatures.json |
+| Mise en mémoire | `/update-memory` | Fin de session — persistance contexte |
+| Auto-amélioration | `/self-improve` | Capture d'erreurs récurrentes |
+
+## Règle de création de skill
+
+Si un workflow est expliqué 2× dans la même semaine → créer un skill dans `.claude/skills/<nom>/SKILL.md`.

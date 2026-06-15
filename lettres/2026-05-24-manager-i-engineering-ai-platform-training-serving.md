@@ -1,0 +1,9 @@
+Votre annonce a retenu mon attention pour une raison précise : construire une plateforme de training et serving de foundation models à l'échelle Datadog, c'est exactement le type de chantier où l'enjeu n'est pas seulement la prouesse technique, mais l'industrialisation et l'adoption par les équipes qui s'en servent au quotidien.
+
+Mon parcours combine les deux dimensions que demande ce poste. Côté management technique, j'ai dirigé une équipe de 10 acheteurs sur la commodity Flight Control d'Ariane 6 chez ArianeGroup, en pleine restructuration du programme, avec un objectif explicite de rationalisation et de réduction des coûts. Côté infrastructure et IA, je conçois et déploie aujourd'hui chez nocodeia+ des architectures de serving de LLM on-premise sous contraintes NIS2 et ISO 27001, avec orchestration d'agents spécialisés en workflows agiles pour réduire les délais de mise en production. J'interviens également comme architecte sur des projets d'automatisation métier et de MLOps pour PME et grands comptes.
+
+Ce que j'apporte à votre équipe : une posture d'architecte qui reste hands-on sur les code reviews et les design reviews, doublée d'une exigence de transmission. J'anime des formations IA de plusieurs jours pour des Comex (ORPI, Cronite Group), ce qui m'oblige à clarifier en permanence les choix techniques et leur UX. Je sais arbitrer entre dette technique, vélocité produit et fiabilité du serving, et j'ai l'habitude de travailler en interface étroite avec des équipes infrastructure core. Mon anglais professionnel et mon expérience d'environnements multi-sites internationaux (Safran Paris/Lisbonne, ArianeGroup, Thales) me permettent de fonctionner naturellement dans une organisation comme la vôtre.
+
+Je serais ravi d'échanger sur la roadmap Training & Serving et la manière dont je pourrais contribuer à la faire grandir, autant côté équipe que côté plateforme.
+
+François Pina

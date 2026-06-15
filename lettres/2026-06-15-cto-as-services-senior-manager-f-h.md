@@ -1,0 +1,9 @@
+Le rôle de CTO as Services chez Akvize m'intéresse parce qu'il combine deux choses que j'ai pratiquées séparément jusqu'ici : l'audit technique 360° et l'accompagnement de C-Levels en transformation, dans un cadre d'opérations M&A.
+
+Côté audit et rationalisation, j'ai piloté chez ArianeGroup la commodity Flight Control du programme Ariane 6, en rationalisant le panel fournisseurs et en réduisant les coûts sur des sous-systèmes critiques (vannes, moteurs électriques, électronique de navigation), tout en manageant une équipe de 10 acheteurs dans un contexte de restructuration majeure. Côté architecture et modernisation du SI, je conçois aujourd'hui chez nocodeia+ des plateformes IA déclinées sur trois scénarios opérationnels : SaaS clé en main, self-hosted RGPD, et serving LLM on-premise conforme NIS2 et ISO 27001, ce qui me permet de cadrer rapidement les risques cyber, souveraineté et scalabilité d'une cible. Plus tôt, chez Safran, j'ai mené l'insourcing d'une activité de développement logiciel de Lisbonne vers Paris (analyse de workflow, redesign de process, transfert de connaissance), une logique très proche des diagnostics post-acquisition et des plans de synergies.
+
+Ce que j'apporte à l'équipe Tech Advisory : la double posture architecte et formateur. Je peux challenger un CEO ou un directeur technique sur la dette d'architecture, l'organisation produit, le delivery, puis traduire le diagnostic en plan de modernisation actionnable et chiffré. La partie formation et conduite du changement me sert dans les workshops C-Level : faire émerger les enjeux réels plutôt que les réponses convenues, et embarquer les équipes internes sur la trajectoire retenue. Habitué aux dossiers confidentiels et techniquement variés, je suis à l'aise sur des évaluations courtes, denses et orientées décision.
+
+Je serais heureux d'échanger sur les missions à venir et la façon dont mon parcours peut s'intégrer à votre cabinet.
+
+François Pina

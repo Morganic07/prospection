@@ -1,0 +1,9 @@
+Votre positionnement cloud et HPC souverains bas-carbone, avec workloads IA/inférence GPU, recoupe directement ce que je construis chez nocodeia+ : des architectures LLM on-premise conformes NIS2 et ISO 27001 pour des clients qui ne peuvent pas dépendre d'un hyperscaler. Le poste de Product Manager Infrastructure m'intéresse parce qu'il combine deux choses que je sais articuler : la rigueur d'une roadmap IaaS gouvernée (CAPEX/OPEX, releases, scalabilité) et la conception d'un parcours self-service qui rende l'infrastructure invisible pour l'utilisateur final.
+
+Trois éléments de mon parcours répondent au besoin. Côté produit IaaS, je conçois et déploie chez nocodeia+ trois scénarios de serving IA (SaaS clé en main, self-hosted RGPD, on-premise souverain) avec leur gouvernance technique : versioning firmware/software, runbooks de migration, alignement avec les comités de direction des clients. Côté architecture, j'ai piloté chez ArianeGroup la commodity Flight Control d'Ariane 6 (10 acheteurs, sous-systèmes critiques propulsion en build-to-spec), où j'ai géré le triptyque coûts/risques/scalabilité dans un programme sous contrainte de restructuration. Côté écosystème DevOps, j'orchestre quotidiennement des stacks Kubernetes, Docker et Terraform pour des automatisations agentiques en production.
+
+Ce que j'apporte concrètement à l'équipe Products & Solutions : une posture d'architecte qui sait passer du parcours de provisioning (commande vers VM, dashboard monitoring, KVM/VNC, snapshots) à la modélisation pricing avec Finance, sans perdre le fil métier. J'ai aussi une vraie pratique d'enablement commercial et de formation, utile pour outiller les équipes ventes sur les benchmarks, les démos et le support de niveau 3. Mon réflexe est de documenter ce que je conçois pour que d'autres puissent le faire tourner sans moi.
+
+Je serais ravi d'échanger sur la roadmap actuelle de la ligne IaaS et les arbitrages techniques en cours.
+
+François Pina

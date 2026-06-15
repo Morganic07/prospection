@@ -1,0 +1,9 @@
+Le poste de Senior Engineering Manager AI Delivery chez Ekimetrics retient mon attention parce qu'il combine deux choses que je pratique au quotidien : faire passer des projets IA à l'échelle, et structurer des équipes capables de tenir cette échelle dans la durée.
+
+Trois éléments de mon parcours répondent directement à votre besoin. D'abord, en tant que CTO de nocodeia+, je conçois et déploie des architectures IA sur trois scénarios distincts (SaaS, self-hosted RGPD, serving LLM on-premise NIS2/ISO 27001), avec une exigence forte sur le delivery : compression des cycles de mise en production via des agents spécialisés orchestrés en workflows agiles. Ensuite, chez ArianeGroup, j'ai managé une organisation de 10 acheteurs sur la commodity Flight Control d'Ariane 6, dans un contexte de restructuration majeure du programme, avec des résultats mesurables sur la réduction des coûts et la rationalisation du panel. Enfin, j'ai piloté chez Safran l'insourcing d'une activité de développement logiciel de Lisbonne vers Paris (analyse des workflows, transfert complet de connaissances et de données), un exercice qui exige exactement la rigueur de delivery attendue sur des projets IA clients.
+
+Ce que j'apporte à l'équipe Ekimetrics : une posture d'architecte qui ne se contente pas de la stack (Databricks, Snowflake, MLOps) mais qui questionne l'usage et le ROI côté métier, et un réflexe de formateur qui structure la montée en compétence des équipes au passage. Je suis convaincu qu'un Engineering Manager IA efficace doit autant savoir trancher sur un choix d'architecture que faire grandir ses ingénieurs sur les sujets émergents (RAG, agents, fine-tuning de grands modèles de langage).
+
+Je serais heureux d'échanger sur la manière dont je peux contribuer à votre delivery IA et à la structuration de vos équipes AI Engineering.
+
+François Pina

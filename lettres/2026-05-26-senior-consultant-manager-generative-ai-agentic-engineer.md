@@ -1,0 +1,9 @@
+Votre offre m'intéresse parce qu'elle dépasse le stade du POC : industrialiser des plateformes GenAI, orchestrer des architectures multi-agents et structurer le MCPOps correspondent exactement à ce que je construis depuis dix-huit mois.
+
+En tant que CTO de nocodeia+, je conçois et déploie des architectures IA sur trois scénarios opérationnels : SaaS clé en main, self-hosted RGPD, et serving LLM on-premise sous contraintes NIS2 / ISO 27001. Les pipelines RAG, l'orchestration d'agents spécialisés (LangChain, FastMCP, OpenAI SDK) et la conformité réglementaire ne sont pas des sujets théoriques pour moi : ce sont les livrables que je signe. Côté transmission, j'ai conçu et animé des formations IA complètes pour ORPI et Cronite Group, du Comex aux équipes techniques, sur l'intégration d'agents dans les workflows existants. Côté industrialisation, mes vingt ans en aérospatial (ArianeGroup, Safran, Thales) m'ont appris à passer du prototype à la série avec les exigences de sûreté qui vont avec ; je transpose aujourd'hui cette rigueur au cycle MLOps / LLMOps.
+
+Ce que j'apporterais à la BU AI : une posture d'architecte capable de cadrer une plateforme GenAI multi-cloud et souveraine, un réflexe d'industrialisation hérité de programmes critiques, et une vraie pratique du mentoring. J'aime travailler avec des juniors sur du concret, leur faire toucher les LLM, les agents, les pipelines RAG, et les rendre autonomes vite. L'avant-vente et la veille technologique font déjà partie de mon quotidien chez nocodeia+, dans des contextes PME comme grands comptes.
+
+Je serais heureux d'échanger sur la trajectoire de la BU AI et la façon dont mon profil peut contribuer à vos missions clients comme à votre dynamique interne.
+
+François Pina

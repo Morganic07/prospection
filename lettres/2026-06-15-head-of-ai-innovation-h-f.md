@@ -1,0 +1,9 @@
+La création d'un Lab IA dans un cabinet conseil m'intéresse particulièrement : c'est exactement le type de structure que je construis aujourd'hui chez nocodeia+, et que je sais faire passer du POC isolé à une practice qui génère du revenu récurrent.
+
+Trois éléments de mon parcours répondent directement au besoin. D'abord, j'ai monté et je dirige la practice IA de nocodeia+, cabinet spécialisé en IA souveraine et automatisation : architecture sur trois scénarios (SaaS, self-hosted RGPD, LLM on-premise NIS2/ISO 27001), delivery client, structuration commerciale de l'offre. Ensuite, je conçois et anime de A à Z des formations IA de plusieurs jours pour des comex et équipes métier (ORPI, Cronite Group) : analyse de besoin, ingénierie pédagogique, animation, suivi. C'est ce que recouvre la partie acculturation d'un Lab. Enfin, côté management, j'ai piloté une équipe de 10 acheteurs sur la commodity Flight Control d'Ariane 6 dans un contexte de restructuration et de réduction de coûts : recruter, structurer, tenir des engagements clients sous contrainte forte, je l'ai fait.
+
+Ce que j'apporte concrètement à l'équipe : une posture d'architecte qui sait passer du cadrage à la mise en production (MLOps, agents spécialisés en workflows, LLM on-premise), une vraie capacité à transmettre - le Lab IA n'aura d'impact que si les consultants montent en compétence vite et si les clients comprennent ce qu'ils déploient -, et une lecture business assumée : je sais structurer une offre, la chiffrer, la vendre, et arbitrer ce qui mérite ou non d'être industrialisé dans la practice.
+
+Le format cabinet conseil avec un Lab à structurer correspond au moment où j'ai envie de mettre mon expérience au service d'un collectif plus large que celui de nocodeia+. Je serais ravi d'échanger sur votre vision du Lab et sur la trajectoire à 12-18 mois que vous visez.
+
+François Pina

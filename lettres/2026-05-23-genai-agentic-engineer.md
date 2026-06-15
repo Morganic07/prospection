@@ -1,0 +1,9 @@
+Le poste de GenAI & Agentic Engineer chez Wavestone retient mon attention parce que vous industrialisez des plateformes GenAI multi-cloud et on-premise avec une vraie exigence MLOps/LLMOps, ce qui correspond exactement à ce que je construis au quotidien depuis deux ans.
+
+En tant que CTO de nocodeia+, je conçois et déploie des architectures IA sur trois scénarios complémentaires : SaaS clé en main, self-hosted RGPD et serving LLM on-premise sous contraintes NIS2 / ISO 27001. Les briques que vous citez - LangChain, LangGraph, FastMCP, pipelines RAG, observabilité - sont précisément celles que j'assemble pour des PME et grands comptes, avec des agents spécialisés orchestrés en workflows pour comprimer les délais de mise en production. Côté ingénierie système, mes années chez ArianeGroup et Safran m'ont entraîné à livrer des sous-systèmes critiques dans des environnements normés : j'y ai piloté la commodity Flight Control d'Ariane 6 (équipe de 10 acheteurs, panel fournisseurs rationalisé) et insourcé une activité de développement logiciel de Lisbonne à Paris. Cette double culture - architecture exigeante et delivery industriel - est ce que j'apporte sur les sujets GenAI.
+
+Ce que je peux apporter à votre équipe : une posture d'architecte capable de cadrer une plateforme multi-agents de bout en bout (du choix des modèles à l'observabilité et au CI/CD), doublée d'un rôle de formateur qui accélère la montée en compétence des consultants et des équipes clientes. J'anime aujourd'hui des formations IA pour des comex (ORPI, Cronite Group) et je sais transformer une démo agentique en pratique opérationnelle pour des métiers qui n'ont jamais touché à l'IA.
+
+Je serais ravi d'échanger sur vos projets en cours et la manière dont je peux contribuer aux missions GenAI de Wavestone.
+
+François Pina

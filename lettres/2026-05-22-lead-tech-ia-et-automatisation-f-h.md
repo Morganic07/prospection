@@ -1,0 +1,11 @@
+Le passage de pilotes IA à des solutions industrialisées au sein d'une équipe transverse dédiée, en lien direct avec Architecture, Cloud et Sécurité, correspond exactement à ce que je construis depuis deux ans chez nocodeia+ et en mission de conseil.
+
+En tant que CTO de nocodeia+, je conçois et déploie des architectures IA sur trois scénarios complémentaires : SaaS clé en main, self-hosted RGPD et serving LLM on-premise sous contraintes NIS2/ISO 27001. Concrètement, cela signifie passer d'un POC LLM à une chaîne reproductible : patterns de RAG, observabilité, gouvernance des prompts, gestion du cycle de vie des modèles, intégration avec le SI existant. J'ai porté ce travail jusqu'à l'industrialisation chez des clients PME et grands comptes, en coordination avec leurs équipes sécurité et conformité. Côté automatisation, je combine briques low-code, OCR et orchestration d'agents pour des cas d'usage métier (back-office, traitement documentaire, workflows de validation), avec un souci constant de robustesse opérationnelle plutôt que de démonstration.
+
+Avant l'IA, j'ai piloté chez ArianeGroup la commodity Flight Control d'Ariane 6 (10 acheteurs, sous-systèmes critiques de propulsion) et conduit chez Safran plusieurs projets de transformation numérique entre sites français et allemands. Cette expérience d'architectures complexes en environnement régulé est directement transposable à un acteur assurantiel : cadrer, faire dialoguer des parties prenantes très différentes, tenir des standards. À ce socle, j'ajoute aujourd'hui une posture de formateur (acculturation IA Comex chez ORPI et Cronite Group), utile pour diffuser les patterns réutilisables et faire monter en compétences les équipes qui exploiteront les solutions.
+
+Ce que je peux apporter à Abeille Assurances : un référent technique capable de cadrer les architectures IA et d'automatisation, de définir des standards tenables dans la durée, et de faire le pont avec les équipes Architecture, Cloud, Sécurité et métiers sans perdre de vue l'objectif d'industrialisation.
+
+Je serais heureux d'échanger sur vos priorités à 12 mois.
+
+François Pina

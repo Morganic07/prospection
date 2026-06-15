@@ -55,6 +55,25 @@ Le script :
 
 Le CV est genere **specifiquement pour cette offre** (pas un dump generique).
 
+### 2bis. Passe de relecture orthographique (OBLIGATOIRE, avant le draft)
+
+Les modeles generent le texte d'un seul jet, sans se relire : des fautes d'orthographe, d'accord et d'accents passent. Avant de creer le draft, faire une **passe de relecture dediee** sur les deux fichiers MD generes (lettre ET CV).
+
+Procedure :
+1. `Read` le `lettre_md` et le `cv_md` retournes par le script.
+2. Relire et corriger **uniquement** : orthographe, grammaire, accords, accents, ponctuation.
+3. Appliquer les corrections avec `Edit` (modifications ciblees, pas de reecriture).
+
+**Regle critique — ne PAS toucher :**
+- les **acronymes et sigles** metier : MLOps, LLM, RAG, NLP, TAL, CTO, DGFiP, ISAE-SUPAERO, etc. Ce sont des termes voulus, pas des fautes.
+- les **noms propres** (personnes, entreprises, ecoles, produits, references d'offre).
+- les **termes techniques anglais** assumes (on-premise, fine-tuning, prompt, embedding...).
+- la **structure, le ton et le fond** : cette passe corrige la forme, pas le contenu.
+
+En cas de doute sur un terme (acronyme rare, nom de produit) : **le laisser tel quel**. Mieux vaut ne pas corriger qu'introduire une erreur dans un sigle metier.
+
+Cette passe est distincte de la relecture **factuelle** (calques de traduction, dates, diplomes) decrite a l'etape 3 : faire les deux.
+
 ### 3. Creer le draft Gmail avec pieces jointes (via Apps Script)
 
 **Ne PAS utiliser `mcp__claude_ai_Gmail__create_draft` en inline** : la limite de taille des tool calls corrompt les base64 > ~20KB.

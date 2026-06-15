@@ -1,0 +1,9 @@
+Le poste de Chef de Produit Data IA MCO & Opérations chez Safran Analytics m'intéresse parce qu'il croise deux dimensions que je pratique au quotidien : l'exploration de données en langage naturel via LLM et l'optimisation de process industriels - un terrain que je connais après quinze ans passés chez Safran Electronics & Defense puis ArianeGroup.
+
+Sur la partie produit Data/IA, je conçois et déploie chez nocodeia+ des architectures LLM on-premise pour des clients soumis à des contraintes de souveraineté (RGPD, NIS2, ISO 27001), incluant des interfaces d'exploration de données en langage naturel pour des équipes métier non techniques. Côté industriel, j'ai piloté chez ArianeGroup la commodity Flight Control du programme Ariane 6 (10 acheteurs, sous-systèmes critiques en build-to-spec), avec un effort permanent de rationalisation des coûts et du panel fournisseurs - une logique très proche du MCO et de la rentabilité économique d'un portefeuille produits. Auparavant, chez Safran Electronics & Defense, j'ai conduit plusieurs projets de transformation numérique transverses entre sites français et allemands, dont l'insourcing complet d'une activité de développement logiciel de Lisbonne vers Paris.
+
+Ce que j'apporte à la squad : une posture d'architecte-lead capable de tenir une roadmap produit en arbitrant valeur métier, dette technique et coûts d'infrastructure (FinOps), tout en restant opérationnel auprès des Data Engineers, Data Scientists et UX Designers. Mon expérience de formateur IA (ORPI, Cronite Group) me permet aussi de faire monter en compétence les utilisateurs finaux sur les outils livrés, ce qui est souvent le maillon faible du MCO d'un produit data.
+
+Je connais Châteaufort et l'écosystème Safran de l'intérieur, ce qui devrait permettre une prise de poste rapide. Je serais ravi d'échanger sur les enjeux concrets de la squad et la roadmap à venir.
+
+François Pina

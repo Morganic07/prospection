@@ -1,0 +1,9 @@
+L'intitulé « Global Director, AI for Operations » résonne directement avec mon parcours : 16 ans dans l'aérospatial (Thales, Safran, ArianeGroup) à industrialiser des systèmes critiques, puis 4 ans à déployer de l'IA générative et des architectures *on-premise* en environnement réglementé. La perspective de porter cette transformation sur les opérations mondiales de TE Connectivity, sur des chaînes MES/QMS/OEE à fort enjeu de qualité et de cadence, correspond à ce que je sais faire et à ce qui m'intéresse.
+
+Côté réalisations concrètes : chez ArianeGroup, j'ai piloté la commodity Flight Control d'Ariane 6 (10 acheteurs, sous-systèmes critiques de propulsion en build-to-spec) dans un contexte de restructuration programme et de réduction des coûts. Chez Safran Electronics & Defense, j'ai mené plusieurs projets de transformation numérique entre sites français et allemands, dont l'insourcing complet d'une activité de développement logiciel de Lisbonne à Paris. Aujourd'hui, comme CTO de nocodeia+, je conçois des architectures IA sur trois scénarios (SaaS, *self-hosted* RGPD, serving LLM *on-premise* NIS2/ISO 27001) et j'orchestre des agents spécialisés pour comprimer les délais de mise en production. En parallèle, je forme des Comex et des équipes techniques (ORPI, Cronite Group) sur les usages IA et MLOps.
+
+Ce que je peux apporter à l'équipe : une posture d'architecte qui assume la complexité industrielle plutôt que de la masquer derrière des démos, une expérience réelle du déploiement de LLM en environnement contraint (souveraineté, conformité, *latency*), et la capacité à recruter, structurer et faire monter en compétence une équipe globale. Je sais aussi travailler avec les métiers : les meilleurs cas d'usage IA pour les opérations viennent des chefs d'équipe terrain, pas des slides.
+
+Je serais ravi d'échanger sur la feuille de route IA Operations de TE Connectivity et sur la façon dont je peux y contribuer.
+
+François Pina

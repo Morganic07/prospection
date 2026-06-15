@@ -1,0 +1,9 @@
+L'annonce du Tech Domain Lead Sales Preparation chez Veepee m'a accroché sur un point précis : la règle "no roadmap without AI" et la transformation agentique d'un domaine de 90 personnes. C'est exactement le type de mandat où j'opère aujourd'hui - faire passer une organisation d'une logique projet IA isolée à une production industrielle pilotée par des agents.
+
+Depuis 2024, je conçois et déploie chez nocodeia+ des architectures IA souveraines pour PME et grands comptes sur trois scénarios (SaaS, self-hosted RGPD, LLM on-premise NIS2/ISO 27001), avec orchestration d'agents spécialisés en workflows agiles. Côté transformation, j'ai dirigé chez ArianeGroup une organisation de 10 acheteurs sur la commodity Flight Control d'Ariane 6 dans un contexte de restructuration majeure, avec un effort soutenu de réduction des coûts et de rationalisation du panel fournisseurs - une situation proche, en posture, de ce que demande un Tech Domain Lead accountable sur ses business outcomes. Plus tôt, chez Safran, j'ai piloté l'insourcing complet d'une activité de développement logiciel de Lisbonne vers Paris : refonte des process, transfert de connaissance, équipe Scrum reconstruite.
+
+Ce que j'apporte concrètement à votre domaine : une lecture pragmatique de l'IA appliquée (pas la hype, pas le PoC qui ne sort jamais), une capacité à arbitrer entre build interne et briques sur étagère, et une posture d'architecte-formateur. Sur des sujets comme la production de contenu scalable, le merchandising algorithmique ou le pricing IA, la difficulté n'est pas le modèle - c'est l'appropriation par les équipes Sales Creation et Sales Production. C'est mon terrain : faire en sorte que la technologie disparaisse derrière l'usage, et que les tribes pilotent elles-mêmes leur roadmap agentique.
+
+Je serais ravi d'échanger sur la vision 3 ans du domaine et sur la manière dont je peux contribuer à l'exécution.
+
+François Pina

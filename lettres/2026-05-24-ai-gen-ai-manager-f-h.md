@@ -1,0 +1,9 @@
+Le positionnement d'Accenture Data & AI sur les Centres d'Excellence IA et les Factories chez les grands comptes industriels et bancaires correspond exactement à ce que je construis aujourd'hui chez nocodeia+ : passer de la preuve de concept à l'industrialisation, avec une exigence de conformité et d'appropriation par les métiers.
+
+En tant que CTO de nocodeia+, je conçois et déploie des architectures IA sur trois scénarios (SaaS clé en main, self-hosted RGPD, serving LLM on-premise NIS2/ISO 27001) pour des PME et grands comptes. J'orchestre des agents spécialisés en workflows pour comprimer les délais de mise en production - une logique de Factory que je transpose aussi bien sur cloud public (AWS, GCP, Azure) qu'en environnement souverain. En parallèle, j'interviens comme formateur IA auprès de Comex (ORPI, Cronite Group) sur l'acculturation et l'intégration d'agents dans les workflows existants : la dimension Responsible AI et conduite du changement n'est pas un add-on, c'est le coeur du déploiement.
+
+Avant cette bascule complète vers l'IA, j'ai dirigé pendant trois ans la commodity Flight Control du programme Ariane 6 chez ArianeGroup (10 acheteurs, sous-systèmes critiques de propulsion, restructuration programme). J'ai aussi piloté chez Safran Electronics & Defense des projets de transformation numérique et le rapatriement d'une activité de développement logiciel de Lisbonne à Paris. Ce que j'apporte à une équipe Accenture : la capacité à tenir simultanément la posture d'architecte (LLM, LangChain, orchestration multi-agents, MLOps) et celle de manager senior face à des clients industriels et financiers exigeants, avec un anglais professionnel opérationnel.
+
+Le rôle de Manager - cadrage stratégique, architecture, pilotage de la relation client, structuration de Factories - recoupe précisément ma trajectoire. Je serais ravi d'en discuter.
+
+François Pina

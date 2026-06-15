@@ -41,7 +41,10 @@ prioritaire).
 **Réponse envoyée (2026-05-22) :**
 > Partant pour l'échange, disponible en semaine matin ou fin d'après-midi, lui demande de proposer un créneau.
 
-**Prochaine étape :** attendre qu'il propose un créneau de visio → handoff (François confirme dispo).
+**Visio terminée (2026-05-22) :**
+Vincent a proposé de contacter **Jérôme Berr** (Senior Consultant MacAnders, Paris) de la part de François. Invitation LinkedIn envoyée à Jérôme Berr le 2026-05-22 (invitation_id : `7463597135301668864`). En attente d'acceptation.
+
+**Prochaine étape :** attendre acceptation de Jérôme Berr → envoyer message d'approche en mentionnant la mise en relation de Vincent Raynaud.
 
 ---
 

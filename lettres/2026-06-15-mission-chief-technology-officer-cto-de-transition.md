@@ -1,0 +1,9 @@
+Votre recherche d'un CTO de transition pour structurer une HealthTech SaaS B2B en environnement régulé recoupe directement le travail que je mène depuis deux ans : poser les fondations techniques et de conformité d'éditeurs qui doivent passer du prototype à un produit auditable.
+
+En tant que CTO de nocodeia+, je conçois et déploie des architectures sur trois scénarios (SaaS, self-hosted RGPD, *on-premise* NIS2/ISO 27001), avec l'enjeu permanent de tenir à la fois la cadence produit et les exigences réglementaires. Avant cela, j'ai piloté chez ArianeGroup la commodity Flight Control d'Ariane 6, donc des sous-systèmes critiques *build-to-spec* livrés dans un cadre normatif lourd, en encadrant une équipe de dix personnes. Côté Safran Electronics & Defense, j'ai conduit des transformations numériques sur des programmes embarqués aéronautique et défense, et géré le rapatriement d'une activité de développement logiciel entre Lisbonne et Paris (analyse de flux, refonte de processus, transfert de connaissances). Ces environnements partagent l'ADN d'un dispositif médical régulé : traçabilité, gestion des risques, documentation comme preuve, gouvernance de bout en bout.
+
+Ce que je peux apporter à Satelia sur une mission de transition : une direction technique qui tient la route avec les équipes en place, une remise à plat de l'architecture sous l'angle conformité (qualité documentaire, cycle de vie logiciel, sécurité), la structuration des rituels et de la gouvernance produit-tech, et la montée en compétences des équipes via une posture de formateur que j'exerce déjà auprès de Comex et d'équipes métier. Mon double profil ingénieur-dirigeant (Centrale Nantes, ISAE-SUPAERO, Bloc 3 Dirigeant emlyon) me permet d'arbitrer aussi bien sur la roadmap technique que sur les enjeux de financement et de gouvernance.
+
+Je serais ravi d'échanger sur le périmètre de la mission, le TJM cible et les modalités de démarrage.
+
+François Pina

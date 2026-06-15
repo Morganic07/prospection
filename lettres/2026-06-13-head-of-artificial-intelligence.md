@@ -1,0 +1,9 @@
+Le poste de Head of Artificial Intelligence chez Aurel BGC m'intéresse parce qu'il combine deux exigences que je traite déjà au quotidien : déployer des systèmes LLM en environnement régulé et installer l'usage côté front-office, pas seulement la technologie.
+
+Comme CTO de nocodeia+, je conçois des architectures IA souveraines pour PME et grands comptes sur trois scénarios : SaaS clé en main, self-hosted RGPD et serving LLM on-premise sous contraintes NIS2 et ISO 27001. Concrètement, cela couvre le *context engineering*, les *eval frameworks*, les garde-fous, l'orchestration d'agents spécialisés en workflows, et le pilotage coût/qualité associé. En parallèle, j'interviens comme formateur IA auprès d'équipes métier et de comités exécutifs (ORPI, Cronite Group) : analyse des besoins, ingénierie pédagogique, animation et suivi post-formation. C'est exactement la boucle adoption, feedback, amélioration continue que vous décrivez côté enablement. Sur la dimension delivery critique, j'ai dirigé chez ArianeGroup la commodity Flight Control d'Ariane 6 avec une équipe de 10 personnes, sur des sous-systèmes de propulsion build-to-spec, dans un contexte de restructuration majeure du programme.
+
+Ce que j'apporte à l'équipe, c'est cette posture combinée : architecte capable de cadrer un pipeline LLM de bout en bout (API design, MLOps, prototypage full-stack, déploiement en environnement régulé), lead pour traduire des enjeux C-Suite et front-office en produits IA production-grade, et formateur pour ancrer l'usage et faire monter les équipes. Le contexte EMEA et le secteur brokerage et marchés financiers m'intéressent particulièrement, parce que la valeur d'un système IA se mesure à ce qu'il change dans le flux de travail réel des opérateurs, pas à sa sophistication technique.
+
+Je serai disponible pour échanger sur vos priorités sur les premiers mois et sur la structuration du pipeline de demande régional.
+
+François Pina

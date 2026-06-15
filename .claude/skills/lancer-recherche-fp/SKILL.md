@@ -39,6 +39,26 @@ Et lister les URLs deja vues pour exclusion :
 python3 -c "import json; d=json.load(open('candidatures.json')); print(len(d), 'urls connues'); [print(' -', o['url']) for o in d]"
 ```
 
+### Dedoublonnage par ENTREPRISE (obligatoire, pas seulement par URL)
+
+Le filtrage par URL ne suffit PAS : une meme entreprise peut publier plusieurs offres
+(URLs differentes) et un process peut deja etre en cours. **Toujours faire un second
+passage par nom d'employeur normalise**, et ALERTER l'utilisateur (sans postuler) si
+l'entreprise a deja une candidature, surtout avec statut `entretien` /
+`candidature prête` / process en cours.
+
+```bash
+# Lister les entreprises deja candidatees + leur statut (referentiel anti-doublon)
+python3 -c "import json; d=json.load(open('candidatures.json')); [print(o.get('statut','?'),'|',o.get('employeur','')) for o in sorted(d,key=lambda o:o.get('employeur','').lower())]"
+```
+
+Avant de proposer/generer/deposer une offre, comparer son employeur (normalise :
+minuscules, sans suffixe juridique) a cette liste. Si match → **ne pas postuler sans
+prevenir** ; montrer le poste et le statut existant. Why : le 2026-06-15, j'allais
+faire repostuler chez UpSlide (offre Recruitee) alors qu'une candidature UpSlide etait
+deja **en entretien** (URL LinkedIn differente) — risque de retomber sur la meme RH avec
+un process en cours. Cf. [[feedback-dedoublonnage-par-entreprise]].
+
 ## Mode "lancer" (debut de session)
 
 Quand l'utilisateur demande de lancer la recherche sans plus de precision :
@@ -127,6 +147,9 @@ Découverte via le skill [[welcometothejungle-search]]. Pipeline :
    1 offre isolée : `score_agent.py`.
 6. Tri, présentation, STOP (sélection utilisateur).
 7. Génération : `python3 scripts/generate_letter.py --registre prive '<offre_json>'`
+   puis **passe de relecture orthographique** sur lettre.md + cv.md avant tout
+   dépôt (cf. `generate-candidature` étape 2bis : corriger orthographe/grammaire/
+   accents, **ne pas toucher** acronymes/noms propres/termes techniques).
 8. Dépôt handoff WTTJ (ci-dessous).
 9. Tracker : statut + `source=wttj`, `secteur=prive`.
 
@@ -171,6 +194,9 @@ Découverte via le skill [[linkedin-search]]. Pipeline (canal Jobs) :
    le lot continue ; sortie déjà triée). 1 offre isolée : `score_agent.py`.
 6. Tri, présentation, STOP (sélection utilisateur).
 7. Génération : `python3 scripts/generate_letter.py --registre prive '<offre_json>'`
+   puis **passe de relecture orthographique** sur lettre.md + cv.md avant tout
+   dépôt (cf. `generate-candidature` étape 2bis : corriger orthographe/grammaire/
+   accents, **ne pas toucher** acronymes/noms propres/termes techniques).
 8. Dépôt selon le **canal réel de l'offre** :
    - **Email de candidature fourni** (ex. post « candidatures à `x@y.fr` »,
      ATS qui n'est qu'un mailto) → poursuivre le workflow comme en FP :

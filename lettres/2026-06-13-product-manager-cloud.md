@@ -1,0 +1,9 @@
+L'orientation de Modular vers une plateforme cloud compute qui donne aux développeurs GenAI une visibilité fine sur performance, coût et exécution résonne directement avec le travail que je mène depuis deux ans sur le serving de modèles de langage en production.
+
+En tant que CTO de nocodeia+, je conçois et déploie des architectures IA sur trois scénarios : SaaS clé en main, self-hosted RGPD, et serving LLM on-premise NIS2/ISO 27001. Cette diversité m'a obligé à raisonner en permanence sur les compromis entre performance d'inférence, coût, latence et maîtrise opérationnelle, exactement ce qu'une plateforme comme la vôtre doit exposer à ses utilisateurs. En parallèle, j'interviens comme formateur IA auprès d'équipes Comex (ORPI, Cronite Group), ce qui m'a appris à transformer une stack technique dense en quelque chose que des utilisateurs avancés peuvent réellement piloter. Plus en amont, à ArianeGroup, j'ai porté la commodity Flight Control du programme Ariane 6 avec une équipe de 10 acheteurs sur des sous-systèmes critiques en build-to-spec, dans un contexte de restructuration majeure : un terrain qui m'a structuré sur la rigueur roadmap, jalons et métriques de succès.
+
+Ce que j'apporte à l'équipe produit Cloud : une posture d'architecte capable de lire les contraintes engineering (compilation, runtime, accélérateurs) sans s'y perdre, une discipline de priorisation data-informed héritée du spatial, et une capacité à dialoguer aussi bien avec les équipes infra qu'avec des développeurs GenAI avancés et des partenaires hardware. Mon expérience de formateur me permet en plus de structurer la documentation, les exemples et les patterns d'adoption qui font passer une plateforme du POC à l'usage récurrent.
+
+Je serais heureux d'échanger sur la vision et la roadmap de la Cloud Platform, et sur la manière dont je peux contribuer à en accélérer l'adoption auprès des clients entreprise.
+
+François Pina

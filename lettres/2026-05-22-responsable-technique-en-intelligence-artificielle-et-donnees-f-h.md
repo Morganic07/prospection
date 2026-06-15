@@ -1,0 +1,9 @@
+Le poste de Responsable technique IA et Données pour la Business Line RCP retient mon attention, en particulier la mission d'intégration de l'IA dans des produits de radiocommunication avec un vrai focus sur la mise en production - c'est précisément ce qui m'intéresse aujourd'hui : faire passer l'IA du prototype à l'embarqué opérationnel.
+
+Mon parcours croise directement les enjeux du poste. Chez Thales, j'ai piloté pendant huit ans des programmes d'avionique embarquée critique (logiciel d'atterrissage micro-ondes, co-rédaction des MOPS d'interopérabilité air/sol, brevet US 20020041203 sur la correction de QDM de navigation) - je connais les contraintes du temps réel, de la qualification et des environnements tactiques. Chez ArianeGroup, j'ai dirigé pendant trois ans la commodity Flight Control d'Ariane 6 avec une équipe de 10 acheteurs, gérant des sous-systèmes critiques en build-to-spec dans un contexte de restructuration majeure. Aujourd'hui, comme CTO de nocodeia+, je conçois des architectures IA souveraines incluant du serving LLM on-premise sous contraintes NIS2 et ISO 27001, et j'orchestre des agents spécialisés pour comprimer les délais de mise en production.
+
+Ce que j'apporte concrètement : la double posture architecte/lead que demande un rôle de CDAIO. Côté technique, capacité à arbitrer sur des stacks IA en environnement contraint (souveraineté, embarqué, criticité) et à dialoguer d'égal à égal avec un laboratoire comme CortAIx. Côté équipe, expérience du management d'organisations techniques en transformation et de la montée en compétences - aujourd'hui je forme des Comex et des équipes métier (ORPI, Cronite Group) à l'acculturation IA, ce qui rejoint la mission de développement de la culture Data & IA dans la BL.
+
+Je connais la maison Thales et son exigence d'ingénierie. Je serais heureux d'échanger sur la feuille de route Data & IA de la BL RCP.
+
+François Pina

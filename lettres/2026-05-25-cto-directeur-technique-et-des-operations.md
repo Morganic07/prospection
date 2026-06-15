@@ -1,0 +1,9 @@
+Le poste de CTO/Directeur Technique et des Opérations m'intéresse pour une raison précise : porter la transformation technologique d'un éditeur edtech LMS sur l'axe IA, automatisation et DevSecOps, dans un contexte cloud OVH/Azure avec une exigence ISO 27001. C'est exactement le terrain sur lequel j'opère aujourd'hui.
+
+Trois éléments de mon parcours répondent directement à votre besoin. Comme CTO de nocodeia+, je conçois et déploie des architectures IA sur trois scénarios - SaaS, self-hosted RGPD et serving LLM on-premise sous contraintes NIS2/ISO 27001 - en orchestrant des agents spécialisés pour comprimer les délais de mise en production. Chez ArianeGroup, j'ai piloté une organisation de dix acheteurs sur les sous-systèmes critiques d'Ariane 6, en pleine restructuration programme, avec un effort soutenu de réduction des coûts et de rationalisation du panel fournisseurs : c'est ce type de pilotage d'équipe pluridisciplinaire et de performance économique que je sais tenir. Côté delivery, j'ai conduit chez Safran l'insourcing complet d'une activité de développement logiciel de Lisbonne vers Paris - analyse des flux, refonte des process, transfert intégral de la connaissance - puis déployé Scrum sur un portefeuille de cinq programmes pluriannuels.
+
+Ce que j'apporte à une équipe de treize personnes répartie entre Dev, Infra, Support et CSM : une posture d'architecte qui sait arbitrer entre dette technique et roadmap produit, un réflexe formateur pour faire monter les équipes sur les usages réels des LLM (automatisation du support, productivité interne) plutôt que sur la démonstration technologique, et une culture sécurité/conformité acquise dans le spatial et la défense, transposable à un référentiel ISO 27001 RGPD.
+
+Je serais heureux d'échanger sur la feuille de route technique et opérationnelle que vous envisagez pour les douze prochains mois.
+
+François Pina

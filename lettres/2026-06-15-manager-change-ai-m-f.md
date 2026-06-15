@@ -1,0 +1,9 @@
+L'approche Augmented Change Factory de Magellan Consulting résonne directement avec ce que je construis depuis deux ans chez nocodeia+ : industrialiser l'accompagnement IA en combinant agents spécialisés, méthodologie produit et montée en compétence des équipes.
+
+Mon parcours croise les trois dimensions de ce poste. Comme CTO de nocodeia+, je conçois et déploie des architectures IA souveraines pour PME et grands comptes, en orchestrant des agents en workflows agiles pour comprimer les délais de mise en production. En parallèle, j'interviens en formateur IA auprès de Comex et d'équipes opérationnelles (ORPI, Cronite Group) : analyse des besoins, ingénierie pédagogique, cas pratiques, suivi post-formation. Cette double posture, architecte et formateur, me permet de tenir le fil entre la conception des offres produit et leur appropriation réelle par les utilisateurs. Côté management, j'ai dirigé une équipe de 10 acheteurs chez ArianeGroup sur le programme Ariane 6, dans un contexte de restructuration et de rationalisation, et j'ai piloté chez Safran l'insourcing complet d'une activité de développement logiciel de Lisbonne à Paris. Je sais embarquer une équipe, structurer une méthode et la déployer en conditions réelles.
+
+Ce que j'apporterais à l'Augmented Change Factory : la capacité à transformer un cadre méthodologique en offres produit concrètes, l'expérience du déploiement d'agents IA en environnement contraint (RGPD, NIS2, ISO 27001), et une posture de référent technique capable de former les consultants, de challenger les choix d'architecture et de tenir la relation client en français comme en anglais. Mon expérience aérospatiale m'a appris à industrialiser sans perdre la qualité, et mon expérience d'éditeur à itérer vite sans casser ce qui marche.
+
+Je serais ravi d'échanger sur la trajectoire de l'Augmented Change Factory et sur la façon dont je peux contribuer à son déploiement.
+
+François Pina

@@ -1,0 +1,9 @@
+Le poste de Directeur Technique de la BU Défense et Secteur Public chez Thales me parle directement : l'enjeu de cohérence technologique sur des programmes régaliens critiques, doublé du pilotage des offres Cloud de confiance et IA souveraine, recoupe exactement ce que je construis depuis trois ans.
+
+Côté réalisations, trois points résonnent avec votre besoin. Chez ArianeGroup, j'ai piloté la commodity Flight Control d'Ariane 6 en build-to-spec, avec une équipe de 10 acheteurs sur des sous-systèmes critiques (vannes, électronique de navigation) dans un contexte de restructuration majeure de programme - donc la mécanique d'arbitrage technique sous contraintes calendaires et budgétaires. Chez Thales, j'ai déjà opéré sur l'embarqué aéronautique (atterrissage micro-ondes, co-rédaction des MOPS AIR/GROUND, brevet US 20020041203 A1) puis sur la coordination de lignes produit où j'ai divisé par deux les coûts projet par massification achats. Aujourd'hui, comme CTO de nocodeia+, je conçois et déploie des architectures IA selon trois scénarios - SaaS, self-hosted RGPD, et serving LLM on-premise avec exigences NIS2/ISO 27001 - directement transposables à un cadre SecNumCloud / HDS.
+
+Ce que j'apporte à l'équipe : une posture d'architecte qui sait redescendre au niveau code et remonter au niveau Comex. J'ai l'habitude de sécuriser des offres complexes en phase de bid, d'arbitrer des priorités techniques transverses et de fédérer des experts de haut niveau autour d'enjeux de conformité et de souveraineté. La dimension formation que je porte en parallèle (Comex ORPI, Cronite) me sert à diffuser la culture technique au-delà du cercle des sachants, ce qui est utile quand il faut convaincre des DSI ministérielles.
+
+Disponible pour un échange à votre convenance.
+
+François Pina

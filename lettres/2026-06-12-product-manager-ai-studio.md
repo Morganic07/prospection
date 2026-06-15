@@ -1,0 +1,9 @@
+Mistral AI Studio s'attaque à un problème que je rencontre sur chaque projet d'agent en production : passer du POC à des systèmes gouvernés, observables et durables. L'angle « AI Registry, observabilité full-stack, exécution durable d'agents » recouvre exactement les briques qui manquent aujourd'hui aux équipes que j'accompagne en souverain.
+
+Sur les trois dernières années, j'ai construit en tant que CTO de nocodeia+ une offre articulée autour de trois scénarios de déploiement : SaaS clé en main, self-hosted RGPD, et serving LLM on-premise NIS2 / ISO 27001. J'ai défini la roadmap produit, prototypé les workflows d'agents (Next.js, Python, orchestration), et porté la conformité jusqu'à la signature client. En parallèle, j'anime des formations IA pour des Comex (ORPI, Cronite Group), ce qui m'oblige à traduire les trade-offs techniques (latence, coût token, garde-fous, traçabilité) en arbitrages business lisibles. Avant cela, chez ArianeGroup, j'ai piloté la commodity Flight Control d'Ariane 6 avec une équipe de 10 personnes sur des sous-systèmes critiques : gouvernance, panel fournisseurs, arbitrages coût / risque / délai dans un environnement très contraint et ambigu.
+
+Ce que j'apporte à la squad : une lecture produit ancrée dans la pratique d'architecte (je code, je prototype, je débogue des chaînes d'agents), un réflexe de formateur pour aligner engineering, design et go-to-market sur un vocabulaire commun, et une habitude de naviguer dans l'incertitude héritée du spatial et de l'entrepreneuriat. Sur la dimension Enterprise, je connais les attentes des DSI grands comptes en matière de souveraineté, d'audit et de gouvernance des modèles, sujets qui structurent directement la proposition de valeur de l'AI Studio et son go-to-market.
+
+Je serais ravi d'échanger sur la feuille de route AI Studio et sur la manière dont je peux contribuer à l'accélérer.
+
+François Pina

@@ -1,0 +1,9 @@
+Le poste de CPTO intérim chez Sinay m'intéresse parce qu'il combine trois enjeux que j'aime traiter ensemble : tenir une roadmap produit en phase de croissance, structurer une architecture IA/data sur un domaine métier exigeant (le maritime environnemental), et stabiliser une équipe tech/produit/data sur un horizon court de 6 mois. C'est exactement le format de mission où un intérim apporte de la valeur : arriver vite, décider, transmettre.
+
+Côté architecture IA, je conçois et déploie aujourd'hui chez nocodeia+ des plateformes sur trois scénarios (SaaS, self-hosted RGPD, serving LLM on-premise NIS2/ISO 27001), avec une exigence de conformité forte. Cette grille s'applique directement aux problématiques de souveraineté de données d'un acteur qui traite de la donnée environnementale et maritime. Côté management de programme complexe, j'ai dirigé la commodity Flight Control d'Ariane 6 (10 acheteurs, sous-systèmes critiques de propulsion) dans une période de restructuration majeure, en arbitrant simultanément roadmap, coûts et panel fournisseurs. Côté transformation, j'ai piloté chez Safran des intégrations IT/business multi-sites (France/Allemagne) et un insourcing complet d'activité logicielle Lisbonne-Paris.
+
+Ce que j'apporterais à Sinay sur ces 6 mois : une posture d'architecte qui tranche sur la stack IA/data sans la sur-ingénierer, un management direct des leads tech/produit/data avec un rituel de décision lisible, et une capacité à former l'organisation aux choix faits, pour que rien ne reparte avec moi à la fin du mandat. Mon objectif sur un intérim n'est pas de marquer le poste, c'est de le rendre tenable pour la personne qui prendra la suite.
+
+Je suis disponible immédiatement, basé en Île-de-France, mobile sur Caen en mode hybride, et habitué aux formats freelance avec engagement opérationnel fort. Je serais ravi d'échanger sur le périmètre exact et les premières priorités identifiées.
+
+François Pina

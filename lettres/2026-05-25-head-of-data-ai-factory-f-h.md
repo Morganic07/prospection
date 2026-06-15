@@ -1,0 +1,9 @@
+Le pilotage d'une Data & AI Factory de 50+ experts au service du COMEX et des métiers Fnac Darty, avec des cas d'usage concrets comme la recommandation, la prédiction et la réparabilité, correspond précisément à la posture que je construis depuis trois ans entre architecture IA et conduite du changement.
+
+Chez nocodeia+, je conçois et déploie des architectures IA sur trois scénarios (SaaS, self-hosted RGPD, serving LLM on-premise NIS2/ISO 27001) pour des PME et grands comptes, en orchestrant des agents spécialisés pour comprimer les délais de mise en production. En parallèle, j'interviens comme formateur IA auprès de Comex et d'équipes métier (ORPI, Cronite Group) sur l'IA générative, l'automatisation de process et l'intégration d'agents dans les workflows existants. Avant cela, chez ArianeGroup, j'ai dirigé une équipe de 10 acheteurs sur la commodity Flight Control d'Ariane 6 dans un contexte de restructuration majeure, avec des objectifs lourds de réduction de coûts et de rationalisation panel - donc un vrai pilotage budgétaire et politique dans un environnement complexe et multi-sites.
+
+Ce que je peux apporter à la Data & AI Factory : une vision technique solide sur les grands modèles de langage, l'apprentissage profond, le MLOps et les architectures agentiques, couplée à une capacité à structurer une organisation produit (data scientists, engineers, architectes, product managers) et à arbitrer entre cas d'usage à fort impact. Je suis particulièrement à l'aise dans les contextes où il faut conjuguer souveraineté de la donnée, gouvernance, et adoption métier réelle - là où la technologie disparaît derrière l'usage. La posture architecte/lead/formateur que j'incarne permet à la fois de construire le socle et de faire monter en compétence les équipes et le COMEX sur ces sujets.
+
+Je serais ravi d'échanger sur la feuille de route Data & IA de Fnac Darty et la manière dont je peux contribuer à son exécution.
+
+François Pina

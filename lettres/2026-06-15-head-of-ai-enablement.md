@@ -1,0 +1,9 @@
+Votre poste de Head of AI Enablement croise précisément les deux postures que j'occupe au quotidien depuis deux ans : architecte IA quand il faut construire, formateur quand il faut transmettre, et le fait qu'il soit rattaché au CEO indique que vous traitez l'IA comme un sujet d'entreprise, pas comme une brique technique isolée.
+
+En tant que CTO de nocodeia+, j'ai conçu et déployé des architectures IA sur trois scénarios (SaaS, self-hosted RGPD, LLM on-premise NIS2/ISO 27001), en orchestrant des agents spécialisés pour comprimer les délais de mise en production. En parallèle, j'anime des formations IA de plusieurs jours pour des Comex et des équipes opérationnelles (ORPI, Cronite Group) : analyse des besoins, ingénierie pédagogique, supports, animation, suivi. C'est le même cycle que celui d'un programme d'enablement company-wide : identifier les cas d'usage à fort ROI, cadrer l'architecture, former les équipes à se les approprier. Avant cela, chez ArianeGroup, j'ai piloté une organisation de 10 acheteurs dans une restructuration majeure du programme Ariane 6, et chez Safran j'ai mené plusieurs insourcing et transformations digitales entre sites français et allemands : la conduite du changement à l'échelle, je l'ai pratiquée sur des environnements bien plus rigides qu'un éditeur SaaS.
+
+Ce que j'apporterais à UpSlide : une posture d'architecte qui sait dimensionner une gouvernance IA sans la sur-ingénierer, un réflexe pédagogique pour que l'adoption ne repose pas uniquement sur quelques champions internes, et l'habitude de travailler à la fois sur le cadre (politiques, garde-fous, choix de modèles) et sur le terrain (cas d'usage, automatisations métier, mesure d'impact). Le contexte finance de votre cible client m'est familier via mes années en gestion de programmes industriels exigeants.
+
+Je serais ravi d'échanger sur votre feuille de route IA et la manière dont je pourrais l'accélérer.
+
+François Pina

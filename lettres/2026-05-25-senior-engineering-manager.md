@@ -1,0 +1,9 @@
+Votre plateforme ORO et le modèle Impact Teams end-to-end m'intéressent particulièrement : c'est exactement le type d'architecture AI-native que je construis aujourd'hui chez nocodeia+, où la friction entre développement et run disparaît au profit de l'ownership produit.
+
+Trois éléments de mon parcours répondent directement à vos enjeux. Comme CTO de nocodeia+, je conçois et déploie des architectures IA souveraines pour PME et grands comptes sur trois scénarios (SaaS, self-hosted RGPD, LLM on-premise NIS2/ISO 27001), avec orchestration d'agents spécialisés en workflows agiles - une pratique directement transposable à votre ThursdAI et à votre exigence safe-by-design. Chez ArianeGroup, j'ai managé pendant trois ans une équipe de 10 acheteurs sur la commodity Flight Control d'Ariane 6, dans un contexte de restructuration majeure : rationalisation panel, pilotage par métriques coûts/délais, arbitrages quotidiens sur des sous-systèmes critiques livrés en build-to-spec. Côté craft logiciel, j'ai piloté plusieurs programmes embarqués chez Safran et Thales (Scrum, V-model, portfolio de 5 projets sur 2-4 ans), avec un focus constant sur la barre qualité et le coaching technique des équipes.
+
+Ce que j'apporterais à vos deux squads : une posture de tech leader manager qui sait challenger une décision d'architecture sans court-circuiter l'ownership de l'équipe, l'habitude d'installer des rituels lean qui tiennent dans la durée (pas des cérémonies de façade), et une lecture FinOps native héritée à la fois de mes années achats grands comptes et de mon travail actuel sur le serving LLM - où chaque token compte et où le cost per outcome est un sujet quotidien. Je sais aussi recruter et faire grandir : à la fois élever la barre à l'embauche et coacher les profils en place pour qu'ils prennent leur place dans un modèle AI-builder généralisé.
+
+Je serais ravi d'échanger sur votre feuille de route 2025 et la montée en charge sur l'Allemagne.
+
+François Pina
