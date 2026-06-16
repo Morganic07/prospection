@@ -45,6 +45,8 @@ Conçois et déploie des architectures IA sur 3 scénarios : SaaS clé en main, 
 
 Orchestre des agents spécialisés en workflows agiles pour comprimer les délais de mise en production et garantir la conformité réglementaire des déploiements.
 
+Innovation sur le déploiement de clusters GPU pour le serving de LLM, avec un coût environ 5 fois inférieur à ce que l'on trouve dans les grands groupes.
+
 ---
 
 ### Formateur IA — DEERS (Freelance)
@@ -152,6 +154,20 @@ Project Manager of microwave landing embedded software. Co-writer of the "Minimu
 Reverse engineering for portability of embedded software landing functionalities for civilian and military aircrafts.
 
 **Brevet :** US 20020041203 A1 — *"Method and device to correct the variation in the QDM of a navigation system"*
+
+---
+
+## Projets
+
+### Prospector
+
+Outil de prospection LinkedIn piloté en langage naturel par un agent IA. L'utilisateur exprime sa cible et son intention en langage courant ; l'agent planifie et orchestre l'ensemble du pipeline de prospection de bout en bout.
+
+---
+
+### Assistant de recherche documentaire souverain
+
+Moteur de recherche documentaire 100% souverain (aucun appel à un service externe) qui répond à des questions métier à partir d'une base de fiches pratiques. Architecture à l'état de l'art en deux étages (retrieve-then-rerank) : (1) un retrieval hybride combinant recherche lexicale (TF-IDF / BM25) et sémantique par embeddings (multilingual-e5-small, avec chunking des fiches longues), fusionnées par pondération des scores ; (2) un re-ranking par cross-encoder (CamemBERT) qui relit chaque paire question/fiche en attention croisée pour réordonner les meilleurs candidats. Pertinence validée par une évaluation rigoureuse (Top-1, Recall@3, MRR) sur plus de 1 400 questions réelles, avec un gain de précision mesuré face aux approches classiques.
 
 ---
 
