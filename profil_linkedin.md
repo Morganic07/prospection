@@ -17,6 +17,8 @@ C'est ce qui m'a amené à rejoindre nocodeia+ en tant que CTO, pas pour vendre 
 
 Aujourd'hui je passe mes journées entre deux postures complémentaires : architecte IA quand il faut construire (infra souveraine, LLM on-premise, automatisations métier), formateur quand il faut transmettre.
 
+Concrètement, je conçois et déploie des systèmes IA de bout en bout : RAG avancé (retrieval hybride + re-ranking par cross-encoder), agents orchestrés, et serving de LLM on-premise sur clusters GPU optimisés. Souveraineté, conformité (RGPD, NIS2) et maîtrise des coûts au coeur de chaque architecture.
+
 Ce qui me motive : les projets où la technologie disparaît derrière l'usage. Quand une équipe qui n'avait jamais touché à l'IA commence à automatiser ses propres process, c'est là que le travail a du sens.
 
 📍 Île de France • France entière • Remote
@@ -49,22 +51,16 @@ Innovation sur le déploiement de clusters GPU pour le serving de LLM, avec un c
 
 ---
 
-### Formateur IA — DEERS (Freelance)
-*Janvier 2026 → présent*
-
-Formation acculturation IA Comex (ORPI, Cronite Group)
-
----
-
-### CTO Nocodeiaplus.fr — DEERS (Self-employed)
-*Janvier 2026 → présent*
-
-Architecte IA souveraine | MLOps | Automatisation | Formation
-
----
-
 ### Founder — DEERS
 *Mai 2024 → présent · Paris et périphérie*
+
+Fondateur de DEERS, structure spécialisée en IA souveraine, automatisation et formation pour PME et grands comptes. Je conçois et déploie des solutions IA de bout en bout : assistants documentaires (RAG avancé), agents d'automatisation métier, et serving de LLM on-premise. J'accompagne aussi dirigeants et équipes dans leur montée en compétence IA.
+
+**Projets représentatifs :**
+
+- **Serving LLM on-premise pour un éditeur cybersécurité.** Mise en production d'un modèle open-weight (Qwen3, ~35B) comme moteur de première intention pour une trentaine d'utilisateurs, en remplacement d'une API propriétaire. Couche d'abstraction model-agnostic (modèle interchangeable sans toucher aux usages), routing des requêtes par criticité avec escalade vers un modèle frontière sur les cas complexes, et pipelines d'évaluation pour valider la qualité en continu. Enjeu central : le découplage souverain, la donnée sensible ne sort jamais de l'infrastructure.
+
+- **Moteur de recherche documentaire fiscale souverain (POC pour une administration centrale).** Système qui retrouve, parmi plus d'une centaine de fiches pratiques, la plus pertinente pour une question d'usager en langage naturel, 100% on-premise (aucun appel à un service externe). Architecture à l'état de l'art en deux étages : retrieval hybride (lexical TF-IDF/BM25 + sémantique par embeddings avec chunking des fiches longues) puis re-ranking par cross-encoder. Pertinence validée par une évaluation rigoureuse (Top-1, Recall@3, MRR) sur plus de 1 400 questions, avec un gain significatif de précision face aux approches classiques.
 
 [app.deers.fr](https://app.deers.fr/en)
 
