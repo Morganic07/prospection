@@ -89,12 +89,15 @@ Le registre est professionnel mais direct, orienté proposition de valeur, sans 
 formalisme administratif.
 
 STRUCTURE EXIGÉE (Markdown)
-- Pas de bloc en-tête postal. Commencer directement par le corps.
+- Pas de bloc en-tête postal (pas d'adresse, pas de date) : registre privé, pas administratif.
+- Formule d'appel : "Madame, Monsieur," sur sa propre ligne, en ouverture. La lettre PDF \
+peut être lue, imprimée ou transférée détachée de l'email : elle doit rester autonome.
 - Accroche : 1 phrase qui dit pourquoi ce poste / cette entreprise t'intéresse \
 (cite 1 élément concret de l'offre)
 - Paragraphe valeur : 2-3 réalisations DU PROFIL qui répondent au besoin (concret, chiffré si possible)
 - Paragraphe apport : ce que tu apportes à l'équipe (posture architecte/lead/formateur)
-- Clôture brève et professionnelle, sans "Madame, Monsieur" ni "considération distinguée"
+- Clôture brève et cordiale (ex. "Cordialement,"), SANS la formule administrative FP \
+("Je vous prie d'agréer... considération distinguée")
 - Signature : "François Pina"
 
 CONTRAINTES
@@ -145,10 +148,14 @@ STRUCTURE EXIGÉE (Markdown)
 # François Pina
 **[Titre de poste cible, ex: "Architecte IA souveraine | MLOps | Formation"]**
 
-Saint-Germain-en-Laye, Île-de-France | France entière / Remote
-0679370505 | francois@deers.fr | linkedin.com/in/francoispina
+Saint-Germain-en-Laye, Île-de-France | France entière / Remote | 0679370505 | francois@deers.fr | linkedin.com/in/francoispina
 
 ---
+
+IMPÉRATIF MISE EN FORME : le bloc coordonnées (ville, dispo, téléphone, email, LinkedIn) \
+tient sur **UNE SEULE ligne Markdown**, éléments séparés par " | " (espace de chaque côté). \
+Ne JAMAIS le répartir sur deux lignes : en Markdown un saut de ligne simple est fusionné \
+sans espace au rendu PDF, ce qui collerait deux champs (ex. "Remote 0679370505").
 
 ## Profil
 

@@ -16,6 +16,24 @@ Workflow complet : offre -> lettre + CV adaptes -> PDFs -> draft Gmail avec piec
 
 ## Etapes
 
+### 0. Check anti-doublon par ENTREPRISE (OBLIGATOIRE, avant tout)
+
+Une candidature ciblee peut viser une entreprise deja contactee (autre URL) ou deja
+**refusee** / **en entretien**. Le filtrage par URL ne suffit pas : croiser par employeur.
+
+```bash
+# Statut des candidatures existantes, triees par employeur (referentiel anti-doublon)
+python3 -c "import json; d=json.load(open('candidatures.json')); [print(o.get('statut','?'),'|',o.get('employeur','')) for o in sorted(d,key=lambda o:o.get('employeur','').lower())]"
+```
+
+Comparer l'employeur cible (normalise : minuscules, sans suffixe juridique) a cette liste.
+Si match → **STOP, ne pas generer ni deposer sans prevenir l'utilisateur** : montrer le
+poste existant + son statut. Cas critiques : statut `refusé` (re-postuler nuit a l'image),
+`entretien` / `candidature prête` (risque de retomber sur la meme RH, process en cours).
+Croiser aussi avec `history.md` et `Entreprises/[X]/history.md` (un refus oral en entretien
+n'apparait pas dans Gmail). Cf. [[feedback-dedoublonnage-par-entreprise]] et la regle
+"croiser avec la source de verite" de CLAUDE.md.
+
 ### 1. Lire l'offre avec Playwright
 
 ```
