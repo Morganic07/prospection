@@ -336,7 +336,7 @@ def generate_letter_md(offre: dict, profil_path: str, output_dir: str, date_str:
             description=offre.get("description", ""),
         )
     content = _call_claude(prompt)
-    slug = slugify(offre.get("titre", "poste"))
+    slug = slugify(offre.get("slug") or offre.get("titre", "poste"))
     out_path = Path(output_dir) / f"{date_str}-{slug}.md"
     out_path.write_text(content, encoding="utf-8")
     return str(out_path)
@@ -350,7 +350,7 @@ def generate_cv_md(offre: dict, profil_path: str, output_dir: str, date_str: str
         description=offre.get("description", ""),
     )
     content = _call_claude(prompt)
-    slug = slugify(offre.get("titre", "poste"))
+    slug = slugify(offre.get("slug") or offre.get("titre", "poste"))
     out_path = Path(output_dir) / f"{date_str}-{slug}-cv.md"
     out_path.write_text(content, encoding="utf-8")
     return str(out_path)
