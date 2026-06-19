@@ -2084,12 +2084,13 @@
     "source": "collective",
     "secteur": "prive",
     "score_agent": 8,
-    "statut": "candidature prête",
+    "statut": "postulé",
     "description": "📋 Présentation de la missionAu sein du Centre De Compétences Cloud (CDC) d'un grand groupe, vous rejoignez en Expert IA Générative l'équipe qui accompagne les p",
     "date_trouvee": "2026-06-18",
     "lettre_pdf": "lettres/2026-06-18-tech-lead-expert-ia-generative-centre-de-celexio.pdf",
     "cv_pdf": "lettres/2026-06-18-tech-lead-expert-ia-generative-centre-de-celexio-cv.pdf",
-    "canal": "handoff collective"
+    "canal": "handoff collective",
+    "date_postulation": "2026-06-19"
   },
   {
     "url": "https://www.collective.work/jobs/fr/architecte-data-and-ai-agent-lead-ai-engineer-langgraph-an0n",
@@ -2099,12 +2100,13 @@
     "source": "collective",
     "secteur": "prive",
     "score_agent": 8,
-    "statut": "candidature prête",
+    "statut": "postulé",
     "description": "Mission : Projeter, définir et piloter le développement du SI dans son ensemble.\nS'appuyer sur la stratégie de l’entreprise, notamment en matière de sécurité et",
     "date_trouvee": "2026-06-18",
     "lettre_pdf": "lettres/2026-06-18-architecte-data-ai-agent-lead-ai-enginee-isupplier.pdf",
     "cv_pdf": "lettres/2026-06-18-architecte-data-ai-agent-lead-ai-enginee-isupplier-cv.pdf",
-    "canal": "handoff collective"
+    "canal": "handoff collective",
+    "date_postulation": "2026-06-19"
   },
   {
     "url": "https://www.collective.work/jobs/fr/consultant-ia-it-plaisir-78-qx4x",
@@ -2114,12 +2116,13 @@
     "source": "collective",
     "secteur": "prive",
     "score_agent": 8,
-    "statut": "candidature prête",
+    "statut": "postulé",
     "description": "Au sein de la Direction des Infrastructures et des Opérations, vous aurez en charge l’intégration et le déploiement de nouvelles fonctionnalités sur notre plate",
     "date_trouvee": "2026-06-18",
     "lettre_pdf": "lettres/2026-06-18-consultant-ia-it-plaisir-78-tactik-consulting.pdf",
     "cv_pdf": "lettres/2026-06-18-consultant-ia-it-plaisir-78-tactik-consulting-cv.pdf",
-    "canal": "handoff collective"
+    "canal": "handoff collective",
+    "date_postulation": "2026-06-19"
   },
   {
     "url": "https://www.linkedin.com/jobs/view/4429118775",
