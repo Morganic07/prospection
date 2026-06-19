@@ -2020,12 +2020,13 @@
     "source": "linkedin",
     "secteur": "prive",
     "score_agent": 9,
-    "statut": "candidature prête",
+    "statut": "postulé",
     "description": "Vos atouts: Vous aimez construire des plateformes ambitieuses et faire grandir les équipes qui les portent. Vous prenez des initiatives, arbitrez avec discernem",
     "date_trouvee": "2026-06-18",
     "lettre_pdf": "lettres/2026-06-18-cdi-engineering-manager-ai-ml-platform-h-hermes.pdf",
     "cv_pdf": "lettres/2026-06-18-cdi-engineering-manager-ai-ml-platform-h-hermes-cv.pdf",
-    "canal": "handoff linkedin"
+    "canal": "handoff linkedin",
+    "date_postulation": "2026-06-18"
   },
   {
     "url": "https://www.collective.work/jobs/fr/ai-project-manager-fde-bggt",
@@ -2035,12 +2036,13 @@
     "source": "collective",
     "secteur": "prive",
     "score_agent": 9,
-    "statut": "candidature prête",
+    "statut": "postulé",
     "description": "ContexteNous accompagnons une entreprise de services digitaux B2B qui accélère sa transformation autour de l’IA.\nL’objectif est de mieux exploiter l’IA dans ses",
     "date_trouvee": "2026-06-18",
     "lettre_pdf": "lettres/2026-06-18-ai-project-manager-fde-top-profil.pdf",
     "cv_pdf": "lettres/2026-06-18-ai-project-manager-fde-top-profil-cv.pdf",
-    "canal": "handoff collective"
+    "canal": "handoff collective",
+    "date_postulation": "2026-06-19"
   },
   {
     "url": "https://www.linkedin.com/jobs/view/4412264252",
@@ -2050,12 +2052,13 @@
     "source": "linkedin",
     "secteur": "prive",
     "score_agent": 8,
-    "statut": "candidature prête",
+    "statut": "postulé",
     "description": "SQLI — Directeur de projets Data & AI (H/F). Au sein du pôle Data de SQLI (équipe de +40 passionnés), projets digitaux pour des clients grands comptes (services",
     "date_trouvee": "2026-06-18",
     "lettre_pdf": "lettres/2026-06-18-directeur-de-projets-data-ai-h-f-sqli.pdf",
     "cv_pdf": "lettres/2026-06-18-directeur-de-projets-data-ai-h-f-sqli-cv.pdf",
-    "canal": "handoff linkedin"
+    "canal": "handoff linkedin",
+    "date_postulation": "2026-06-19"
   },
   {
     "url": "https://www.linkedin.com/jobs/view/4424270191",
