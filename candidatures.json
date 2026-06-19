@@ -88,15 +88,15 @@
     "score_agent": 9,
     "raison": "Correspondance quasi parfaite : LLM on-premise, RAG, accompagnement métier sur cas d'usage IA — exactement le cœur de métier de François (CTO nocodeia+, formateur IA). Poste senior en IDF (94), aucune contrainte de mobilité.",
     "email": "hermann.woehrel@dgfip.finances.gouv.fr",
-    "statut": "entretien",
+    "statut": "refusé",
     "date_trouvee": "2026-05-14",
     "gmail_draft_id": "r8313377912634072264",
     "date_postulation": "2026-05-18",
     "visio_date": "2026-05-26T15:00",
     "visio_contact": "Hermann Woehrel (chef pôle IA, DGFiP DTNum)",
     "visio_contact_email": "hermann.woehrel@dgfip.finances.gouv.fr",
-    "notes": "Collègue de Titouan Blaize. Réponse envoyée par François le 2026-05-22. | 2026-06-15: entretien avec Titouan Blaize (Lead AI Engineer DTNum), très bon ressenti. 6 candidats retenus pour 2 postes. François a envoyé un mail confirmant son intérêt. Réponse attendue d'ici fin de semaine (~2026-06-19).",
-    "relance_attendue": "2026-06-19",
+    "notes": "Collègue de Titouan Blaize. Réponse envoyée par François le 2026-05-22. | 2026-06-15: entretien avec Titouan Blaize (Lead AI Engineer DTNum), très bon ressenti. 6 candidats retenus pour 2 postes. François a envoyé un mail confirmant son intérêt. | 2026-06-19: REFUS bienveillant de Titouan. Les 2 postes attribués à 2 candidats déjà en négociation RH (sécurisation du process), sans lien avec la qualité de la restitution. Compliments appuyés (technique RAG + humain). Titouan ouvre la porte : recontact dès qu'un poste se libère à la DTNum, François a dit OUI. François a répondu (relation maintenue). Relance proactive à prévoir en octobre 2026.",
+    "relance_attendue": "2026-10-01",
     "dernier_entretien": "2026-06-15 (Titouan Blaize)"
   },
   {
