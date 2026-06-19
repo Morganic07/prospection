@@ -2068,12 +2068,13 @@
     "source": "linkedin",
     "secteur": "prive",
     "score_agent": 8,
-    "statut": "candidature prête",
+    "statut": "postulé",
     "description": "Histia (offre via Ensimag Alumni), startup IA fondée fin 2023, incubée CentraleSupélec/HEC à Station F, accréditée Deeptech BPI. Outil pour fonds d'investisseme",
     "date_trouvee": "2026-06-18",
     "lettre_pdf": "lettres/2026-06-18-bras-droit-cto-ingenieur-ia-gen-ai-llm-c-histia.pdf",
     "cv_pdf": "lettres/2026-06-18-bras-droit-cto-ingenieur-ia-gen-ai-llm-c-histia-cv.pdf",
-    "canal": "handoff linkedin"
+    "canal": "handoff linkedin",
+    "date_postulation": "2026-06-19"
   },
   {
     "url": "https://www.collective.work/jobs/fr/tech-lead-expert-ia-generative-centre-de-competences-cloud-bru7",

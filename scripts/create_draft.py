@@ -204,10 +204,29 @@ def main():
     req = urlrequest.Request(url, data=data, method="POST",
                              headers={"Content-Type": "application/json"})
 
+    # Apps Script renvoie une 302 vers script.googleusercontent.com/.../echo.
+    # urlopen suit mal cette redirection (il re-POSTe sur l'URL echo -> 401
+    # "Page introuvable"). On la gere a la main, comme un navigateur :
+    # POST sans suivi -> recuperation du Location -> GET sur cette URL.
+    class _NoRedirect(urlrequest.HTTPRedirectHandler):
+        def redirect_request(self, *a, **k):
+            return None
+
+    _opener = urlrequest.build_opener(_NoRedirect)
+
     # --- Appel HTTP avec gestion d'erreurs precise ---
     try:
-        with urlrequest.urlopen(req, timeout=60) as resp:
-            raw = resp.read().decode("utf-8")
+        try:
+            with _opener.open(req, timeout=60) as resp:
+                raw = resp.read().decode("utf-8")
+        except urlerror.HTTPError as e:
+            loc = e.headers.get("Location") if e.headers else None
+            if e.code in (301, 302, 303, 307, 308) and loc:
+                follow = urlrequest.Request(loc, method="GET")
+                with urlrequest.urlopen(follow, timeout=60) as resp2:
+                    raw = resp2.read().decode("utf-8")
+            else:
+                raise
     except urlerror.HTTPError as e:
         err_body = e.read().decode("utf-8", errors="replace")
         sys.exit(
