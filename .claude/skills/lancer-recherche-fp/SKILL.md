@@ -217,6 +217,42 @@ Canal **Posts** : hors pipeline automatisé. `linkedin-search` produit
 le canal Jobs ; si le post fournit un email de candidature, dépôt = brouillon
 Gmail (envoi final utilisateur), sinon handoff message LinkedIn/lien.
 
+## Scan careers employeur (optimisation "login amorti")
+
+Principe (validé en prod le 2026-06-20) : le coût d'une candidature, c'est surtout
+**franchir le login/compte de l'ATS**. Une fois dedans, le marginal est faible.
+Donc quand on traite une offre via le site careers d'un employeur, **scanner ce
+site pour ses autres postes pertinents** : on amortit le login ET on capte les
+**offres exclusives au site careers** que le pipeline LinkedIn ne voit pas (beaucoup
+d'employeurs ne publient pas tout sur LinkedIn). Exemple réel : le scan Deloitte a
+révélé un "Manager AI Expert" à **Paris La Défense** alors que LinkedIn ne remontait
+que la version **Grenoble** (qu'on allait écarter pour cause de mobilité) + un
+"Manager Data Scientist IDF" inédit. Criteo (pure-player) : scan = 0 → confirme le tri.
+
+Garde-fous (sinon ça se retourne contre le candidat) :
+1. **Filtrer, pas déposer en masse.** Garder le scoring (pertinence + mobilité IDF/remote).
+   Cibler **1-2 postes max par employeur** : postuler à 4 postes chez le même recruteur
+   décrédibilise.
+2. **Réserver aux employeurs à fort volume** : cabinets/ESN (Deloitte, Wavestone, Sia)
+   et grands groupes (Accor, Criteo). Un pure-player avec 1 seul poste data → scan inutile.
+3. **Dédoublonner** par employeur+titre vs `candidatures.json` avant de proposer.
+
+### Tri des ATS — automatisable vs handoff (RETOUR D'EXP. 2026-06-20)
+
+| ATS / plateforme | Dépôt | Automatisable ? |
+|---|---|---|
+| **SmartRecruiters** (`jobs.smartrecruiters.com/oneclick-ui`) | candidature directe, pas de compte | ✅ OUI (identité + ville autocomplete + CV + message + questions screening). Dropdowns custom = sélection **au clavier** (clic → `type` → `Enter`), pas au clic JS. |
+| **Teamtailor** (`careers.<employeur>` ex. iAdvize) | candidature directe « Je postule ! » | ✅ OUI (champs `candidate[...]`, file inputs CV/lettre, questions custom) |
+| **collective.work** | parcours connecté (Apply → questions ProseMirror → Submit + confirm) | ✅ OUI une fois le profil finalisé ; éditeurs riches = `el.focus()` + `keyboard.insertText` |
+| **Workday** (`*.myworkdayjobs.com`) | compte candidat obligatoire + 6 étapes + menus hiérarchiques custom | ❌ **HANDOFF COMPLET** : gouffre de temps en auto (chaque dropdown = lutte). L'autofill-CV remplit ~85%, mais laisser François finir (3-4 min connecté). |
+| **Welcome to the Jungle** | login requis | handoff login (cf. section WTTJ) |
+| **LinkedIn Easy Apply** | sur linkedin.com | ❌ web LinkedIn proscrit → **clic « Easy Apply » par François** |
+
+Règle : tenter l'auto sur SmartRecruiters/Teamtailor/collective ; **handoff direct** sur
+Workday et Easy Apply (ne pas s'acharner). Pour SmartRecruiters, le bloc cookies se
+refuse en JS, et la ville (`combobox City`) exige de **sélectionner l'option**, pas juste
+taper (sinon `aria-invalid` reste true → "Veuillez indiquer votre lieu de résidence").
+
 ## Pieges connus a eviter
 
 1. **Heredoc Bash quote** : ne PAS utiliser `<<'EOF'` / `<<'PYEOF'`. Ecrire le code Python dans un `.py` temporaire et l'executer (cf. [[feedback-no-quoted-heredoc]]).

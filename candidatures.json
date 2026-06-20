@@ -2239,7 +2239,7 @@
     "source": "linkedin",
     "secteur": "prive",
     "score_agent": 6,
-    "statut": "candidature prête",
+    "statut": "refusé",
     "description": "iAdvize — Head of Data (F/H/X). >7 ans d'expérience, combinant Data Engineering, Analytics et exposition de la Data à l'IA. 80 à 95 K€ brut/an. Nantes (Gare Sud",
     "date_trouvee": "2026-06-18",
     "lettre_pdf": "lettres/2026-06-18-head-of-data-f-h-x-iadvize.pdf",
@@ -2329,12 +2329,13 @@
     "source": "linkedin",
     "secteur": "prive",
     "score_agent": 6,
-    "statut": "candidature prête",
+    "statut": "refusé",
     "description": "Développement des activités Data & IA de Deloitte. Expert Manager en IA et Data Science pour gérer/réaliser des projets de conseil et d'implémentation autour de",
     "date_trouvee": "2026-06-18",
     "lettre_pdf": "lettres/2026-06-18-manager-ai-expert-f-h-deloitte.pdf",
     "cv_pdf": "lettres/2026-06-18-manager-ai-expert-f-h-deloitte-cv.pdf",
-    "canal": "handoff linkedin"
+    "canal": "handoff linkedin",
+    "raison_ecart": "Grenoble hors IDF ; remplacé par version Paris La Défense (trouvée via scan careers)"
   },
   {
     "url": "https://www.linkedin.com/jobs/view/4421611707",
@@ -2379,5 +2380,30 @@
     "cv_pdf": "lettres/2026-06-18-ingenieur-ia-llmops-agents-langgraph-isupplier-cv.pdf",
     "canal": "handoff collective",
     "date_postulation": "2026-06-19"
+  },
+  {
+    "url": "https://fina.wd103.myworkdayjobs.com/fr-FR/DeloitteRecrute/job/Paris-La-Défense/Manager-AI-Expert-F-H_R-8945-1",
+    "titre": "Manager AI Expert F/H (Paris La Défense)",
+    "employeur": "Deloitte",
+    "lieu": "Paris La Défense (IDF)",
+    "source": "deloitte-careers-scan",
+    "secteur": "prive",
+    "score_agent": 6,
+    "statut": "candidature prête",
+    "canal": "Workday (handoff François, formulaire à ~85% pré-rempli)",
+    "cv_pdf": "lettres/2026-06-18-manager-ai-expert-f-h-deloitte-cv.pdf",
+    "date_trouvee": "2026-06-20"
+  },
+  {
+    "url": "https://fina.wd103.myworkdayjobs.com/fr-FR/DeloitteRecrute/job/Paris-La-Défense/Consultant-Senior---Manager-Data-Scientist-Data---IA-Strategy--Risk---Trustworthy-AI-Analyst-F-H_R-7458",
+    "titre": "Manager Data Scientist - Data & IA Strategy / Trustworthy AI (Paris La Défense)",
+    "employeur": "Deloitte",
+    "lieu": "Paris La Défense (IDF)",
+    "source": "deloitte-careers-scan",
+    "secteur": "prive",
+    "score_agent": 6,
+    "statut": "à postuler",
+    "canal": "Workday (handoff François)",
+    "date_trouvee": "2026-06-20"
   }
 ]
