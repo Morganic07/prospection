@@ -13,3 +13,5 @@ dashboard-preview.png
 
 # Fichiers temporaires FUSE (montage carte SD)
 .fuse_hidden*
+ATS-credentials.local.md
+*.local.md
