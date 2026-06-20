@@ -6,8 +6,11 @@
 - **Criteo** Head of Corporate Data Foundations — Workday ✅ postulé
 - **Biogaran** Chief Data Officer — SAP SuccessFactors ✅ postulé (compte+OTP+CV par Claude, champs juic finis par François)
 - **Linxea** Head of Data — Welcome to the Jungle ✅ postulé (compte+confirmation email+candidature par Claude)
+- **AlphaSense** Senior PM M&A — WTTJ ✅ postulé (express ; NB poste US finance, peu aligné)
+- **TE Connectivity** Global Director AI for Operations (France) — SAP SF ✅ postulé (compte par François ; remplissage par Claude ; picklist "how did you hear" + salaire 110k + submit par François)
 
-## ⏳ Reste : 7 LinkedIn Easy Apply (1 clic chacun, à faire par François — web LinkedIn proscrit pour Claude)
+## ⏳ Reste : 7 LinkedIn Easy Apply + MYM (1 clic chacun, à faire par François — web LinkedIn proscrit pour Claude)
+- MYM — Head of Data (Paris ; NB plateforme contenu adultes, à valider)
 - AKQA — Director, Generative AI Experience Engineering
 - GALILEO RH — Head of AI Engineering
 - Gabriel Greenfield — Manager Pôle AI
