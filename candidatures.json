@@ -1808,7 +1808,8 @@
     "source": "wttj",
     "secteur": "prive",
     "description": "AlphaSense (market intelligence IA). Organisation Content (identification, création, licensing et intégration de données structurées/non structurées). Rôle: Product Manager pour le contenu M&A Transactions and Valuations. Missions: comprendre les besoins marché et personas utilisateurs (feedback Sales/clients); définir et gérer une roadmap de contenu avec leadership Content, engineering, operations (coûts, bénéfices, délais, mix techno/humain pour sourcing tiers ou génération interne); posséder le cycle de vie du contenu (recherche -> intégration de datasets tiers/propriétaires -> tests -> livraison -> améliorations); piloter le process de génération de contenu (collaboration content engineering/operations, taxonomies, automatisation, QA); lancer le contenu (comms, marketing, doc, formation); posséder les politiques de collecte; veille industrie et intelligence concurrentielle. Domaine: données financières M&A/valuations, moins orienté IA cœur.",
-    "statut": "candidature prête"
+    "statut": "postulé",
+    "date_postulation": "2026-06-20"
   },
   {
     "url": "https://www.welcometothejungle.com/fr/companies/exaion/jobs/product-manager-f-h_paris",
@@ -1965,7 +1966,8 @@
     "statut": "candidature prête",
     "lettre_pdf": "lettres/2026-06-15-global-director-ai-for-operations.pdf",
     "cv_pdf": "lettres/2026-06-15-global-director-ai-for-operations-cv.pdf",
-    "notes": "[MISE DE CÔTÉ 2026-06-15] SuccessFactors: 52 champs requis (signature électronique + déclaration autorisation de travail = actes perso). CV déjà uploadé + profil Work History pré-rempli. À finir manuellement par François si souhaité. Score 6, poste US manufacturing."
+    "notes": "[MISE DE CÔTÉ 2026-06-15] SuccessFactors: 52 champs requis (signature électronique + déclaration autorisation de travail = actes perso). CV déjà uploadé + profil Work History pré-rempli. À finir manuellement par François si souhaité. Score 6, poste US manufacturing.",
+    "canal": "SAP SuccessFactors (career8) - compte à finaliser par François (cycle modale juic)"
   },
   {
     "url": "https://www.linkedin.com/jobs/view/4422373452",
@@ -2350,7 +2352,8 @@
     "score_agent": 6,
     "statut": "à postuler",
     "description": "MYM, plateforme de contenu exclusif pour créateurs (19M utilisateurs, 130k DAU). Référent technique et managérial du département Data, à l'interface Data Engine",
-    "date_trouvee": "2026-06-18"
+    "date_trouvee": "2026-06-18",
+    "canal": "LinkedIn Easy Apply (handoff) - NB plateforme contenu adultes"
   },
   {
     "url": "https://www.linkedin.com/jobs/view/4407480649",
