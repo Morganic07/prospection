@@ -2389,10 +2389,11 @@
     "source": "deloitte-careers-scan",
     "secteur": "prive",
     "score_agent": 6,
-    "statut": "candidature prête",
+    "statut": "postulé",
     "canal": "Workday (handoff François, formulaire à ~85% pré-rempli)",
     "cv_pdf": "lettres/2026-06-18-manager-ai-expert-f-h-deloitte-cv.pdf",
-    "date_trouvee": "2026-06-20"
+    "date_trouvee": "2026-06-20",
+    "date_postulation": "2026-06-20"
   },
   {
     "url": "https://fina.wd103.myworkdayjobs.com/fr-FR/DeloitteRecrute/job/Paris-La-Défense/Consultant-Senior---Manager-Data-Scientist-Data---IA-Strategy--Risk---Trustworthy-AI-Analyst-F-H_R-7458",
@@ -2402,8 +2403,9 @@
     "source": "deloitte-careers-scan",
     "secteur": "prive",
     "score_agent": 6,
-    "statut": "à postuler",
+    "statut": "postulé",
     "canal": "Workday (handoff François)",
-    "date_trouvee": "2026-06-20"
+    "date_trouvee": "2026-06-20",
+    "date_postulation": "2026-06-20"
   }
 ]
