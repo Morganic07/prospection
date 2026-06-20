@@ -2270,12 +2270,13 @@
     "source": "linkedin",
     "secteur": "prive",
     "score_agent": 6,
-    "statut": "candidature prête",
+    "statut": "postulé",
     "description": "Linxea — Head of Data H/F. Linxea, premier courtier d’assurance vie en ligne en France, structure sa fonction Data pour en faire un pilier stratégique en recrut",
     "date_trouvee": "2026-06-18",
     "lettre_pdf": "lettres/2026-06-18-head-of-data-h-f-linxea.pdf",
     "cv_pdf": "lettres/2026-06-18-head-of-data-h-f-linxea-cv.pdf",
-    "canal": "handoff linkedin"
+    "canal": "handoff linkedin",
+    "date_postulation": "2026-06-20"
   },
   {
     "url": "https://www.linkedin.com/jobs/view/4422890494",
