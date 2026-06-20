@@ -2162,12 +2162,13 @@
     "source": "linkedin",
     "secteur": "prive",
     "score_agent": 7,
-    "statut": "candidature prête",
+    "statut": "postulé",
     "description": "Sia, groupe international de conseil en management (3000 consultants, 48 bureaux, 19 pays), Business Unit Technology Advantage. Missions data/IA variées (cadrag",
     "date_trouvee": "2026-06-18",
     "lettre_pdf": "lettres/2026-06-18-manager-ai-transformation-sia.pdf",
     "cv_pdf": "lettres/2026-06-18-manager-ai-transformation-sia-cv.pdf",
-    "canal": "handoff linkedin"
+    "canal": "handoff linkedin",
+    "date_postulation": "2026-06-20"
   },
   {
     "url": "https://www.collective.work/jobs/fr/ai-engineer-ai-architect-eowb",
@@ -2355,12 +2356,13 @@
     "source": "linkedin",
     "secteur": "prive",
     "score_agent": 6,
-    "statut": "candidature prête",
+    "statut": "postulé",
     "description": "Accor Tech & Digital (5000 talents, 110 pays). Au sein de la Tribe Distribution & Hotel Services de la division Data, définir la vision et la roadmap des data p",
     "date_trouvee": "2026-06-18",
     "lettre_pdf": "lettres/2026-06-18-data-product-director-f-m-x-accor.pdf",
     "cv_pdf": "lettres/2026-06-18-data-product-director-f-m-x-accor-cv.pdf",
-    "canal": "handoff linkedin"
+    "canal": "handoff linkedin",
+    "date_postulation": "2026-06-20"
   },
   {
     "url": "https://www.collective.work/jobs/fr/ingenieur-ia-llmops-agents-langgraph-thaa",
