@@ -23,3 +23,9 @@ Yuna recontacte François. Entretien technique fixé **jeudi 25/06 17h** avec **
 Après le bon échange avec Aurore (23/06), **Yuna a appelé François** pour vérifier s'il était OK sur **90 k€/an tout compris**. François a répondu qu'il considérait ce montant comme un **plancher** et qu'il se positionne plutôt sur **110-120 k€**. Yuna a indiqué qu'elle **verrait avec Maxence** (a priori le décideur budget / manager de la practice). **Aucun retour depuis** à date du 25/06.
 - Négo désormais **ouverte côté RH** : la fourchette 110-120 k€ est posée. La consigne « garder le levier pour l'étape manager » est en partie consommée ; le ballon est dans le camp Devoteam (Maxence).
 - **À relancer** si pas de retour après l'entretien technique du 25/06.
+
+## 2026-06-25 17h — Entretien technique (Quentin Riols)
+Infos recueillies sur l'entité AI Apps (→ détaillées dans `knowledge.md`) :
+- **Effectif actuel ~24 personnes** (dev, PO, RH). **Objectif 45 d'ici décembre 2026**, puis **doublement chaque année** → practice en forte croissance.
+- Modèle : **projets accélérateurs** + **démos d'équipe réutilisables**, conçus pour être **revendus à d'autres clients** (productisation / IP mutualisée, cohérent avec le « socle réutilisable » d'Aurore).
+- **Maxence = Maxence Mamy** (`maxence.mamy@devoteam.com`), niveau décisionnel au-dessus de Yuna (valide le package).
