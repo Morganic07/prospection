@@ -50,7 +50,7 @@ CTO & Architecte IA. Je conçois et **industrialise des solutions GenAI de bout 
 
 ## Ton & rapport
 - **Vouvoiement** (cf. contacts.jsonl). Collaboratif, curieux, jamais condescendant malgré l'écart de séniorité.
-- **Ne PAS rouvrir le salaire** ici : 90 k€ = plancher RH, levier de négo gardé pour l'étape manager. Si abordé, renvoyer poliment au package en discussion avec Yuna.
+- **Ne PAS rouvrir le salaire** ici (entretien technique). Négo déjà ouverte avec Yuna : 90 k€ « tout compris » proposé, j'ai posé **110-120 k€**, en attente de son retour avec **Maxence**. Si Quentin l'aborde, renvoyer poliment à Yuna sans rejouer les chiffres.
 - Track **CDI** (pas freelance) : ne jamais citer un TJM Malt.
 
 ## Logistique

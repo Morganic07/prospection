@@ -18,3 +18,8 @@ Yuna recontacte François. Entretien technique fixé **jeudi 25/06 17h** avec **
 - Autre projet évoqué : **revamping d'application → sans intérêt pour François** (pur dev applicatif, sous son niveau, hors composante archi/IA). À écarter.
 
 **Suites :** entretien technique 25/06 17h avec Quentin Riols maintenu. Garder le levier de négociation salariale pour les étapes tech/manager (où la valeur archi/souveraineté se défend mieux). Statut tracker : `entretien`.
+
+## 2026-06-24 (env.) — Ouverture de la négociation salariale (Yuna → François, tél.)
+Après le bon échange avec Aurore (23/06), **Yuna a appelé François** pour vérifier s'il était OK sur **90 k€/an tout compris**. François a répondu qu'il considérait ce montant comme un **plancher** et qu'il se positionne plutôt sur **110-120 k€**. Yuna a indiqué qu'elle **verrait avec Maxence** (a priori le décideur budget / manager de la practice). **Aucun retour depuis** à date du 25/06.
+- Négo désormais **ouverte côté RH** : la fourchette 110-120 k€ est posée. La consigne « garder le levier pour l'étape manager » est en partie consommée ; le ballon est dans le camp Devoteam (Maxence).
+- **À relancer** si pas de retour après l'entretien technique du 25/06.
