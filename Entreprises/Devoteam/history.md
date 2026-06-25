@@ -29,3 +29,10 @@ Infos recueillies sur l'entité AI Apps (→ détaillées dans `knowledge.md`) :
 - **Effectif actuel ~24 personnes** (dev, PO, RH). **Objectif 45 d'ici décembre 2026**, puis **doublement chaque année** → practice en forte croissance.
 - Modèle : **projets accélérateurs** + **démos d'équipe réutilisables**, conçus pour être **revendus à d'autres clients** (productisation / IP mutualisée, cohérent avec le « socle réutilisable » d'Aurore).
 - **Maxence = Maxence Mamy** (`maxence.mamy@devoteam.com`), niveau décisionnel au-dessus de Yuna (valide le package).
+- **Séniorité équipe** : 4-5 ingénieurs ~15 ans d'XP, gros du groupe 4-8 ans → François arrive en top séniorité.
+
+**Suite du process (annoncée à l'issue de l'entretien Quentin) :**
+- Retour rapide attendu de **Yuna** + **appel avec Aurore** pour constituer le dossier.
+- **2 RDV restants** : un avec **Yuna**, un avec **Maxence** (étape décideur → c'est là que se joue le package 110-120 k€).
+- Yuna **devrait recontacter d'ici mercredi 01/07/2026**.
+- ⏰ **À relancer le mercredi 01/07** si pas de retour d'ici là.

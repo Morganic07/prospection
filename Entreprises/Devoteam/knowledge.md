@@ -5,6 +5,7 @@ Practice **AI Apps** de Devoteam (Levallois-Perret). Pitch : passer de l'expéri
 ## Équipe & croissance (source : entretien Quentin Riols, 25/06/2026)
 - **Effectif actuel : ~24 personnes** (développeurs, PO, RH inclus).
 - **Objectif : 45 personnes d'ici décembre 2026**, puis **doublement de l'effectif chaque année**. Practice en forte croissance → recrutement actif, place à prendre pour un profil senior archi.
+- **Pyramide de séniorité** : **4-5 ingénieurs très expérimentés (~15 ans d'XP dev)**, le gros du groupe à **4-8 ans d'XP**. → François (CTO, 20+ ans, ex-Safran/ArianeGroup) se positionne **au-dessus même des plus seniors** : il arrive en top séniorité pour cadrer/architecturer, pas comme un IC parmi d'autres. **Levier de négo package.**
 
 ## Modèle de delivery & positionnement
 - Logique de **« projets accélérateurs »** : l'équipe construit des assets / **démos d'équipe réutilisables**, pensés pour être **revendus à d'autres clients** (productisation, IP mutualisée, socle réutilisable plutôt que du sur-mesure jetable).
