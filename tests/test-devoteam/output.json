@@ -1,0 +1,108 @@
+{
+  "timestamp": "2026-06-09T19:52:18.989880Z",
+  "insights": {
+    "average_latency_ms": 156.02,
+    "max_cpu_usage": 99.0,
+    "max_memory_usage": 92.0,
+    "error_rate": 0.0316,
+    "uptime_seconds": 1258200.0
+  },
+  "anomalies": [
+    {
+      "metric": "error_rate",
+      "value": 0.13,
+      "threshold": 0.08,
+      "severity": "high",
+      "description": "Taux d'erreur trop eleve: 0.13 > 0.08"
+    },
+    {
+      "metric": "latency_ms",
+      "value": 384.0,
+      "threshold": 250,
+      "severity": "high",
+      "description": "Latence trop elevee: 384.0 > 250"
+    },
+    {
+      "metric": "service_status.database",
+      "value": 2,
+      "threshold": 0,
+      "severity": "high",
+      "description": "Service database en statut offline"
+    },
+    {
+      "metric": "cpu_usage",
+      "value": 99.0,
+      "threshold": 85,
+      "severity": "medium",
+      "description": "CPU au-dessus du seuil: 99.0 > 85"
+    },
+    {
+      "metric": "disk_usage",
+      "value": 97.0,
+      "threshold": 85,
+      "severity": "medium",
+      "description": "Disque proche de la saturation: 97.0 > 85"
+    },
+    {
+      "metric": "memory_usage",
+      "value": 92.0,
+      "threshold": 80,
+      "severity": "medium",
+      "description": "Memoire au-dessus du seuil: 92.0 > 80"
+    },
+    {
+      "metric": "service_status.api_gateway",
+      "value": 1,
+      "threshold": 0,
+      "severity": "medium",
+      "description": "Service api_gateway en statut degraded"
+    },
+    {
+      "metric": "service_status.cache",
+      "value": 1,
+      "threshold": 0,
+      "severity": "medium",
+      "description": "Service cache en statut degraded"
+    }
+  ],
+  "recommendations": [
+    {
+      "id": "rec-1",
+      "action": "Redemarrer le service database immediatement pour restaurer son fonctionnement.",
+      "target": "service_status.database",
+      "parameters": {
+        "service": "database"
+      },
+      "benefit_estimate": "Retablissement des operations dependantes de la base de donnees, ameliorant l'accessibilite et reduisant les erreurs."
+    },
+    {
+      "id": "rec-2",
+      "action": "Optimiser les requetes vers le backend pour reduire la latence.",
+      "target": "latency_ms",
+      "parameters": {
+        "target_latency_ms": 200
+      },
+      "benefit_estimate": "Reduction de la latence, ameliorant l'experience utilisateur et la performance du service."
+    },
+    {
+      "id": "rec-3",
+      "action": "Analyser et corriger les sources majeures d'erreurs dans le code.",
+      "target": "error_rate",
+      "parameters": {
+        "current_error_rate": 0.13,
+        "target_error_rate": 0.05
+      },
+      "benefit_estimate": "Diminution du taux d'erreur, augmentant la fiabilite et la stabilite du systeme."
+    }
+  ],
+  "service_status_summary": {
+    "online": [],
+    "degraded": [
+      "api_gateway",
+      "cache"
+    ],
+    "offline": [
+      "database"
+    ]
+  }
+}

@@ -1,0 +1,506 @@
+Directory structure:
+└── philcollins2171-test-devoteam/
+    ├── README.md
+    ├── graph.py
+    ├── langgraph.json
+    ├── library.py
+    └── requirements.txt
+
+================================================
+FILE: README.md
+================================================
+# Optimisation de l'Infrastructure Technique
+
+Analyse de logs d'infrastructure pour le cas Jean/CTO. Le programme lit un
+rapport JSON, calcule quelques indicateurs, signale les depassements de seuils
+et ecrit le rapport attendu dans `output.json`.
+
+Le point d'entree principal est `graph.py`.
+
+## Execution principale
+
+Installer les dependances si besoin :
+
+pip install -r requirements.txt
+python3 graph.py
+
+Le graphe execute quatre etapes :
+load_report -> analyze_metrics -> build_recommendations -> write_output
+
+library.py contient la lecture, les calculs et les regles de fallback.
+
+## LangGraph Studio
+
+pip install "langgraph-cli[inmem]"
+Puis lancer :
+langgraph dev
+
+Le graphe expose dans `langgraph.json` pointe vers `graph.py:graph`.
+
+## Configuration
+
+Si `OPENAI_API_KEY` est defini, les recommandations sont generees avec le LLM
+configure. Sinon, le programme utilise des recommandations determinees par les
+anomalies detectees, afin de toujours produire un `output.json`.
+
+## Choix retenus
+
+- validation Pydantic du rapport d'entree ;
+- seuils explicites dans library.py ;
+- error_rate moyen dans les insights, pire valeur pour les anomalies ;
+- recommandations LLM quand la configuration le permet, fallback local sinon ;
+- sortie limitee au schema demande.
+
+## Fichiers
+
+- rapport.json : entree par defaut.
+- graph.py : point d'entree principal et graphe LangGraph Python.
+- library.py : fonctions metier reutilisees par les noeuds.
+- output.json : rapport genere.
+- langgraph.json : config pour `langgraph dev`.
+
+
+
+================================================
+FILE: graph.py
+================================================
+import argparse
+from pathlib import Path
+from typing import Any, TypedDict
+
+from langgraph.graph import END, START, StateGraph
+
+from library import (
+    INPUT_FILE,
+    OUTPUT_FILE,
+    build_insights,
+    build_output_report,
+    build_report_recommendations,
+    detect_anomalies,
+    load_report,
+    summarize_services,
+    write_output,
+)
+
+
+class GraphInput(TypedDict, total=False):
+    input_file: str
+    output_file: str
+
+
+class PipelineState(TypedDict, total=False):
+    input_file: str
+    output_file: str
+    logs: list[dict]
+    insights: dict
+    anomalies: list[dict]
+    recommendations: list[dict]
+    service_status_summary: dict[str, list[str]]
+    output: dict[str, Any]
+
+
+def load_report_node(state: PipelineState) -> PipelineState:
+    input_file = Path(state.get("input_file", str(INPUT_FILE)))
+    return {"logs": load_report(input_file)}
+
+
+def analyze_metrics_node(state: PipelineState) -> PipelineState:
+    logs = state["logs"]
+    return {
+        "insights": build_insights(logs),
+        "anomalies": detect_anomalies(logs),
+        "service_status_summary": summarize_services(logs),
+    }
+
+
+def build_recommendations_node(state: PipelineState) -> PipelineState:
+    return {
+        "recommendations": build_report_recommendations(
+            state["insights"],
+            state["anomalies"],
+            state["service_status_summary"],
+        )
+    }
+
+
+def write_output_node(state: PipelineState) -> PipelineState:
+    output_file = Path(state.get("output_file", str(OUTPUT_FILE)))
+    output = build_output_report(
+        state["insights"],
+        state["anomalies"],
+        state["recommendations"],
+        state["service_status_summary"],
+    )
+    write_output(output, output_file)
+    return {"output": output}
+
+
+builder = StateGraph(PipelineState, input_schema=GraphInput)
+builder.add_node("load_report", load_report_node)
+builder.add_node("analyze_metrics", analyze_metrics_node)
+builder.add_node("build_recommendations", build_recommendations_node)
+builder.add_node("write_output", write_output_node)
+builder.add_edge(START, "load_report")
+builder.add_edge("load_report", "analyze_metrics")
+builder.add_edge("analyze_metrics", "build_recommendations")
+builder.add_edge("build_recommendations", "write_output")
+builder.add_edge("write_output", END)
+
+graph = builder.compile()
+
+
+def main():
+    parser = argparse.ArgumentParser(description="Analyse un rapport d'infrastructure avec LangGraph.")
+    parser.add_argument("input_file", nargs="?", default=str(INPUT_FILE), help="Chemin du rapport JSON en entree.")
+    parser.add_argument("-o", "--output", default=str(OUTPUT_FILE), help="Chemin du rapport JSON genere.")
+    args = parser.parse_args()
+
+    final_state = graph.invoke({"input_file": args.input_file, "output_file": args.output})
+    anomalies = final_state.get("output", {}).get("anomalies", [])
+    print(f"Analyse terminee via LangGraph: {len(anomalies)} anomalies. Sortie: {args.output}")
+
+
+if __name__ == "__main__":
+    main()
+
+
+
+================================================
+FILE: langgraph.json
+================================================
+{
+  "dependencies": ["."],
+  "graphs": {
+    "infra_report": "./graph.py:graph"
+  }
+}
+
+
+
+================================================
+FILE: library.py
+================================================
+import json
+import os
+from datetime import datetime, timezone
+from pathlib import Path
+from typing import Any, Literal
+
+os.environ.setdefault("LANGCHAIN_TRACING_V2", "false")
+os.environ.setdefault("LANGSMITH_TRACING", "false")
+
+from langchain.agents import create_agent
+from pydantic import BaseModel, Field, ValidationError
+
+INPUT_FILE = Path("rapport.json")
+OUTPUT_FILE = Path("output.json")
+LLM_MODEL = "openai:gpt-4o"
+
+# Seuils calibres sur le rapport d'exemple, a revoir pour d'autres environnements.
+THRESHOLDS = {
+    "cpu_usage": 85,
+    "memory_usage": 80,
+    "latency_ms": 250,
+    "disk_usage": 85,
+    "error_rate": 0.08,
+}
+
+FALLBACK_ACTIONS = {
+    "cpu_usage": {
+        "action": "Repartir la charge applicative et verifier le dimensionnement CPU",
+        "target": "cpu_usage",
+        "parameters": {"check": "autoscaling/load_balancer", "threshold": THRESHOLDS["cpu_usage"]},
+        "benefit_estimate": "Reduit le risque de saturation CPU pendant les pics de trafic.",
+    },
+    "memory_usage": {
+        "action": "Analyser la consommation memoire et ajuster les limites de ressources",
+        "target": "memory_usage",
+        "parameters": {"check": "memory_leak/resource_limits", "threshold": THRESHOLDS["memory_usage"]},
+        "benefit_estimate": "Limite les ralentissements lies au swapping ou aux redemarrages.",
+    },
+    "latency_ms": {
+        "action": "Profiler les appels lents et ajouter du cache sur les chemins critiques",
+        "target": "latency_ms",
+        "parameters": {"check": "profiling/cache", "threshold": THRESHOLDS["latency_ms"]},
+        "benefit_estimate": "Ameliore le temps de reponse percu par les utilisateurs.",
+    },
+    "disk_usage": {
+        "action": "Nettoyer les fichiers temporaires et revoir la retention des logs",
+        "target": "disk_usage",
+        "parameters": {"check": "retention/storage", "threshold": THRESHOLDS["disk_usage"]},
+        "benefit_estimate": "Evite un blocage des ecritures et laisse du temps pour etendre le volume.",
+    },
+    "error_rate": {
+        "action": "Traiter les erreurs applicatives en priorite et renforcer les alertes",
+        "target": "error_rate",
+        "parameters": {"check": "logs/apm/rollback", "threshold": THRESHOLDS["error_rate"]},
+        "benefit_estimate": "Reduit l'impact client et accelere l'identification de la cause racine.",
+    },
+}
+
+
+class LogEntryModel(BaseModel):
+    timestamp: str
+    cpu_usage: float
+    memory_usage: float
+    latency_ms: float
+    disk_usage: float
+    network_in_kbps: float
+    network_out_kbps: float
+    io_wait: float
+    thread_count: int
+    active_connections: int
+    error_rate: float
+    uptime_seconds: float
+    temperature_celsius: float
+    power_consumption_watts: float
+    service_status: dict[str, Literal["online", "degraded", "offline"]]
+
+
+# Les descriptions servent de consigne au modele pour la sortie structuree.
+class RecommendationItem(BaseModel):
+    id: str = Field(description="Identifiant court, par exemple rec-1")
+    action: str = Field(description="Action corrective courte en francais")
+    target: str = Field(description="Metrique ou service concerne")
+    parameters: dict[str, Any] = Field(default_factory=dict)
+    benefit_estimate: str = Field(description="Benefice attendu de l'action")
+
+
+class RecommendationResponse(BaseModel):
+    recommendations: list[RecommendationItem]
+
+
+def validate_report(data) -> list[dict]:
+    entries = data if isinstance(data, list) else [data]
+    if not entries:
+        raise ValueError("Le rapport ne contient aucun log.")
+    try:
+        return [LogEntryModel.model_validate(entry).model_dump() for entry in entries]
+    except ValidationError as exc:
+        raise ValueError(f"Rapport invalide: {exc}") from exc
+
+
+def load_report(input_file: Path = INPUT_FILE) -> list[dict]:
+    try:
+        data = json.loads(input_file.read_text(encoding="utf-8"))
+    except json.JSONDecodeError as exc:
+        raise ValueError(f"JSON invalide dans {input_file}: {exc.msg}") from exc
+    return validate_report(data)
+
+
+def build_insights(logs: list[dict]) -> dict:
+    latencies = [entry["latency_ms"] for entry in logs]
+    return {
+        "average_latency_ms": round(sum(latencies) / len(latencies), 2),
+        "max_cpu_usage": max(entry["cpu_usage"] for entry in logs),
+        "max_memory_usage": max(entry["memory_usage"] for entry in logs),
+        "error_rate": round(sum(entry["error_rate"] for entry in logs) / len(logs), 4),
+        "uptime_seconds": max(entry["uptime_seconds"] for entry in logs),
+    }
+
+
+def severity(value, threshold):
+    if value >= threshold * 1.25:
+        return "high"
+    if value >= threshold * 1.1:
+        return "medium"
+    return "low"
+
+
+def detect_anomalies(logs: list[dict]) -> list[dict]:
+    labels = {
+        "cpu_usage": "CPU au-dessus du seuil",
+        "memory_usage": "Memoire au-dessus du seuil",
+        "latency_ms": "Latence trop elevee",
+        "disk_usage": "Disque proche de la saturation",
+        "error_rate": "Taux d'erreur trop eleve",
+    }
+
+    anomalies = []
+    for metric, threshold in THRESHOLDS.items():
+        value = max(entry[metric] for entry in logs)
+        if value > threshold:
+            anomalies.append(
+                {
+                    "metric": metric,
+                    "value": value,
+                    "threshold": threshold,
+                    "severity": severity(value, threshold),
+                    "description": f"{labels[metric]}: {value} > {threshold}",
+                }
+            )
+
+    for status, names in summarize_services(logs).items():
+        if status == "online":
+            continue
+        for name in names:
+            anomalies.append(
+                {
+                    "metric": f"service_status.{name}",
+                    "value": 2 if status == "offline" else 1,
+                    "threshold": 0,
+                    "severity": "high" if status == "offline" else "medium",
+                    "description": f"Service {name} en statut {status}",
+                }
+            )
+
+    order = {"high": 0, "medium": 1, "low": 2}
+    return sorted(anomalies, key=lambda item: (order[item["severity"]], item["metric"]))
+
+
+def summarize_services(logs: list[dict]) -> dict[str, list[str]]:
+    # On retient le pire statut vu sur la periode pour chaque service.
+    rank = {"online": 0, "degraded": 1, "offline": 2}
+    worst = {}
+    for entry in logs:
+        for service, status in entry["service_status"].items():
+            if service not in worst or rank[status] > rank[worst[service]]:
+                worst[service] = status
+
+    summary = {"online": [], "degraded": [], "offline": []}
+    for service, status in sorted(worst.items()):
+        summary[status].append(service)
+    return summary
+
+
+def build_recommendation_prompt(insights, anomalies, service_status_summary) -> str:
+    payload = {
+        "insights": insights,
+        "anomalies": anomalies,
+        "service_status_summary": service_status_summary,
+    }
+    return (
+        "En francais. Genere exactement 3 recommandations infra concretes. "
+        "Priorise les severites high puis medium. Evite les generalites.\n"
+        f"Donnees: {json.dumps(payload, ensure_ascii=False, separators=(',', ':'))}"
+    )
+
+
+def build_fallback_recommendations(anomalies, service_status_summary) -> list[dict]:
+    recommendations = []
+    seen_targets = set()
+
+    for anomaly in anomalies:
+        metric = anomaly["metric"]
+        if metric.startswith("service_status."):
+            service_name = metric.split(".", 1)[1]
+            status = "offline" if anomaly["value"] == 2 else "degraded"
+            action = {
+                "action": f"Verifier le service {service_name} et ses dependances directes",
+                "target": metric,
+                "parameters": {"status": status},
+                "benefit_estimate": "Retablit la disponibilite du chemin applicatif concerne.",
+            }
+        else:
+            action = FALLBACK_ACTIONS.get(metric)
+
+        if not action or action["target"] in seen_targets:
+            continue
+
+        seen_targets.add(action["target"])
+        recommendations.append({"id": f"rec-{len(recommendations) + 1}", **action})
+        if len(recommendations) == 3:
+            return recommendations
+
+    if len(recommendations) < 3 and service_status_summary["degraded"]:
+        service_name = service_status_summary["degraded"][0]
+        recommendations.append(
+            {
+                "id": f"rec-{len(recommendations) + 1}",
+                "action": f"Surveiller le service degrade {service_name} et preparer un plan de retour nominal",
+                "target": f"service_status.{service_name}",
+                "parameters": {"status": "degraded"},
+                "benefit_estimate": "Reduit le risque de bascule vers une indisponibilite complete.",
+            }
+        )
+
+    # Le format de sortie attend toujours 3 recommandations.
+    while len(recommendations) < 3:
+        recommendations.append(
+            {
+                "id": f"rec-{len(recommendations) + 1}",
+                "action": "Consolider les alertes sur les seuils critiques de l'infrastructure",
+                "target": "monitoring",
+                "parameters": {"priority": "high"},
+                "benefit_estimate": "Ameliore la detection precoce des degradations.",
+            }
+        )
+
+    return recommendations[:3]
+
+
+def build_report_recommendations(insights, anomalies, service_status_summary) -> list[dict]:
+    # Le LLM est optionnel : sans cle API (ou si l'appel echoue) on retombe
+    # sur les recommandations par regles, ce qui permet de tourner hors ligne.
+    if not os.getenv("OPENAI_API_KEY"):
+        return build_fallback_recommendations(anomalies, service_status_summary)
+
+    try:
+        agent = create_agent(
+            model=os.getenv("OPENAI_MODEL", LLM_MODEL),
+            tools=[],
+            response_format=RecommendationResponse,
+        )
+        result = agent.invoke(
+            {
+                "messages": [
+                    {
+                        "role": "user",
+                        "content": build_recommendation_prompt(
+                            insights, anomalies, service_status_summary
+                        ),
+                    }
+                ]
+            }
+        )
+        response = result["structured_response"]
+        return [item.model_dump() for item in response.recommendations]
+    except Exception:
+        return build_fallback_recommendations(anomalies, service_status_summary)
+
+
+def build_output_report(insights, anomalies, recommendations, service_status_summary) -> dict:
+    return {
+        "timestamp": datetime.now(timezone.utc).isoformat().replace("+00:00", "Z"),
+        "insights": insights,
+        "anomalies": anomalies,
+        "recommendations": recommendations,
+        "service_status_summary": service_status_summary,
+    }
+
+
+def analyze_report(logs: list[dict]) -> dict:
+    insights = build_insights(logs)
+    anomalies = detect_anomalies(logs)
+    services = summarize_services(logs)
+    recommendations = build_report_recommendations(insights, anomalies, services)
+    return build_output_report(insights, anomalies, recommendations, services)
+
+
+def write_output(output: dict, output_file: Path = OUTPUT_FILE):
+    output_file.write_text(
+        json.dumps(output, indent=2, ensure_ascii=False) + "\n",
+        encoding="utf-8",
+    )
+
+
+def main():
+    output = analyze_report(load_report())
+    write_output(output)
+    print(f"Analyse terminee: {len(output['anomalies'])} anomalies.")
+
+
+if __name__ == "__main__":
+    main()
+
+
+
+================================================
+FILE: requirements.txt
+================================================
+langchain
+langchain-openai
+langgraph
+pydantic
+
+
