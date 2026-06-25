@@ -37,7 +37,9 @@ def load_env():
         if not line or line.startswith("#") or "=" not in line:
             continue
         k, _, v = line.partition("=")
-        os.environ.setdefault(k.strip(), v.strip().strip('"').strip("'"))
+        # Le .env du projet est la source de verite : il PRIME sur l'environnement
+        # shell (sinon une variable obsolete exportee dans ~/.profile masque le .env).
+        os.environ[k.strip()] = v.strip().strip('"').strip("'")
 
 
 def encode_attachment(path: Path) -> dict:
