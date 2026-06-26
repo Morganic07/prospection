@@ -36,3 +36,9 @@ Infos recueillies sur l'entité AI Apps (→ détaillées dans `knowledge.md`) :
 - **2 RDV restants** : un avec **Yuna**, un avec **Maxence** (étape décideur → c'est là que se joue le package 110-120 k€).
 - Yuna **devrait recontacter d'ici mercredi 01/07/2026**.
 - ⏰ **À relancer le mercredi 01/07** si pas de retour d'ici là.
+
+## 2026-06-26 — Retour de Yuna par téléphone (entretien Quentin validé)
+**Yuna a appelé François ce jour.** L'entretien technique avec Quentin s'est **bien passé, bon feeling** → le process se poursuit.
+- **Prochaine étape : un entretien avec l'architecte + Maxence**, vraisemblablement **dans les locaux Devoteam ou en visio** (étape décideur → c'est là que se tranche le package 110-120 k€).
+- **Créneaux envisagés par Yuna** : **mercredi 01/07** ou **mercredi 08/07**, ou **en fin de journée après les formations de François des 2-3 juillet**. Yuna revient vers François pour caler la date. « Ça devrait coller » côté agenda François.
+- ⏰ **Action** : attendre la proposition de créneau de Yuna ; relancer le **mercredi 01/07** si pas de date d'ici là. Bloquer les fins de journée des 02 et 03/07 comme disponibilités possibles.
