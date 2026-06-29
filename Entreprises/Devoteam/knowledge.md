@@ -17,7 +17,8 @@ Practice **AI Apps** de Devoteam (Levallois-Perret). Pitch : passer de l'expéri
 - **Yuna Bellec** — HRBP / Recrutement (depuis mars 2026). Tutoiement établi. Pilote le process RH + salaire.
 - **Aurore Bourçois** — Senior Business Manager / Associate (staffing, avant-vente). Vouvoiement.
 - **Quentin Riols** — interlocuteur technique (entretien tech). Profil full-stack JS pivoté IA. Vouvoiement.
-- **Maxence Mamy** (`maxence.mamy@devoteam.com`) — en copie du process technique depuis le 09/06, niveau décisionnel au-dessus de Yuna (Yuna doit valider le package avec lui).
+- **Seifeddine Berrayana** (`saifeddine.berrayana@devoteam.com`, LinkedIn `sberrayana`) — **architecte** (entretien fit technique 02/07 18h visio). Senior Consultant Applied AI & Data @ Devoteam depuis oct. 2025. Ex-Head of Data & AI Sofrecom/Orange, ex-Team Lead ODDO BHF (banque, 5 ans → connaît le domaine). **Certifs GCP (Architect/Data Eng/Security) + Azure Architect Expert + CKA/CKAD + SAFe RTE**, skills GenAI + Data Governance/Security/Privacy + Rust. → archi cloud/data/gouvernance, pas chercheur ML.
+- **Maxence Mamy** (`maxence.mamy@devoteam.com`, LinkedIn `maxence-m-4623895`) — **Directeur Général de Devoteam AI Apps** (confirmé LinkedIn 29/06), **patron de l'entité** ; valide le package. DG depuis mars 2025 (a lancé l'entité). Avant : DGA Devoteam M Cloud, DG associé Devoteam Modern Applications (associé/P&L depuis 2018). Racines tech (ex-DT AXONES, archi .NET) mais profil business/sales. → décide en P&L.
 
 ## Pourquoi François colle à AI Apps
 Terrain exact : MLOps, RAG, agents, LLM on-prem, secteurs régulés (cyber/public/défense). Mission cible identifiée : **architecte end-to-end pricing dynamique en banque** (serving temps réel <200 ms, conformité DORA/RGPD, explicabilité). À éviter : pur dev applicatif sans composante archi/IA (cf. « revamping d'application » écarté).
