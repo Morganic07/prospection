@@ -42,3 +42,9 @@ Infos recueillies sur l'entité AI Apps (→ détaillées dans `knowledge.md`) :
 - **Prochaine étape : un entretien avec l'architecte + Maxence**, vraisemblablement **dans les locaux Devoteam ou en visio** (étape décideur → c'est là que se tranche le package 110-120 k€).
 - **Créneaux envisagés par Yuna** : **mercredi 01/07** ou **mercredi 08/07**, ou **en fin de journée après les formations de François des 2-3 juillet**. Yuna revient vers François pour caler la date. « Ça devrait coller » côté agenda François.
 - ⏰ **Action** : attendre la proposition de créneau de Yuna ; relancer le **mercredi 01/07** si pas de date d'ici là. Bloquer les fins de journée des 02 et 03/07 comme disponibilités possibles.
+
+## 2026-06-29 — Dates des 2 entretiens finaux confirmées
+Le process se scinde en **2 entretiens distincts** (et non plus un seul « architecte + Maxence ») :
+- **Mercredi 01/07 17h — entretien avec Maxence Mamy**, **sur site à Levallois** (locaux Devoteam). Maxence = niveau décideur (François pense qu'il pourrait être le CEO de l'entité ; à confirmer — cf. `knowledge.md` qui le situe au-dessus de Yuna, validation du package). → **C'est là que se joue le package 110-120 k€.**
+- **Jeudi 02/07 18h — entretien avec l'architecte** (technique / fit archi IA).
+- ⏰ **Action** : préparer l'argumentaire de négociation salariale (plancher 90 k€ posé par RH, cible 110-120 k€) pour le RDV Maxence du 01/07. Préparer le volet archi end-to-end (pricing dynamique banque, serving temps réel, MLOps, souveraineté) pour l'architecte du 02/07.
