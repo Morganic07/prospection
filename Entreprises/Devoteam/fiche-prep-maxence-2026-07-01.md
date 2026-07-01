@@ -8,7 +8,7 @@
 - Avant : **DGA Devoteam M Cloud** (2024-25), **DG associé Devoteam Modern Applications** (2018-23, ~5 ans) → **associé/partner, owner de P&L** depuis 7 ans chez Devoteam.
 - Racines **tech** : Co-Founder/CEO Hikisquare, **Directeur technique AXONES**, chef de projets (ALTEN, Neos-SDI). Skills affichés : Solution Architecture, C#/.NET, Scrum. Auto-description : « *Experienced Director… Strong sales professional skilled in Enterprise Software* ».
 - **Lecture pour la négo** : hybride **tech-puis-business**. Il **respecte l'archi réelle** (ex-CTO/archi) donc la crédibilité hands-on de François porte ; **mais il décide en P&L** → l'argument gagnant est « je rentabilise mon coût » (socle revendable, comptes régulés ouverts), pas la prouesse technique seule. Profil partner habitué à staffer/vendre de la marge.
-- Détail relationnel : il a **envoyé une invitation LinkedIn à François** (restée ignorée). Anecdote à connaître ; éventuellement l'accepter avant le RDV pour amorcer.
+- Détail relationnel : il a **envoyé une invitation LinkedIn à François**, **désormais acceptée (01/07)**. Connexion établie → amorce relationnelle déjà posée.
 
 ## En une phrase
 C'est **l'entretien décideur** : le fit technique est validé (Quentin OK, archi à approfondir le 02/07). Ici se jouent **la vision, le mandat du poste, et surtout le package (cible 110-120 k€ vs plancher RH 90 k€)**. Parler **valeur business, croissance de la practice, P&L** — pas deep tech.
