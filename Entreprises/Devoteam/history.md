@@ -84,3 +84,8 @@ Le process se scinde en **2 entretiens distincts** (et non plus un seul « archi
 - Aurore (13h56, dernier mail du fil fiche de poste) : accusé réception du dossier (« Je regarde cela, merci ! ») + demande de rappeler Maxence (→ soldé par le SMS) + veut « prévoir un rendez-vous au plus tôt avec le client » → **possible visio BNP Cardif mardi 07 ou mercredi 08/07**, garder les créneaux souples.
 - ⚠️ Lundi 06/07 chargé : 14h30 Elsa (beta.gouv), 16h Frédéric, 17h courrier Fauvel-Vallette → prep Frédéric à faire dimanche ou lundi matin (`fiche-prep-frederic.md` prête, levier budget formation/certifs).
 - À faire si silence : rappeler Maxence vendredi 04/07 matin pour verrouiller le 90 k€ fixe de vive voix.
+
+## 2026-07-03 soir — Maxence OK par SMS : accord salarial conclu à 90 k€ fixe
+**Maxence a répondu au SMS : OK.** L'accord est acté des deux côtés : **90 k€ fixe** (+ point de revoyure à 12 mois demandé par François). **La négociation salariale est close.**
+- Dernière étape du process : **RDV Frédéric Simons lundi 06/07 16h** (fit tech/culturel avec l'Associé & CTO Gen AI) — a priori confirmatoire, le package étant réglé et la mission Cardif identifiée.
+- Ensuite : proposition/contrat à formaliser par Yuna (RH) + RDV client BNP Cardif à caler (Aurore pousse « au plus tôt » ; congés 09-27/07, démarrage visé août).
