@@ -27,3 +27,10 @@ Après le fit **décideur/package** (Maxence) et le fit **archi cloud/data** (Se
 - Comment le rachat de 12MVP infuse la méthode dans AI Apps (approche MVP/lean sur les projets accélérateurs) ?
 - Sur les projets accélérateurs revendables, quel est le vrai frein aujourd'hui — le passage à l'échelle, la conformité, ou l'accès aux comptes régulés ?
 - Comment il voit le rôle archi senior qu'il recrute : cadrer la réutilisabilité du socle, ou débloquer des comptes régulés spécifiques ?
+
+## Levier de négociation — budget formation / certifications
+- **À poser comme composante du package** (au-delà du salaire brut discuté avec Maxence/Yuna) : **une enveloppe annuelle formation + certifications**.
+- **Cibles concrètes** : **Azure Solutions Architect Expert (AZ-305)**, **CKA/CKAD** (Kubernetes hands-on), les **certifs GCP** (Cloud Architect / Data Engineer / Security), **SAFe RTE** (formation ~2,5-3,5 k€). = exactement le profil de certifs de Seifeddine → **alignement d'équipe**, pas caprice individuel.
+- **Pourquoi ça marche avec Frédéric (builder/CTO)** : monter en compétence l'équipe = **investissement dans l'actif**, pas un coût. Se certifier sur la stack cloud/K8s **crédibilise la practice** face aux comptes régulés et **complète mon gap opérationnel K8s** (je conçois la cible, je veux aussi la maîtriser hands-on).
+- **Angle de formulation** : « Je viens avec le delivery et l'archi souveraine ; je veux aussi porter les certifs cloud/K8s de l'équipe au niveau — prévoyons un budget formation/certifs dédié dans le package. » → transforme un **gap** (K8s) en **engagement de montée en compétence financé**.
+- **Tactique** : garder ce levier comme **variable d'ajustement** si le salaire brut plafonne côté Maxence (110-120 k€ visés) — une enveloppe formation/certifs + jours dédiés est plus facile à accorder qu'une hausse de base, et a une vraie valeur.
