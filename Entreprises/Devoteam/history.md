@@ -78,3 +78,9 @@ Le process se scinde en **2 entretiens distincts** (et non plus un seul « archi
 - **Maxence a laissé un vocal + demandé par SMS la confirmation sur les 90 k€.** François a répondu par SMS : **OK pour 90 k€ en fixe** (nuance vs le « 90 k€ tout compris » annoncé par Yuna le 24/06 — même chiffre, structure plus favorable, contre-proposition assumée), **demande d'un point de revoyure à 12 mois** pour faire évoluer le package avec la croissance de l'équipe/CA, et **relance pour caler la rencontre Frédéric Simons avant les congés (départ 09/07)**.
 - **La négo salariale est close côté François** (décision du matin confirmée : mission BNP Cardif prioritaire sur les 110-120 k€). Reste ouvert : la réaction de Maxence sur « fixe » vs « tout compris », et la date du RDV Frédéric.
 - ⏰ **Vigilance** : si pas de créneau Frédéric proposé d'ici le **lundi 07/07**, relancer (congés du 09 au 27/07 — sinon le process flotte 3 semaines).
+
+## 2026-07-03 17h17 — RDV Frédéric Simons calé : lundi 06/07 16h-16h45 (visio Meet)
+- **Le SMS à Maxence a payé dans l'heure** : Yuna a envoyé l'invitation « Frédéric / François PINA (Visio) » pour **lundi 06/07 16h-16h45**, Google Meet. **François a accepté** (Frédéric needsAction, Yuna tentative). → Le RDV est avant les congés, la vigilance « relancer le 07/07 » est levée.
+- Aurore (13h56, dernier mail du fil fiche de poste) : accusé réception du dossier (« Je regarde cela, merci ! ») + demande de rappeler Maxence (→ soldé par le SMS) + veut « prévoir un rendez-vous au plus tôt avec le client » → **possible visio BNP Cardif mardi 07 ou mercredi 08/07**, garder les créneaux souples.
+- ⚠️ Lundi 06/07 chargé : 14h30 Elsa (beta.gouv), 16h Frédéric, 17h courrier Fauvel-Vallette → prep Frédéric à faire dimanche ou lundi matin (`fiche-prep-frederic.md` prête, levier budget formation/certifs).
+- À faire si silence : rappeler Maxence vendredi 04/07 matin pour verrouiller le 90 k€ fixe de vive voix.
