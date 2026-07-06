@@ -89,3 +89,22 @@ Le process se scinde en **2 entretiens distincts** (et non plus un seul « archi
 **Maxence a répondu au SMS : OK.** L'accord est acté des deux côtés : **90 k€ fixe** (+ point de revoyure à 12 mois demandé par François). **La négociation salariale est close.**
 - Dernière étape du process : **RDV Frédéric Simons lundi 06/07 16h** (fit tech/culturel avec l'Associé & CTO Gen AI) — a priori confirmatoire, le package étant réglé et la mission Cardif identifiée.
 - Ensuite : proposition/contrat à formaliser par Yuna (RH) + RDV client BNP Cardif à caler (Aurore pousse « au plus tôt » ; congés 09-27/07, démarrage visé août).
+
+## 2026-07-06 16h — Entretien Frédéric Simons (Associé & CTO Gen AI) : notes prises EN DIRECT
+Notes relayées par François pendant la visio (dernière étape, a priori confirmatoire). **Très bon ressenti global** — François coche les critères de Frédéric un par un.
+
+**Ce que Frédéric a dit (verbatim reconstitué) :**
+- **Constat interne** : Devoteam est plein d'ingénieurs (« génie ») mais **ne s'applique pas l'IA à soi-même** (cordonnier mal chaussé). Priorité : d'abord régler les problèmes IA **des clients**, ensuite regarder ce qu'on fait pour nous. (Lien évoqué : innovation / Accenture / Lean Startup ; depuis **juillet 2022, avant ChatGPT**, il aide à l'implémentation de l'IA, **depuis ~3 ans**.)
+- **Modèle économique = accélérateurs** : ils créent des produits → les clients veulent « avec la licence » → concept d'**accélérateur** = une **code base qui a déjà réglé des problèmes**, qu'on **vend et instancie chez le client**. + **évolutions spécifiques** par client → **décidé que ça devient une brique du business model** (récurrent/produit, pas one-shot).
+- **Partenariat** : **Scaleway = futur partenaire Devoteam** (cloud souverain FR + GPU/inférence).
+- **BNP / « ITF » — cycle de développement augmenté** (industrialiser le SDLC avec de l'IA / copilotes / agents de code).
+- **Conviction commerciale** : face aux clients, **ne PAS** vendre l'IA générative comme « un truc de productivité ». Son discours : **« on fait des choses qu'on ne savait pas faire avant »** (capacité nouvelle, pas réduction de coût).
+- **Ce qu'il cherche** : un **profil curieux qui se démerde** (autonome, débrouillard) ; **arriver avec des solutions, pas des problèmes**.
+- **Style de management** : il **laisse beaucoup les gens se tromper** (droit à l'erreur, fail-fast, cohérent Lean Startup).
+- **Registre perso** (moment de connivence) : en 2026, **une nouveauté par mois**, impossible de tout tester, tension permanente « j'ai envie de faire ça mais il faut que je mange » (envie de builder vs contrainte de revenu).
+
+**Ce que François a joué (et qui a marché) :**
+- A **visé dans le mille en parlant de rejoindre un collectif** (angle pair-à-pair / builder de la fiche prep) → signal très positif.
+- Angles déroulés : socle réutilisable = **actif** (langage 12MVP/accélérateur) ; **souveraineté/on-prem** comme chaînon qui rend les accélérateurs déployables en **contexte régulé** ; pont **Scaleway souverain + GPU inférence** ; **cycle de dev augmenté** relié à son rôle **formateur ClaudeCoder** + **copilote parsing de logs** ; « faire ce qui n'était pas possible avant » prouvé par le **LLM on-prem souverain** (données sensibles banque/admin sans les sortir de chez le client, TCO 5×).
+
+**À faire (post-RDV) :** attendre le retour/formalisation Yuna (proposition/contrat) ; caler le **RDV client BNP Cardif** (Aurore, « au plus tôt », avant congés 09/07 si possible). Mettre à jour `contacts.jsonl` (Frédéric : entretien réalisé le 06/07). Statut tracker : `entretien` maintenu jusqu'à proposition écrite.
