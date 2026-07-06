@@ -1,0 +1,271 @@
+- generic [ref=e2]:
+  - list [ref=e7]:
+    - listitem [ref=e8]:
+      - link "Gorgias" [ref=e9] [cursor=pointer]:
+        - /url: https://gorgias.com
+        - img "Gorgias" [ref=e10]
+    - listitem
+    - listitem
+  - generic [ref=e11]:
+    - heading "Principal AI Engineer" [level=1] [ref=e13]
+    - generic [ref=e14]:
+      - generic [ref=e15]:
+        - generic [ref=e16]:
+          - heading "Location" [level=2] [ref=e17]
+          - paragraph [ref=e18]: Paris
+        - generic [ref=e19]:
+          - heading "Employment Type" [level=2] [ref=e20]
+          - paragraph [ref=e21]: Full time
+        - generic [ref=e22]:
+          - heading "Department" [level=2] [ref=e23]
+          - paragraph [ref=e24]:
+            - generic [ref=e25]: Engineering
+        - generic [ref=e26]:
+          - heading "Compensation" [level=2] [ref=e27]
+          - list [ref=e28]:
+            - listitem [ref=e29]:
+              - generic [ref=e30]: €148,685 – €186,365 • 0.021% – 0.033%
+          - generic [ref=e31]:
+            - paragraph [ref=e32]:
+              - text: Check the
+              - link "public salary and equity calculator" [ref=e33] [cursor=pointer]:
+                - /url: https://gorgiassalarycalculator.lovable.app
+              - text: to get the numbers tailored to your level and location.
+            - paragraph [ref=e34]:
+              - strong [ref=e35]: Our calculator maintains fairness and pay equity within the organization, and you can
+              - link "find more info on how we calculate salaries here" [ref=e36] [cursor=pointer]:
+                - /url: https://www.gorgias.com/blog/international-saas-salary-calculator
+                - strong [ref=e37]: find more info on how we calculate salaries here
+              - strong [ref=e38]: .
+      - generic [ref=e39]:
+        - tablist [ref=e40]:
+          - tab "Overview" [selected] [ref=e41] [cursor=pointer]
+          - tab "Application" [ref=e42] [cursor=pointer]
+        - tabpanel "Overview" [ref=e44]:
+          - generic [ref=e45]:
+            - paragraph [ref=e46]:
+              - strong [ref=e47]: "We believe conversations will become the #1 way to shop."
+            - paragraph [ref=e48]: "At Gorgias, we’re building the platform that makes this real: a unified AI agent that sells, supports, and re-engages customers across the entire journey. Conversational Commerce is the future of ecommerce, and we’re leading that shift."
+            - paragraph [ref=e49]: "Our mission is to turn every interaction between a brand and its customers into a relationship: personal, seamless, and intelligent. By combining deep product expertise with the latest in AI, we’re making shopping feel more natural, human, and connected than ever before."
+            - paragraph [ref=e50]: "To win, we focus relentlessly on:"
+            - list [ref=e51]:
+              - listitem [ref=e52]:
+                - paragraph [ref=e53]:
+                  - strong [ref=e54]: "Quality:"
+                  - text: conversations that feel authentic and on-brand.
+              - listitem [ref=e55]:
+                - paragraph [ref=e56]:
+                  - strong [ref=e57]: "Experience:"
+                  - text: effortless shopping from chat to checkout.
+              - listitem [ref=e58]:
+                - paragraph [ref=e59]:
+                  - strong [ref=e60]: "Re-engagement:"
+                  - text: personal, 1-1 dialogue instead of noisy marketing.
+            - paragraph [ref=e61]: The opportunity is massive. As AI reshapes how people buy, Gorgias is building the foundation for the next decade of ecommerce, where every brand has its own intelligent agent and every customer feels understood.
+            - paragraph [ref=e62]: Join us to make Conversational Commerce real.
+            - heading "Team & Context" [level=2] [ref=e63]
+            - paragraph [ref=e64]: Gorgias is an AI-first company building products powered by LLMs and agent-based systems.
+            - paragraph [ref=e65]: As we scale our AI capabilities, we need to improve how we evaluate, iterate, and operate these systems in production. Today, parts of this process remain manual or fragmented, especially around prompt iteration, validation, and evaluation workflows.
+            - paragraph [ref=e66]:
+              - text: This role will focus on
+              - strong [ref=e67]: building and scaling the systems that support AI evaluation and iteration
+              - text: ", helping the team move faster and more reliably."
+            - heading "About the Role" [level=2] [ref=e68]
+            - paragraph [ref=e69]: "You’ll have a chance to:"
+            - list [ref=e70]:
+              - listitem [ref=e71]:
+                - paragraph [ref=e72]: 🤖 Work on production AI systems used by thousands of businesses
+              - listitem [ref=e73]:
+                - paragraph [ref=e74]: 🧠 Define how we evaluate and improve AI performance at scale
+              - listitem [ref=e75]:
+                - paragraph [ref=e76]: 🏗️ Build internal platforms and tooling used by AI and engineering teams
+              - listitem [ref=e77]:
+                - paragraph [ref=e78]: 📈 Reduce manual processes and improve iteration speed on AI features
+              - listitem [ref=e79]:
+                - paragraph [ref=e80]: 👥 Collaborate across AI, ML, and product teams
+              - listitem [ref=e81]:
+                - paragraph [ref=e82]: 🧑‍🏫 Raise the engineering bar and mentor others
+            - heading "What You’ll Do" [level=2] [ref=e83]:
+              - strong [ref=e84]: What You’ll Do
+            - paragraph [ref=e85]:
+              - strong [ref=e86]: 1. Architect the Evaluation "Factory"
+            - list [ref=e87]:
+              - listitem [ref=e88]:
+                - paragraph [ref=e89]:
+                  - strong [ref=e90]: "End-to-End Platform Ownership:"
+                  - text: Architect and lead the development of our internal evaluation platform, moving the needle from manual testing to a fully automated lifecycle (from LLM-as-a-judge creation to production monitoring).
+              - listitem [ref=e91]:
+                - paragraph [ref=e92]:
+                  - strong [ref=e93]: "Accelerate Time-to-Market:"
+                  - text: Directly impact our primary KPI by designing tools and workflows that drastically reduce the time it takes to deliver a calibrated, production-ready agent.
+              - listitem [ref=e94]:
+                - paragraph [ref=e95]:
+                  - strong [ref=e96]: "Infrastructure Collaboration:"
+                  - text: Partner with the Orchestration team to build the robust, scalable infrastructure required to run complex evals and agentic simulations at scale.
+            - paragraph [ref=e97]:
+              - strong [ref=e98]: 2. Scaling AI Expertise
+            - list [ref=e99]:
+              - listitem [ref=e100]:
+                - paragraph [ref=e101]:
+                  - strong [ref=e102]: "Squad Empowerment:"
+                  - text: Serve as the "AI Technical Lead" for product squads, guiding them through the complexities of agent design, failure analysis, and prompting best practices.
+              - listitem [ref=e103]:
+                - paragraph [ref=e104]:
+                  - strong [ref=e105]: "Decentralize Quality:"
+                  - text: Instead of being a bottleneck, you will build the "paved road" that allows product squads to become autonomous in measuring and maintaining their own agent quality.
+              - listitem [ref=e106]:
+                - paragraph [ref=e107]:
+                  - strong [ref=e108]: "Standard Setting:"
+                  - text: Define what "good" looks like for AI at [Company Name]. You’ll translate non-deterministic AI behavior into predictable engineering metrics that the whole organization can trust.
+            - paragraph [ref=e109]:
+              - strong [ref=e110]: 3. Engineering Leadership
+            - list [ref=e111]:
+              - listitem [ref=e112]:
+                - paragraph [ref=e113]:
+                  - strong [ref=e114]: "Mentor & Level Up:"
+                  - text: Bridge the gap between traditional software engineering and AI. You’ll mentor engineers on how to apply rigorous system design to the world of LLMs and agents.
+              - listitem [ref=e115]:
+                - paragraph [ref=e116]:
+                  - strong [ref=e117]: "Continuous Observability:"
+                  - text: Take ownership of the feedback loop, ensuring that production insights from our agents directly inform the next iteration of our evaluation datasets.
+            - heading "Who You Are" [level=2] [ref=e118]:
+              - strong [ref=e119]: Who You Are
+            - list [ref=e120]:
+              - listitem [ref=e121]:
+                - paragraph [ref=e122]:
+                  - strong [ref=e123]: "8+ Years of Engineering Excellence:"
+                  - text: You are a Staff-level engineer first. You’ve built systems that handle high scale, and you know how to architect for long-term maintainability and performance.
+              - listitem [ref=e124]:
+                - paragraph [ref=e125]:
+                  - strong [ref=e126]: "Agentic Curiosity:"
+                  - text: You’ve moved beyond the "chatbot" phase and are actively experimenting with
+                  - strong [ref=e127]: AI Agents
+                  - text: . You understand that the challenge isn't the prompt, but the
+                  - strong [ref=e128]: orchestration, state management, and reliability
+                  - text: of the agent's actions.
+              - listitem [ref=e129]:
+                - paragraph [ref=e130]:
+                  - strong [ref=e131]: "Systems Thinker (Non-Deterministic Mindset):"
+                  - text: You recognize that AI is probabilistic. You are excited by the challenge of building deterministic "wrappers" and
+                  - strong [ref=e132]: Evaluation loops
+                  - text: around models to make them safe for production.
+              - listitem [ref=e133]:
+                - paragraph [ref=e134]:
+                  - strong [ref=e135]: "The \"Applied\" Edge:"
+                  - text: You likely come from a background in distributed systems, internal platforms, or developer tooling, and you're now applying that rigor to the AI stack.
+            - heading "What We’re Looking For" [level=2] [ref=e136]:
+              - strong [ref=e137]: What We’re Looking For
+            - list [ref=e138]:
+              - listitem [ref=e139]:
+                - paragraph [ref=e140]:
+                  - strong [ref=e141]: "Beyond the Wrapper:"
+                  - text: You have serious experience moving beyond simple API calls to architecting
+                  - strong [ref=e142]: multi-stage AI orchestrations
+                  - text: (agents, chained workflows, or custom runtime logic).
+              - listitem [ref=e143]:
+                - paragraph [ref=e144]:
+                  - strong [ref=e145]: "Orchestration Experience:"
+                  - text: Even if you aren't an AI researcher, you have experience building complex, multi-step workflows (e.g., temporal systems, state machines, or event-driven architectures) and want to apply this to
+                  - strong [ref=e146]: Agentic loops
+                  - text: .
+              - listitem [ref=e147]:
+                - paragraph [ref=e148]:
+                  - strong [ref=e149]: "Reliability Obsession:"
+                  - text: You understand why "vibes-based" testing doesn't work. You’ve started exploring or building
+                  - strong [ref=e150]: Eval frameworks
+                  - text: to measure how models perform against real-world data.
+              - listitem [ref=e151]:
+                - paragraph [ref=e152]:
+                  - strong [ref=e153]: "Infrastructure Mindset:"
+                  - text: "You are comfortable with the \"glue\" that makes AI work: vector databases, semantic caching, and API integration with third-party tools."
+            - heading "Tech Stack & Experience" [level=2] [ref=e154]
+            - list [ref=e155]:
+              - listitem [ref=e156]:
+                - paragraph [ref=e157]: Strong backend experience (Python preferred)
+              - listitem [ref=e158]:
+                - paragraph [ref=e159]: Experience with distributed systems and event-driven architectures
+              - listitem [ref=e160]:
+                - paragraph [ref=e161]: Familiarity with tools like Kafka, Pub/Sub, or equivalent
+              - listitem [ref=e162]:
+                - paragraph [ref=e163]: Experience working with LLMs (prompting, RAG, agents, evaluation workflows)
+              - listitem [ref=e164]:
+                - paragraph [ref=e165]: Experience building APIs and scalable services
+              - listitem [ref=e166]:
+                - paragraph [ref=e167]: Understanding of monitoring, observability, and system performance
+            - heading "Hiring Process" [level=2] [ref=e168]
+            - list [ref=e169]:
+              - listitem [ref=e170]:
+                - paragraph [ref=e171]: Recruiter phone screen
+              - listitem [ref=e172]:
+                - paragraph [ref=e173]: HM Interview
+              - listitem [ref=e174]:
+                - paragraph [ref=e175]: System Design Interview
+              - listitem [ref=e176]:
+                - paragraph [ref=e177]: AI Case Study (take-home, ~1–2 hours)
+              - listitem [ref=e178]:
+                - paragraph [ref=e179]: Technical Deep Dive of case study
+              - listitem [ref=e180]:
+                - paragraph [ref=e181]: Final Leadership Interview
+            - heading "Perks and Benefits" [level=1] [ref=e182]: Perks and Benefits
+            - list [ref=e183]:
+              - listitem [ref=e184]:
+                - paragraph [ref=e185]:
+                  - text: 💰Competitive salary & equity (90th percentile worldwide, go check our public
+                  - link "salary calculator" [ref=e186] [cursor=pointer]:
+                    - /url: https://docs.google.com/spreadsheets/d/1GZOLCKCLVTZrLvhKN_QFNE9QpBniFXtxvNITXuL5jz4/edit?gid=410032452#gid=410032452
+                  - text: )
+              - listitem [ref=e187]:
+                - paragraph [ref=e188]: 🏖️ 5-week vacation plus 2 weeks RTT (We follow each country's appropriate PTO Laws)
+              - listitem [ref=e189]:
+                - paragraph [ref=e190]: 🤕 Paid sick leave
+              - listitem [ref=e191]:
+                - paragraph [ref=e192]: 🧸 Paid parental leave (16 weeks)
+              - listitem [ref=e193]:
+                - paragraph [ref=e194]: 💻 MacBook Pro
+              - listitem [ref=e195]:
+                - paragraph [ref=e196]:
+                  - text: 🍽️ Personal credit card to buy lunches (we use
+                  - link "Swile" [ref=e197] [cursor=pointer]:
+                    - /url: https://www.swile.co/en-FR
+                  - text: )
+              - listitem [ref=e198]:
+                - paragraph [ref=e199]: 🏥 We provide private health insurance (we use GAN)
+              - listitem [ref=e200]:
+                - paragraph [ref=e201]: 💆🏻‍♀️ Get up to €700 to set up your workstation at home (working from home should feel breezy)
+              - listitem [ref=e202]:
+                - paragraph [ref=e203]: 📚 Get up to €2000 of learning material and wellness support per year! This includes €1500 for learning material (such as books, courses, and individual coaching sessions) directly linked to your job scope, as well as a €500 wellness budget. Take advantage of these resources to grow in your role and prioritize your personal development and wellness.
+              - listitem [ref=e204]:
+                - paragraph [ref=e205]: 🥰 Every quarter, we organize an online company-wide summit to discuss where we’re going and strengthen social bonds. Once per year we organize offsite team retreats and company retreats!
+            - paragraph [ref=e206]:
+              - strong [ref=e207]: AI at Gorgias
+              - text: At Gorgias, AI is a natural extension of how we work and build. Our teams use it every day to research, write, analyze, code, and craft better customer experiences. Everyone has access to premium AI tools (ChatGPT, Claude, Granola & others) and an annual L&D budget to explore new ones.
+            - paragraph [ref=e208]: "The real magic happens when we share what we learn. Our #powerup Slack channel is a digital petri dish of new tools and workflows, and each team has AI champions who showcase fresh ideas during weekly company-wide standups, now practically AI demo sessions."
+            - paragraph [ref=e209]:
+              - text: We see AI not as a replacement for creativity or empathy, but as a multiplier, helping us move faster, think deeper, and serve customers better.
+              - strong [ref=e210]: AI use in Recruiting at Gorgias
+              - text: By submitting your application, you agree that Gorgias may collect and process your personal data for recruiting, workforce planning, and related purposes. For more information about how we process your data and your rights, please refer to our
+              - link "Applicant Privacy Policy" [ref=e211] [cursor=pointer]:
+                - /url: https://www.gorgias.com/legal/applicant-privacy-policy
+              - text: .
+              - strong [ref=e212]: Diversity & Inclusion at Gorgias
+              - text: We’re committed to creating an inclusive environment where everyone can thrive. We welcome applicants from all backgrounds, experiences, and perspectives because diverse teams drive innovation and better decision-making.
+            - paragraph [ref=e213]:
+              - text: If you need accommodations during the application or interview process, please contact us at
+              - link "accommodation@gorgias.com" [ref=e214] [cursor=pointer]:
+                - /url: mailto:accommodation@gorgias.com
+              - text: .
+          - link "Apply for this Job" [ref=e215] [cursor=pointer]:
+            - /url: /gorgias/8cece324-7018-412f-87ff-316dcbe558e1/application
+            - button "Apply for this Job" [ref=e216]
+  - contentinfo [ref=e217]:
+    - link "Learn more about Ashby" [ref=e218] [cursor=pointer]:
+      - /url: https://www.ashbyhq.com
+      - generic [ref=e219]: Powered by
+      - img "Ashby" [ref=e220]
+    - paragraph [ref=e226]:
+      - link "Privacy Policy" [ref=e227] [cursor=pointer]:
+        - /url: https://www.ashbyhq.com/privacy
+      - link "Security" [ref=e228] [cursor=pointer]:
+        - /url: https://www.ashbyhq.com/security
+      - link "Vulnerability Disclosure" [ref=e229] [cursor=pointer]:
+        - /url: https://www.ashbyhq.com/disclosure

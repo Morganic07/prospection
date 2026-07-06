@@ -1,0 +1,99 @@
+- generic [ref=e2]:
+  - list [ref=e7]:
+    - listitem [ref=e8]:
+      - link "Gorgias" [ref=e9] [cursor=pointer]:
+        - /url: https://gorgias.com
+        - img "Gorgias" [ref=e10]
+    - listitem
+    - listitem
+  - generic [ref=e11]:
+    - heading "Principal AI Engineer" [level=1] [ref=e13]
+    - generic [ref=e14]:
+      - generic [ref=e15]:
+        - generic [ref=e16]:
+          - heading "Location" [level=2] [ref=e17]
+          - paragraph [ref=e18]: Paris
+        - generic [ref=e19]:
+          - heading "Employment Type" [level=2] [ref=e20]
+          - paragraph [ref=e21]: Full time
+        - generic [ref=e22]:
+          - heading "Department" [level=2] [ref=e23]
+          - paragraph [ref=e24]:
+            - generic [ref=e25]: Engineering
+        - generic [ref=e26]:
+          - heading "Compensation" [level=2] [ref=e27]
+          - list [ref=e28]:
+            - listitem [ref=e29]:
+              - generic [ref=e30]: €148,685 – €186,365 • 0.021% – 0.033%
+          - generic [ref=e31]:
+            - paragraph [ref=e32]:
+              - text: Check the
+              - link "public salary and equity calculator" [ref=e33] [cursor=pointer]:
+                - /url: https://gorgiassalarycalculator.lovable.app
+              - text: to get the numbers tailored to your level and location.
+            - paragraph [ref=e34]:
+              - strong [ref=e35]: Our calculator maintains fairness and pay equity within the organization, and you can
+              - link "find more info on how we calculate salaries here" [ref=e36] [cursor=pointer]:
+                - /url: https://www.gorgias.com/blog/international-saas-salary-calculator
+                - strong [ref=e37]: find more info on how we calculate salaries here
+              - strong [ref=e38]: .
+      - generic [ref=e39]:
+        - tablist [ref=e40]:
+          - tab "Overview" [ref=e41] [cursor=pointer]
+          - tab "Application" [selected] [ref=e42] [cursor=pointer]
+        - tabpanel "Application" [ref=e230]:
+          - generic [ref=e232]:
+            - generic [ref=e233]:
+              - generic [ref=e234]: Name*
+              - textbox "Name*" [ref=e236] [cursor=pointer]:
+                - /placeholder: Type here...
+            - generic [ref=e237]:
+              - generic [ref=e238]: Email*
+              - textbox "Email*" [ref=e240] [cursor=pointer]:
+                - /placeholder: hello@example.com...
+            - generic [ref=e241]:
+              - generic [ref=e242]: LinkedIn Url
+              - textbox "LinkedIn Url" [ref=e244] [cursor=pointer]:
+                - /placeholder: Type here...
+            - generic [ref=e245]:
+              - generic [ref=e246]: Resume
+              - button "Resume" [ref=e247]
+              - generic [ref=e248]:
+                - button "Upload File" [ref=e249] [cursor=pointer]:
+                  - img [ref=e250]
+                  - generic [ref=e252]: Upload File
+                - paragraph [ref=e253]: or drag and drop here
+            - generic [ref=e254]:
+              - generic [ref=e255]: Are you currently legally authorized to work in the job location?*
+              - generic [ref=e256]:
+                - button "Yes" [ref=e257] [cursor=pointer]
+                - button "No" [ref=e258] [cursor=pointer]
+            - generic [ref=e259]:
+              - generic [ref=e260]: Will you require a work visa or sponsorship for work authorization now or in the future?*
+              - generic [ref=e261]:
+                - button "Yes" [ref=e262] [cursor=pointer]
+                - button "No" [ref=e263] [cursor=pointer]
+            - generic [ref=e264]:
+              - generic [ref=e265]: Can you commit to a hybrid work environment that involves working in the office 2 days per week? (Wednesday & Thursday)*
+              - generic [ref=e266]:
+                - button "Yes" [ref=e267] [cursor=pointer]
+                - button "No" [ref=e268] [cursor=pointer]
+            - generic [ref=e269]:
+              - generic [ref=e270]: If you were referred by a Gorgias employee, please write down their name
+              - textbox "If you were referred by a Gorgias employee, please write down their name" [ref=e271] [cursor=pointer]:
+                - /placeholder: Type here...
+          - button "Submit Application" [ref=e272] [cursor=pointer]:
+            - generic [ref=e273]: Submit Application
+            - img [ref=e274]
+  - contentinfo [ref=e217]:
+    - link "Learn more about Ashby" [ref=e218] [cursor=pointer]:
+      - /url: https://www.ashbyhq.com
+      - generic [ref=e219]: Powered by
+      - img "Ashby" [ref=e220]
+    - paragraph [ref=e226]:
+      - link "Privacy Policy" [ref=e227] [cursor=pointer]:
+        - /url: https://www.ashbyhq.com/privacy
+      - link "Security" [ref=e228] [cursor=pointer]:
+        - /url: https://www.ashbyhq.com/security
+      - link "Vulnerability Disclosure" [ref=e229] [cursor=pointer]:
+        - /url: https://www.ashbyhq.com/disclosure

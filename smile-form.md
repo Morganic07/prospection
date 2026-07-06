@@ -1,0 +1,195 @@
+- generic [ref=e1]:
+  - dialog [ref=e2]:
+    - generic [ref=e3]:
+      - heading "Ce site Web utilise des cookies pour vous garantir la meilleure expérience." [level=2] [ref=e4]
+      - paragraph [ref=e5]: Smile Group et nos partenaires sélectionnés utilisent des cookies et des technologies similaires (ensemble, les « cookies ») qui sont nécessaires pour vous présenter ce site Web, et pour vous garantir la meilleure expérience. Si vous y consentez, nous utiliserons également des cookies à des fins de statistiques.
+      - paragraph [ref=e6]:
+        - text: Consultez notre
+        - link "politique relative aux cookies" [active] [ref=e7] [cursor=pointer]:
+          - /url: https://jobs.smile.eu/cookie-policy
+        - text: pour en savoir plus sur les cookies que nous utilisons.
+      - paragraph [ref=e8]: Vous pouvez retirer et modifier votre consentement à tout moment en cliquant sur « Gérer les cookies » en bas de chaque page.
+    - generic [ref=e9]:
+      - button "Accepter tous les cookies" [ref=e10] [cursor=pointer]
+      - button "Refuser les cookies facultatifs" [ref=e11] [cursor=pointer]
+      - button "Préférences relatives aux cookies" [ref=e12] [cursor=pointer]
+  - link "Passer au contenu principal" [ref=e13] [cursor=pointer]:
+    - /url: "#main-content"
+    - generic [ref=e14]:
+      - generic [ref=e15]: Passer au contenu principal
+      - img [ref=e16]
+  - banner [ref=e18]:
+    - button "Menu carrière" [ref=e21] [cursor=pointer]:
+      - generic [ref=e27]: Menu carrière
+    - 'link "Smile Group : site carrière" [ref=e29] [cursor=pointer]':
+      - /url: https://jobs.smile.eu/
+      - 'img "Smile Group : site carrière" [ref=e30]'
+  - main [ref=e31]:
+    - generic [ref=e32]:
+      - generic [ref=e34]:
+        - generic [ref=e35]:
+          - text: Smile · Asnières-sur-Seine ·
+          - generic [ref=e36]:
+            - text: Hybride
+            - img [ref=e37]
+        - heading "Directeur Conseil IA - H/F" [level=1] [ref=e39]
+        - button "Je postule maintenant !" [ref=e41] [cursor=pointer]:
+          - generic [ref=e43]: Je postule maintenant !
+      - button "Faire défiler jusqu'au contenu" [ref=e45] [cursor=pointer]:
+        - img [ref=e46]
+    - generic [ref=e49]:
+      - paragraph [ref=e50]: Passionné(e) par la tech, le numérique et l’innovation ? Rejoignez les 1 500 collaborateurs de Smile, leader européen de l’intégration open source, répartis dans 20 agences à travers 9 pays. L’esprit collaboratif et le partage de connaissances sont au cœur de notre ADN. Nos experts repoussent chaque jour les limites de l’open source pour construire un numérique plus intelligent, performant et souverain .
+      - paragraph [ref=e51]: Ici, on ne se contente pas de suivre les tendances, on les crée !🌟
+      - paragraph [ref=e52]: Rejoignez-nous et participez à des réalisations qui comptent ! 🏆
+      - separator [ref=e53]
+      - heading "Le \"Pourquoi\" de ce rôle" [level=5] [ref=e54]:
+        - strong [ref=e56]: Le "Pourquoi" de ce rôle
+      - paragraph [ref=e57]: Dans un contexte où l’intelligence artificielle devient un levier structurant de transformation des organisations, Smile renforce son positionnement sur la Data & l’IA.
+      - paragraph [ref=e58]: Nous accompagnons nos clients de la vision stratégique jusqu’à l’industrialisation de solutions IA à grande échelle. En combinant architectures data modernes et IA générative industrialisée (RAG, LLMs, agents, SLMs), nous accélérons la mise en place de l’IA agentique pour servir les enjeux de nos clients.
+      - paragraph [ref=e59]: Pour porter cette ambition, nous recherchons un(e) Directeur Conseil IA. Véritable intrapreneur, vous aurez la latitude pour décliner notre offre, accélérer son développement commercial et piloter les projets de transformation à fort impact.
+      - paragraph [ref=e60]: Vous dirigez des équipes pluridisciplinaires, construisez des relations de confiance avec des décideurs de haut niveau dans des secteurs variés, et contribuerez activement à la croissance commerciale de notre practice conseil et notre accélération sur l’IA.
+      - separator [ref=e61]
+      - heading "Vos missions principales" [level=5] [ref=e62]:
+        - strong [ref=e64]: Vos missions principales
+      - paragraph [ref=e65]:
+        - strong [ref=e67]: Soutenir l’action commerciale et renforcer l’expertise IA de Smile
+      - list [ref=e68]:
+        - listitem [ref=e69]:
+          - paragraph [ref=e70]: Contribuer activement à la croissance du pipe et à la conversion des opportunités en missions de conseil et transformation IA.
+        - listitem [ref=e71]:
+          - paragraph [ref=e72]: Promouvoir les expertises Data & IA auprès des clients et prospects et la proposition de valeur de la practice conseil.
+        - listitem [ref=e73]:
+          - paragraph [ref=e74]: Intervenir en mode conseil dans les démarches commerciales (qualification des enjeux, cadrage des besoins, construction des solutions différenciantes).
+        - listitem [ref=e75]:
+          - paragraph [ref=e76]: Identifier les opportunités de transformation IA et les traduire en propositions commerciales à valeur, concrètes et différenciantes.
+        - listitem [ref=e77]:
+          - paragraph [ref=e78]: Participer aux échanges stratégiques et soutenances avec des interlocuteurs de haut niveau.
+      - paragraph [ref=e79]:
+        - strong [ref=e81]: Piloter et structurer les propositions commerciales
+      - list [ref=e82]:
+        - listitem [ref=e83]:
+          - paragraph [ref=e84]: Analyser les besoins clients et comprendre les enjeux métiers et technologiques.
+        - listitem [ref=e85]:
+          - paragraph [ref=e86]: Définir la stratégie, la vision et les messages clés pour répondre de façon impactante aux problématiques identifiées avec une valeur business claire et mesurable pour le client.
+        - listitem [ref=e87]:
+          - paragraph [ref=e88]: Diriger l'élaboration et la production des propositions commerciales (contenu technique, fonctionnel et organisationnel), les soutenances et réponses aux appels d’offres (RFP/RFI).
+      - paragraph [ref=e89]:
+        - strong [ref=e91]: Capitaliser et diffuser les expertises
+      - list [ref=e92]:
+        - listitem [ref=e93]:
+          - paragraph [ref=e94]: Participer à l’animation du Pôle, l’animation des équipes et leur montée en compétences
+        - listitem [ref=e95]:
+          - paragraph [ref=e96]: Structurer les retours d’expérience, frameworks et cas d’usage IA.
+        - listitem [ref=e97]:
+          - paragraph [ref=e98]: Construire et maintenir des assets réutilisables (méthodologies, accélérateurs, référentiels).
+        - listitem [ref=e99]:
+          - paragraph [ref=e100]: Diffuser les bonnes pratiques pour renforcer la montée en compétence collective et l’industrialisation des savoir-faire.
+        - listitem [ref=e101]:
+          - paragraph [ref=e102]: Soutenir les initiatives de thought leadership (livres blancs, événements clients) pour asseoir l'expertise de Smile sur le marché.
+      - paragraph [ref=e103]:
+        - strong [ref=e105]: Intervenir sur des missions de transformation IA à fort impact
+      - list [ref=e106]:
+        - listitem [ref=e107]:
+          - paragraph [ref=e108]: Accompagner les clients de la stratégie à l’industrialisation des solutions IA.
+        - listitem [ref=e109]:
+          - paragraph [ref=e110]: Agir en tant que conseiller de confiance auprès des directions métiers / techniques et des comités de direction.
+        - listitem [ref=e111]:
+          - paragraph [ref=e112]: Cadrer les usages, définir les architectures cibles et sécuriser les trajectoires de mise en production.
+        - listitem [ref=e113]:
+          - paragraph [ref=e114]: Diriger et délivrer des missions complexes à l’intersection du business, de la data et des technologies IA & Digital.
+        - listitem [ref=e115]:
+          - paragraph [ref=e116]: Coordonner les équipes et garantir la qualité des livrables et la valeur délivrée, en assurant le lien entre vision stratégique et exécution.
+        - listitem [ref=e117]:
+          - paragraph [ref=e118]: Garantir la qualité, la cohérence et l’impact des livrables et engager l’industrialisation et mise à l’échelle de l’IA.
+        - listitem [ref=e119]:
+          - paragraph [ref=e120]: Gérer la gouvernance des projets de bout en bout (délais, budgets, gestion des risques) avec un niveau d’exigence élevé.
+      - paragraph [ref=e121]: Smile s’engage pour un environnement où la diversité est une force et l’inclusion, un pilier. Ici, chaque talent est reconnu, respecté et encouragé à aller plus loin.
+      - separator [ref=e122]
+      - heading "Votre profil" [level=5] [ref=e123]: Votre profil
+      - paragraph [ref=e124]: Vous avez 10 ans d’expérience ou plus en conseil en transformation digitale, avec une forte spécialisation Data & IA
+      - list [ref=e125]:
+        - listitem [ref=e126]:
+          - paragraph [ref=e127]: "Expertise Métier : Vous maîtrisez les concepts de Gouvernance IA, de mise en place de Cas d’Usages IA et de leur Industrialisation et vous possédez de solides connaissances des solutions et technologies IA."
+        - listitem [ref=e128]:
+          - paragraph [ref=e129]: "Aptitudes Commerciales : Vous avez l'habitude de construire des relations de confiance avec des décideurs et de porter une vision conseil crédible."
+        - listitem [ref=e130]:
+          - paragraph [ref=e131]: "Posture: Vous avez l’esprit ouvert et orienté résultat, vous savez faire preuve d’humilité, pédagogie tout en étant force de proposition."
+        - listitem [ref=e132]:
+          - paragraph [ref=e133]: "Leadership : Vous avez la capacité à fédérer des équipes pluridisciplinaires (Sales, Tech, Data, Design) autour d'un projet collectif."
+        - listitem [ref=e134]:
+          - paragraph [ref=e135]: Un niveau d'anglais courant est requis.
+      - separator [ref=e136]
+      - paragraph [ref=e137]:
+        - strong [ref=e139]: "Prêt(e) à rejoindre l’aventure ? Notre processus de recrutement se déroule en trois étapes :"
+      - list [ref=e140]:
+        - listitem [ref=e141]:
+          - paragraph [ref=e142]: Echange téléphonique avec notre chargée de recrutement, afin de mieux comprendre votre parcours, vos aspirations professionnelles et de vous présenter notre environnement ainsi que l’opportunité proposée.
+        - listitem [ref=e143]:
+          - paragraph [ref=e144]: Entretien avec notre Head of Consulting, pour approfondir les aspects liés au poste, à nos missions et à notre vision du conseil.
+        - listitem [ref=e145]:
+          - paragraph [ref=e146]: Entretien final, avec notre Data & AI Leader, pour conclure le processus et évoquer les perspectives de collaboration.
+      - paragraph [ref=e147]
+      - paragraph [ref=e148]: Alors, prêt(e) à construire le futur avec nous ?
+      - paragraph [ref=e149]
+    - generic [ref=e152]:
+      - term [ref=e153]: Marque
+      - definition [ref=e154]: Smile
+      - term [ref=e155]: Poste
+      - definition [ref=e156]: Consulting
+      - term [ref=e157]: Localisations
+      - definition [ref=e158]: Asnières-sur-Seine
+      - term [ref=e159]: Statut à distance
+      - definition [ref=e160]: Hybride
+      - term [ref=e161]: Contract type
+      - definition [ref=e162]: Permanent contract
+    - generic [ref=e165]:
+      - figure [ref=e168]:
+        - img "Photo de Laure DOULSAN" [ref=e170]
+      - generic [ref=e171]:
+        - generic [ref=e172]: Contact
+        - link "Laure DOULSAN" [ref=e173] [cursor=pointer]:
+          - /url: /people/2698124-laure-doulsan
+        - generic [ref=e174]: Talent Acquisition Specialist – Smile
+    - button "Je postule maintenant !" [disabled] [ref=e175]
+    - generic [ref=e178]:
+      - generic [ref=e180]:
+        - generic [ref=e181]:
+          - text: Smile · Asnières-sur-Seine ·
+          - generic [ref=e182]:
+            - text: Hybride
+            - img [ref=e183]
+        - heading "Directeur Conseil IA - H/F" [level=1] [ref=e185]
+      - paragraph [ref=e187]:
+        - img [ref=e188]
+        - text: Téléchargement du formulaire de candidature
+  - contentinfo [ref=e191]:
+    - generic [ref=e193]:
+      - list [ref=e194]:
+        - listitem [ref=e195]:
+          - link "Accueil" [ref=e196] [cursor=pointer]:
+            - /url: https://jobs.smile.eu/
+        - listitem [ref=e197]:
+          - link "Données et confidentialité" [ref=e198] [cursor=pointer]:
+            - /url: /data-privacy
+        - listitem [ref=e199]:
+          - button "Gérer les cookies" [ref=e200] [cursor=pointer]
+      - link "LinkedIn" [ref=e202] [cursor=pointer]:
+        - /url: https://fr.linkedin.com/company/smile
+        - img [ref=e203]
+      - link "smile.eu/fr" [ref=e205] [cursor=pointer]:
+        - /url: https://smile.eu/fr
+    - generic [ref=e206]:
+      - link "Connexion employé" [ref=e208] [cursor=pointer]:
+        - /url: /sso_login
+      - generic [ref=e209]:
+        - link "Connexion candidat" [ref=e210] [cursor=pointer]:
+          - /url: /connect/login
+        - generic [ref=e211]: ·
+        - button "Changer la langue" [ref=e213] [cursor=pointer]:
+          - generic [ref=e214]: Changer la langue
+          - text: Français
+          - img [ref=e215]
+  - link "Outil de recrutement de Teamtailor" [ref=e218] [cursor=pointer]:
+    - /url: https://www.teamtailor.com/?utm_campaign=poweredby&utm_content=jobs.smile.eu&utm_medium=referral&utm_source=career-site
+    - img [ref=e219]
+    - generic [ref=e224]: Outil de recrutement de Teamtailor

@@ -1,0 +1,301 @@
+- generic [ref=e1]:
+  - link "Skip to main content" [ref=e258] [cursor=pointer]:
+    - /url: "#content"
+  - generic [ref=e4]:
+    - banner [ref=e5]:
+      - navigation "Header Mini Menu" [ref=e263]:
+        - text:  
+        - list [ref=e264]:
+          - listitem [ref=e265]:
+            - button "English" [ref=e267] [cursor=pointer]:
+              - generic [ref=e268]: 
+              - generic [ref=e269]: English
+            - text: 
+          - listitem [ref=e270]:
+            - link "Join Our Talent Community" [ref=e272] [cursor=pointer]:
+              - /url: https://careers.dxc.com/profile/join/
+              - generic [ref=e273]: Join Our Talent Community
+          - listitem [ref=e274]:
+            - link "Saved Jobs" [ref=e276] [cursor=pointer]:
+              - /url: /job-cart/
+              - text: Saved Jobs
+      - generic [ref=e278]:
+        - link "logo" [ref=e283] [cursor=pointer]:
+          - /url: /
+          - img "logo" [ref=e284]
+        - navigation "Main Menu" [ref=e287]:
+          - text:  
+          - list [ref=e288]:
+            - listitem [ref=e289]:
+              - link "Careers" [ref=e291] [cursor=pointer]:
+                - /url: /
+                - generic [ref=e292]: Careers
+            - listitem [ref=e293]:
+              - link "About Us " [ref=e295] [cursor=pointer]:
+                - /url: "#"
+                - generic [ref=e296]: About Us 
+              - text: 
+            - listitem [ref=e297]:
+              - link "Insights - Opens in new tab" [ref=e299] [cursor=pointer]:
+                - /url: https://dxc.com/us/en/insights/perspectives
+                - generic [ref=e300]: Insights
+                - generic [ref=e302]: 
+            - listitem [ref=e303]:
+              - link "My Applications - Opens in new tab" [ref=e305] [cursor=pointer]:
+                - /url: https://dxctechnology.wd1.myworkdayjobs.com/DXCJobs/login
+                - generic [ref=e306]: My Applications
+                - generic [ref=e308]: 
+            - listitem [ref=e309]:
+              - link "Search Jobs" [ref=e311] [cursor=pointer]:
+                - /url: https://careers.dxc.com/job-search-results/
+                - generic [ref=e312]: Search Jobs
+            - text:   
+    - main [ref=e6]:
+      - generic [ref=e10]:
+        - generic [ref=e314]:
+          - heading "Advisory X – ARCHITECTE IA" [level=1] [ref=e316]
+          - generic [ref=e317]:
+            - list [ref=e318]:
+              - listitem [ref=e319]: "Job ID: 51582473"
+              - listitem [ref=e320]: "Category: Consulting & Advisory"
+              - listitem [ref=e321]: "Employment Type: Full time"
+            - paragraph
+          - generic [ref=e322]:
+            - paragraph [ref=e323]:
+              - link "Apply - Opens in new tab" [ref=e324] [cursor=pointer]:
+                - /url: https://dxctechnology.wd1.myworkdayjobs.com/DXCJobs/job/FRA---IDF---PARIS-LA-DFENSE-CEDEX/Advisory-X---ARCHITECTE-IA_51582473/apply?source=Linkedin
+                - text: Apply
+                - generic [ref=e325]: 
+                - text: 
+            - paragraph [ref=e326]:
+              - button "Save Job" [ref=e327] [cursor=pointer]:
+                - generic [ref=e328]: Save Job
+                - generic [ref=e330]: 
+        - generic [ref=e19]:
+          - generic [ref=e21]:
+            - generic [ref=e22]: "Location: Paris, France"
+            - generic [ref=e23]:
+              - paragraph [ref=e24]: "Job Description:"
+              - paragraph [ref=e25]: DXC Technology est un leader mondial des services IT et de la transformation numérique dont les 130 000 collaborateurs et collaboratrices présents dans plus de 70 pays, accompagnent leurs clients vers la modernisation et l’innovation.
+              - paragraph [ref=e26]: La transformation numérique de nos clients ne se résume plus à l'adoption de nouvelles technologies. Elle exige une stratégie audacieuse, un accompagnement sur mesure avec une bonne connaissance du métier de nos clients et une capacité à anticiper les défis de demain.
+              - paragraph [ref=e27]: "« The difference is in the doing » : rejoignez-nous pour construire le monde de demain !"
+              - generic [ref=e28]:
+                - heading "1. CONTEXTE ET ENJEUX" [level=2] [ref=e29]
+                - paragraph [ref=e30]: La practice de conseil de DXC Technology en France développe activement ses capacités en IA afin de répondre à une demande croissante de ses clients.
+                - paragraph [ref=e31]: Alors que les entreprises de tous secteurs accélèrent leur adoption de l’IA, notre practice recherche un Architecte IA pour accompagner et piloter cette transformation aux côtés de nos clients.
+                - paragraph [ref=e32]: "Dans ce contexte, l’Architecte IA contribuera à quatre priorités stratégiques pour DXC :"
+                - list [ref=e33]:
+                  - listitem [ref=e34]: Renforcer notre positionnement technique et applicatif sur la conception de plateformes et de solutions IA — de la définition des architectures jusqu’à leur mise en production
+                  - listitem [ref=e35]: Structurer l’analyse technologique du marché de l’IA, en identifiant les tendances émergentes, outils et frameworks pertinents pour les secteurs de nos clients
+                  - listitem [ref=e36]: Construire et faire évoluer l’offre technologique IA de DXC France
+                  - listitem [ref=e37]: Structurer la communauté interne de consultants techniques IA — partage des connaissances, diffusion des bonnes pratiques et montée en compétence collective
+                - heading "2. RESPONSABILITÉS PRINCIPALES" [level=2] [ref=e38]
+                - paragraph [ref=e39]: Nous recherchons un Architecte IA expérimenté pour rejoindre notre practice de conseil technologique en France.
+                - paragraph [ref=e40]: "En tant qu’Architecte IA généraliste — non lié à un éditeur ou une plateforme spécifique — vous interviendrez sur l’ensemble du cycle projet : de l’identification des opportunités commerciales à la réalisation de preuves de concept, jusqu’au pilotage de la mise en œuvre complète de solutions IA en entreprise."
+                - paragraph [ref=e41]: Il s’agit d’un rôle à fort impact, en relation directe avec les clients, destiné à un expert technique capable d’interagir avec des dirigeants (CxO), de concevoir des propositions convaincantes, de prototyper des agents GenAI et d’accompagner les équipes jusqu’à la mise en production.
+                - text: 01. Avant-vente & développement commercial
+                - list [ref=e42]:
+                  - listitem [ref=e43]: Interagir avec les clients en phase d’avant-vente pour comprendre leurs enjeux et opportunités en IA
+                  - listitem [ref=e44]: Co-concevoir des architectures de solutions et définir les approches techniques adaptées
+                  - listitem [ref=e45]: Piloter ou contribuer à la rédaction de propositions commerciales, réponses à appels d’offres (RFP) et statements of work
+                  - listitem [ref=e46]: Présenter des visions techniques et business aux parties prenantes de niveau exécutif
+                  - listitem [ref=e47]: Contribuer à la qualification des opportunités et au développement du pipeline d’activité IA
+                - text: 02. Preuve de concept & innovation
+                - list [ref=e48]:
+                  - listitem [ref=e49]: Concevoir et développer des prototypes IA et des PoC pour valider des hypothèses et démontrer la valeur aux clients
+                  - listitem [ref=e50]: Explorer et benchmarker différentes technologies, frameworks et plateformes IA (multi-cloud)
+                  - listitem [ref=e51]: Traduire des problématiques métiers complexes en architectures IA concrètes et réalisables
+                  - listitem [ref=e52]: Promouvoir des pratiques d’IA responsables et explicables tout au long des phases d’expérimentation
+                - text: 03. Pilotage de delivery
+                - list [ref=e53]:
+                  - listitem [ref=e54]: Piloter ou contribuer à la livraison de bout en bout de projets de transformation IA
+                  - listitem [ref=e55]: Définir et faire appliquer des standards d’architecture, patterns de conception et bonnes pratiques IA
+                  - listitem [ref=e56]: Encadrer et accompagner les équipes techniques (data scientists, ML engineers, développeurs)
+                  - listitem [ref=e57]: Garantir des solutions robustes, scalables, sécurisées et alignées avec les contraintes et la gouvernance client
+                  - listitem [ref=e58]: Être le point de contact technique principal du client pendant toute la phase de delivery
+                - heading "3. PROFIL RECHERCHÉ" [level=2] [ref=e59]
+                - text: Formation & expérience
+                - list [ref=e60]:
+                  - listitem [ref=e61]: Diplôme d’ingénieur (Grande école, Master ou équivalent) en informatique, mathématiques appliquées, data science ou domaine similaire
+                  - listitem [ref=e62]: Plus de 10 ans d’expérience professionnelle en ingénierie logicielle ou architecture technique
+                  - listitem [ref=e63]: Expérience significative en conception et déploiement de solutions IA/ML en production
+                  - listitem [ref=e64]: Expérience avérée dans des rôles en contact client (conseil, avant-vente, développement business)
+                  - listitem [ref=e65]: Une expérience en ESN est obligatoire — une bonne compréhension du modèle de conseil, des enjeux de staffing et de la gestion de la relation client est essentielle
+                - text: Compétences techniques
+                - list [ref=e66]:
+                  - listitem [ref=e67]: "Bonne maîtrise du paysage IA/ML : machine learning classique, deep learning, NLP, computer vision, GenAI/LLMs"
+                  - listitem [ref=e68]: "Connaissance des principales plateformes cloud (AWS, Azure, GCP) et frameworks open source (ex : LangChain)"
+                  - listitem [ref=e69]: "Expérience en MLOps : CI/CD pour le ML, monitoring des modèles, suivi des expérimentations, feature stores"
+                  - listitem [ref=e70]: "Solides bases en ingénierie logicielle : Python, APIs, microservices, conteneurisation (Docker, Kubernetes)"
+                  - listitem [ref=e71]: Connaissances en architecture data, pipelines de données et gouvernance des données
+                  - listitem [ref=e72]: Capacité à concevoir des systèmes IA de bout en bout, de l’ingestion des données à l’inférence et au monitoring
+                - text: Soft skills & sens business
+                - list [ref=e73]:
+                  - listitem [ref=e74]: Excellentes compétences en communication — capacité à vulgariser des sujets techniques complexes
+                  - listitem [ref=e75]: Excellentes capacités rédactionnelles en anglais et français (propositions commerciales, documentation technique)
+                  - listitem [ref=e76]: Esprit entrepreneurial, autonomie et capacité à faire avancer les sujets
+                  - listitem [ref=e77]: Esprit collaboratif, à l’aise dans des équipes projets pluridisciplinaires
+              - paragraph [ref=e78]: Environnement que nous vous offrons
+              - paragraph [ref=e79]: "En rejoignant DXC Technology, vous bénéficiez notamment:"
+              - paragraph [ref=e80]: · d’une offre complète de formations grâce à notre plateforme DXC Learning
+              - paragraph [ref=e81]: · d’une politique de congés avantageuse (26 jours de congés payés, RTT, congés ancienneté et enfant malade, …)
+              - paragraph [ref=e82]: · Un package d’avantages intéressant (tickets restaurant, CSE, programme Take Care, garantie frais de santé,…)
+              - paragraph [ref=e83]: … le tout dans un contexte très international
+              - paragraph [ref=e84]: Process de recrutement
+              - paragraph [ref=e85]: Ce dernier se déroule en 3 étapes
+              - paragraph [ref=e86]: • entretien avec les équipes Talent Acquisition
+              - paragraph [ref=e87]: • entretien avec un opérationnel
+              - paragraph [ref=e88]: • entretien avec le Partner
+              - paragraph [ref=e89]:
+                - generic [ref=e90]: Rejoignez-nous, nous vous attendons…
+              - paragraph [ref=e91]: Nous sommes très attachés à nos valeurs (Deliver, Do the right thing, Care, Collaborate, Community) qui traduisent notre volonté d’agir en respectant nos engagements clients, avec des équipes multi-culturelles soucieuses de servir un collectif de façon durable et intègre.
+              - paragraph [ref=e92]: DXC Technology est fière d’être une entreprise handi-accueillante, et de s’engager depuis plusieurs années en faveur de l’égalité professionnelle entre les femmes et les hommes. DXC a des valeurs fortes, favorisant une culture bienveillante d’inclusion, encourageant la diversité et la responsabilité sociétale (lien). Nous croyons en un environnement inclusif dans lequel les personnes se sentent impliquées, respectées, valorisées, et capables d’apporter leur « soi authentique ». Ainsi, toutes les candidatures sans aucune distinction (âge, handicap, sexe, nationalité, religion, orientation sexuelle…) ont leur place dans notre processus de recrutement.
+              - paragraph [ref=e93]:
+                - generic [ref=e94]:
+                  - text: Pour plus d’information, rendez-vous sur
+                  - link "https://www.dxc.com/f - Opens in new tab" [ref=e95] [cursor=pointer]:
+                    - /url: https://www.dxc.com/f
+                    - text: https://www.dxc.com/f
+                    - generic [ref=e97]: 
+                  - text: r
+              - paragraph [ref=e98]: At DXC Technology, we believe strong connections and community are key to our success. Our work model prioritizes in-person collaboration while offering flexibility to support wellbeing, productivity, individual work styles, and life circumstances. We’re committed to fostering an inclusive environment where everyone can thrive.
+              - paragraph [ref=e99]:
+                - text: Recruitment fraud is a scheme in which fictitious job opportunities are offered to job seekers typically through online services, such as false websites, or through unsolicited emails claiming to be from the company. These emails may request recipients to provide personal information or to make payments as part of their illegitimate recruiting process. DXC does not make offers of employment via social media networks and DXC never asks for any money or payments from applicants at any point in the recruitment process, nor ask a job seeker to purchase IT or other equipment on our behalf. More information on employment scams is available
+                - link "here - Opens in new tab" [ref=e100] [cursor=pointer]:
+                  - /url: https://nam12.safelinks.protection.outlook.com/?url=https://careers.dxc.com/global/en%23fraud_warning&data=05%7c01%7cjhanda%40dxc.com%7cdfc9200ee54a4a2cbd1e08dbecc892f9%7c93f33571550f43cfb09fcd331338d086%7c0%7c0%7c638364118427715875%7cUnknown%7cTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7c3000%7c%7c%7c&sdata=s0zVysf9f4QibEs/xNc7yE0vzT4Ae61CRppkSzWUOGw%3D&reserved=0
+                  - text: here
+                  - generic [ref=e102]: 
+                - generic [ref=e103]: .
+            - generic [ref=e104]:
+              - paragraph [ref=e105]:
+                - link "Apply - Opens in new tab" [ref=e106] [cursor=pointer]:
+                  - /url: https://dxctechnology.wd1.myworkdayjobs.com/DXCJobs/job/FRA---IDF---PARIS-LA-DFENSE-CEDEX/Advisory-X---ARCHITECTE-IA_51582473/apply?source=Linkedin
+                  - text: Apply
+                  - generic [ref=e107]: 
+                  - text: 
+              - paragraph [ref=e108]:
+                - button "Save Job" [ref=e109] [cursor=pointer]:
+                  - generic [ref=e110]: Save Job
+                  - generic [ref=e112]: 
+          - generic [ref=e114]:
+            - generic [ref=e115]:
+              - heading "Share this job:" [level=2] [ref=e116]
+              - list [ref=e331]:
+                - listitem [ref=e332]:
+                  - link "Share this job on Facebook - Opens in new tab" [ref=e333] [cursor=pointer]:
+                    - /url: https://www.facebook.com/sharer.php?u=https%3A%2F%2Fcareers.dxc.com%2Fjob%2F23498516%2Fadvisory-x-architecte-ia-paris-fr%2F&t=Job%20Details
+                    - generic [ref=e120]: 
+                - listitem [ref=e334]:
+                  - link "Share this job on X - Opens in new tab" [ref=e335] [cursor=pointer]:
+                    - /url: https://x.com/intent/post?text=Job%20Details&url=https%3A%2F%2Fcareers.dxc.com%2Fjob%2F23498516%2Fadvisory-x-architecte-ia-paris-fr%2F
+                    - generic [ref=e123]: 
+                - listitem [ref=e336]:
+                  - link "Share this job on LinkedIn - Opens in new tab" [ref=e337] [cursor=pointer]:
+                    - /url: https://www.linkedin.com/shareArticle?mini=true&url=https%3A%2F%2Fcareers.dxc.com%2Fjob%2F23498516%2Fadvisory-x-architecte-ia-paris-fr%2F&title=Job%20Details&summary=%7B%7Btitle%7D%7D%20%20%0D%0A%0D%0A%20%09Job%20ID%3A%20%7B%7Bref%7D%7D%0D%0A%20%09Category%3A%20%7B%7Bprimary_category%7D%7D%0D%0A%20%09Employment%20Type%3A%20%7B%7Bemployment_type%7D%7D%0D%0A%20%20%20%20%20%20%20%20%0D%0A%0D%0ASimilar%20Jobs
+                    - generic [ref=e126]: 
+                - listitem [ref=e338]:
+                  - link "Share this job on Email - Opens in modal popup window" [ref=e339] [cursor=pointer]:
+                    - /url: mailto:?subject=Job%20Details&body=https%3A%2F%2Fcareers.dxc.com%2Fjob%2F23498516%2Fadvisory-x-architecte-ia-paris-fr%2F
+                    - generic [ref=e129]: 
+            - heading "Similar Jobs" [level=2] [ref=e131]
+            - list [ref=e133]:
+              - listitem [ref=e134]:
+                - link "Associate Partner – Insurance / Assurance" [ref=e135] [cursor=pointer]:
+                  - /url: /job/23498515/associate-partner-insurance-assurance-paris-fr/
+                - generic [ref=e136]: Paris, Île-de-France, FR
+              - listitem [ref=e137]:
+                - link "Data Business Analyst" [ref=e138] [cursor=pointer]:
+                  - /url: /job/23124566/data-business-analyst-paris-fr/
+                - generic [ref=e139]: Paris, Île-de-France, FR
+    - contentinfo [ref=e142]:
+      - generic [ref=e145]:
+        - link "DXC-Horizontal-Tagline-Full-Color-Dark" [ref=e150] [cursor=pointer]:
+          - /url: /
+        - generic [ref=e152]:
+          - heading "Careers" [level=2] [ref=e154]
+          - navigation "Careers Menu" [ref=e155]:
+            - list [ref=e156]:
+              - listitem [ref=e157]:
+                - link "Home" [ref=e160] [cursor=pointer]:
+                  - /url: /
+                  - generic [ref=e161]: Home
+              - listitem [ref=e162]:
+                - link "Search Jobs" [ref=e165] [cursor=pointer]:
+                  - /url: https://careers.dxc.com/job-search-results/
+                  - generic [ref=e166]: Search Jobs
+              - listitem [ref=e167]:
+                - link "Join Our Talent Community" [ref=e170] [cursor=pointer]:
+                  - /url: /profile/join
+                  - generic [ref=e171]: Join Our Talent Community
+        - generic [ref=e173]:
+          - heading "Others" [level=2] [ref=e175]
+          - navigation "Footer Middle Menu - Learn More" [ref=e176]:
+            - list [ref=e177]:
+              - listitem [ref=e178]:
+                - link "Customer Stories - Opens in new tab" [ref=e181] [cursor=pointer]:
+                  - /url: https://dxc.com/us/en/insights/customer-stories
+                  - generic [ref=e182]: Customer Stories
+                  - generic [ref=e184]: 
+              - listitem [ref=e185]:
+                - link "Newsroom - Opens in new tab" [ref=e188] [cursor=pointer]:
+                  - /url: https://dxc.com/us/en/about-us/newsroom
+                  - generic [ref=e189]: Newsroom
+                  - generic [ref=e191]: 
+              - listitem [ref=e192]:
+                - link "H-1B LCAs - Opens in new tab" [ref=e195] [cursor=pointer]:
+                  - /url: https://dxc.com/us/en/careers/h-1b-lca
+                  - generic [ref=e196]: H-1B LCAs
+                  - generic [ref=e198]: 
+        - generic [ref=e200]:
+          - heading "Follow us" [level=2] [ref=e202]
+          - list [ref=e205]:
+            - listitem [ref=e206]:
+              - link "Instagram - Opens in new tab" [ref=e340] [cursor=pointer]:
+                - /url: https://www.instagram.com/dxctechnology
+                - text: 
+            - listitem [ref=e208]:
+              - link "Tiktok - Opens in new tab" [ref=e341] [cursor=pointer]:
+                - /url: https://www.tiktok.com/@dxc_technology
+                - text: 
+            - listitem [ref=e210]:
+              - link "YouTube - Opens in new tab" [ref=e342] [cursor=pointer]:
+                - /url: https://www.youtube.com/@DXCTechnology
+                - text: 
+            - listitem [ref=e212]:
+              - link "LinkedIn - Opens in new tab" [ref=e343] [cursor=pointer]:
+                - /url: https://www.linkedin.com/company/dxctechnology/
+                - text: 
+        - generic [ref=e215]:
+          - navigation "Footer Mini Menu - Privacy & Terms" [ref=e216]:
+            - list [ref=e217]:
+              - listitem [ref=e218]:
+                - button "Cookies opens in modal popup" [ref=e221] [cursor=pointer]:
+                  - generic [ref=e222]: Cookies
+              - listitem [ref=e223]:
+                - link "Privacy - Opens in new tab" [ref=e226] [cursor=pointer]:
+                  - /url: https://dxc.com/us/en/privacy
+                  - generic [ref=e227]: Privacy
+                  - generic [ref=e229]: 
+              - listitem [ref=e230]:
+                - link "Legal - Opens in new tab" [ref=e233] [cursor=pointer]:
+                  - /url: https://dxc.com/us/en/legal
+                  - generic [ref=e234]: Legal
+                  - generic [ref=e236]: 
+          - paragraph [ref=e238]: © Copyright 2026 | DXC Technology Company | All Rights Reserved
+  - region "Go to Top":
+    - button " Go to Top":
+      - text: 
+      - generic: Go to Top
+  - alertdialog "Cookie Policy" [ref=e245]:
+    - generic [ref=e247]:
+      - generic [ref=e249]:
+        - heading "Cookie Policy" [level=2] [ref=e250]
+        - paragraph [ref=e251]:
+          - text: We use cookies to personalise content and ads, to provide social media features and to analyse our traffic. We also share information about your use of our site with our social media, advertising and analytics partners.
+          - link "More information about your privacy, Opens in new tab" [active] [ref=e252] [cursor=pointer]:
+            - /url: https://dxc.com/us/en/privacy
+            - text: Learn more about our cookies
+      - generic [ref=e254]:
+        - button "Cookies Settings" [ref=e255] [cursor=pointer]
+        - button "Reject All" [ref=e256] [cursor=pointer]
+        - button "Accept All" [ref=e257] [cursor=pointer]

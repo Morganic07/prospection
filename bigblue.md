@@ -1,0 +1,113 @@
+- generic [active] [ref=e1]:
+  - link "Bigblue logo" [ref=e4] [cursor=pointer]:
+    - /url: https://jobs.lever.co/bigblue
+    - img "Bigblue logo" [ref=e5]
+  - generic [ref=e7]:
+    - generic [ref=e9]:
+      - heading "Head of AI Enablement" [level=2] [ref=e10]
+      - generic [ref=e11]:
+        - generic [ref=e12]: Paris
+        - generic [ref=e13]: Product – Engineering /
+        - generic [ref=e14]: Full-time job /
+        - generic [ref=e15]: Hybrid
+    - generic [ref=e17]:
+      - generic [ref=e18]:
+        - heading "Submit your application" [level=4] [ref=e19]
+        - list [ref=e20]:
+          - listitem [ref=e21]:
+            - generic [ref=e22]:
+              - generic [ref=e23]: Resume/CV
+              - link "ATTACH RESUME/CV Resume/CV" [ref=e25] [cursor=pointer]:
+                - /url: "#"
+                - img [ref=e26]
+                - generic [ref=e28]: ATTACH RESUME/CV
+                - button "Resume/CV ATTACH RESUME/CV" [ref=e29]
+          - listitem [ref=e30]:
+            - generic [ref=e31]:
+              - generic [ref=e32]:
+                - text: Full name
+                - generic [ref=e33]: ✱
+              - textbox "Full name ✱" [ref=e35]
+          - listitem [ref=e36]:
+            - generic [ref=e37]:
+              - generic [ref=e38]:
+                - text: Email
+                - generic [ref=e39]: ✱
+              - textbox "Email ✱" [ref=e41]
+          - listitem [ref=e42]:
+            - generic [ref=e43]:
+              - generic [ref=e44]:
+                - text: Phone
+                - generic [ref=e45]: ✱
+              - textbox "Phone ✱" [ref=e47]
+          - listitem [ref=e48]:
+            - generic [ref=e49]:
+              - generic [ref=e50]: Current location
+              - textbox "Current location" [ref=e52]
+          - listitem [ref=e53]:
+            - generic [ref=e54]:
+              - generic [ref=e55]: Current company
+              - textbox "Current company" [ref=e57]
+      - generic [ref=e58]:
+        - heading "Links" [level=4] [ref=e59]
+        - list [ref=e60]:
+          - listitem [ref=e61]:
+            - generic [ref=e62]:
+              - generic [ref=e63]:
+                - text: LinkedIn URL
+                - generic [ref=e64]: ✱
+              - textbox "LinkedIn URL ✱" [ref=e66]
+      - generic [ref=e67]:
+        - heading "Hybrid - France" [level=4] [ref=e68]
+        - list [ref=e69]:
+          - listitem [ref=e70]:
+            - generic [ref=e71]:
+              - generic [ref=e73]: This role requires working from our Paris office at least 3 days per week. Are you comfortable with this hybrid work arrangement?
+              - list [ref=e75]:
+                - listitem [ref=e76]:
+                  - generic [ref=e77] [cursor=pointer]:
+                    - checkbox "Yes, I can work from Bigblue's Parisian office at least 3 times per week" [ref=e78]
+                    - generic [ref=e79]: Yes, I can work from Bigblue's Parisian office at least 3 times per week
+                - listitem [ref=e80]:
+                  - generic [ref=e81] [cursor=pointer]:
+                    - checkbox "No, this arrangement doesn't work for me" [ref=e82]
+                    - generic [ref=e83]: No, this arrangement doesn't work for me
+      - generic [ref=e84]:
+        - heading "Salary expectations" [level=4] [ref=e85]
+        - list [ref=e86]:
+          - listitem [ref=e87]:
+            - generic [ref=e88]:
+              - generic [ref=e90]:
+                - text: What is your salary expectations for this position?
+                - generic [ref=e91]: ✱
+              - textbox [ref=e93]
+      - generic [ref=e94]:
+        - heading "Visa statut" [level=4] [ref=e95]
+        - list [ref=e96]:
+          - listitem [ref=e97]:
+            - generic [ref=e98]:
+              - generic [ref=e100]:
+                - text: What is your visa status?
+                - generic [ref=e101]: ✱
+              - list [ref=e103]:
+                - listitem [ref=e104]:
+                  - generic [ref=e105] [cursor=pointer]:
+                    - checkbox "EU Citizen/ British citizen" [ref=e106]
+                    - generic [ref=e107]: EU Citizen/ British citizen
+                - listitem [ref=e108]:
+                  - generic [ref=e109] [cursor=pointer]:
+                    - checkbox "Currently hold a valid work visa / residence permit that allows working" [ref=e110]
+                    - generic [ref=e111]: Currently hold a valid work visa / residence permit that allows working
+                - listitem [ref=e112]:
+                  - generic [ref=e113] [cursor=pointer]:
+                    - checkbox "Require sponsorship" [ref=e114]
+                    - generic [ref=e115]: Require sponsorship
+      - button "Submit application" [ref=e117] [cursor=pointer]
+  - generic [ref=e119]:
+    - paragraph [ref=e120]:
+      - link "Bigblue Home Page" [ref=e121] [cursor=pointer]:
+        - /url: https://www.bigblue.co/
+    - link "Jobs powered by Lever logo" [ref=e122] [cursor=pointer]:
+      - /url: https://www.lever.co/job-seeker-support/
+      - generic [ref=e123]: Jobs powered by
+      - img "Lever logo" [ref=e124]

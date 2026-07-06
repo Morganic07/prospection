@@ -1,0 +1,329 @@
+- generic [ref=e379]:
+  - main [ref=e380]:
+    - generic [ref=e381]:
+      - link "Anthropic Logo" [ref=e383] [cursor=pointer]:
+        - /url: https://www.anthropic.com/jobs?gh_src=LinkedIn
+        - img "Anthropic Logo" [ref=e384]
+      - generic [ref=e385]:
+        - link "Back to jobs" [ref=e386] [cursor=pointer]:
+          - /url: https://job-boards.greenhouse.io/anthropic?gh_src=LinkedIn
+          - img [ref=e387]
+          - text: Back to jobs
+        - generic [ref=e390]:
+          - generic [ref=e391]:
+            - heading "Applied AI Architect, Partnerships" [level=1] [ref=e392]
+            - generic [ref=e393]:
+              - img [ref=e394]
+              - generic [ref=e396]: Paris, France
+          - button "Apply" [ref=e397] [cursor=pointer]
+        - generic [ref=e398]:
+          - generic [ref=e399]:
+            - heading "About Anthropic" [level=2] [ref=e400]:
+              - strong [ref=e401]: About Anthropic
+            - paragraph [ref=e402]: Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems.
+          - generic [ref=e403]:
+            - paragraph [ref=e404]:
+              - strong [ref=e405]: À propos d’Anthropic
+            - paragraph [ref=e406]: La mission d’Anthropic est de créer des systèmes d’IA fiables, interprétables et orientables. Nous voulons que l'IA soit sûre et bénéfique pour nos utilisateurs et pour la société dans son ensemble. Notre équipe est composée de chercheurs, d'ingénieurs, d'experts politiques et de chefs d'entreprise engagés qui travaillent ensemble pour créer des systèmes d'IA bénéfiques.
+            - paragraph [ref=e407]
+            - paragraph [ref=e408]:
+              - strong [ref=e409]: À propos du poste
+            - paragraph [ref=e410]: En tant qu'architecte des solutions partenaires au sein de l'équipe d'IA appliquée d'Anthropic, vous serez architecte avant-vente chargé d'entretenir des relations techniques avec nos intégrateurs de systèmes mondiaux et régionaux (GSI/RSI) et nos partenaires cloud (AWS et GCP). Vous renforcerez nos relations avec les partenaires clés pour accélérer les revenus indirects, permettre leurs pratiques d'IA et exécuter la stratégie GTM à long terme.
+            - paragraph [ref=e411]
+            - paragraph [ref=e412]:
+              - strong [ref=e413]: "Responsabilités :"
+            - list [ref=e414]:
+              - listitem [ref=e415]:
+                - paragraph [ref=e416]:
+                  - strong [ref=e417]: Partenariat technique stratégique
+                  - text: ": soyez un partenaire de réflexion technique pour l'équipe des partenariats Anthropic GTM, en apportant une expertise technique pour mieux comprendre l'environnement des partenaires, en pilotant des programmes stratégiques clés et en identifiant des opportunités pour approfondir leurs compétences techniques. Vous vous intégrez aux équipes techniques de GSI et des partenaires cloud pour mettre en œuvre leurs pratiques en matière d'IA, vous aider à résoudre les problèmes, promouvoir Anthropic au sein de leurs communautés de développeurs et servir de point d'accès pour les problèmes techniques complexes."
+            - paragraph [ref=e418]
+            - list [ref=e419]:
+              - listitem [ref=e420]:
+                - paragraph [ref=e421]:
+                  - strong [ref=e422]: "Développement conjoint de solutions :"
+                  - text: Collaborer avec des partenaires pour identifier des applications GenAI spécifiques à grande valeur industrielle, développer des solutions conjointes et codifier des architectures de référence / bonnes pratiques afin d’accélérer le temps de déploiement
+            - paragraph [ref=e423]
+            - list [ref=e424]:
+              - listitem [ref=e425]:
+                - paragraph [ref=e426]:
+                  - strong [ref=e427]: "Assistance aux offres clients :"
+                  - text: Intervenir directement pour débloquer des transactions clients stratégiques où les partenaires sont le principal vecteur de livraison, apportant une expertise technique approfondie et des conseils en architecture de solutions.
+            - paragraph [ref=e428]
+            - list [ref=e429]:
+              - listitem [ref=e430]:
+                - paragraph [ref=e431]:
+                  - strong [ref=e432]: "Écosystème de partenaires et événements :"
+                  - text: "représentez Anthropic lors d'événements partenaires tels que les ateliers clients GSI, les sommets AWS et les conférences sectorielles. Animer ou soutenir des événements, hackathons et sessions de formation technique destinés aux développeurs partenaires, en particulier pour les communautés ayant une expertise technique pointue. Retours sur les produits : validez et recueillez des retours sur les produits et services d'Anthropic, notamment en ce qui concerne les cas d'utilisation"
+            - paragraph [ref=e433]: et modèles de déploiement des partenaires, et transmettez ces commentaires aux équipes Anthropic concernées afin d'éclairer la feuille de route du produit et la stratégie des partenaires.
+            - paragraph [ref=e434]:
+              - strong [ref=e435]: "Profil recherché :"
+            - list [ref=e436]:
+              - listitem [ref=e437]:
+                - paragraph [ref=e438]: Plus de 5 ans d'expérience dans des rôles techniques orientés clients et partenaires, tels que Architecte de Solutions, Ingénieur Commercial, Ingénieur Commercial Partenaires, Responsable de Compte Technique
+              - listitem [ref=e439]:
+                - paragraph [ref=e440]: Expérience avérée de partenariats fructueux avec des intégrateurs de systèmes mondiaux et/ou des fournisseurs de services cloud pour résoudre des problèmes techniques complexes, de la conception initiale de la solution à sa mise en œuvre chez le client
+              - listitem [ref=e441]:
+                - paragraph [ref=e442]: Capacité exceptionnelle à établir des relations avec diverses parties prenantes et à leur communiquer des concepts techniques, notamment des cadres supérieurs, des équipes informatiques et d'ingénierie, etc.
+              - listitem [ref=e443]:
+                - paragraph [ref=e444]: Solides compétences en présentation et communication technique avec la capacité de traduire les exigences entre parties prenantes techniques et commerciales
+              - listitem [ref=e445]:
+                - paragraph [ref=e446]: Expérience de la conception d'architectures cloud évolutives et de l'intégration avec des systèmes d'entreprise
+              - listitem [ref=e447]:
+                - paragraph [ref=e448]: Familiarité avec les cadres et outils LLM courants ou une formation en apprentissage automatique ou en science des données
+              - listitem [ref=e449]:
+                - paragraph [ref=e450]: Enthousiasme à l'idée de participer à une collaboration inter-organisationnelle, de trouver des compromis et de trouver un équilibre entre des priorités concurrentes
+              - listitem [ref=e451]:
+                - paragraph [ref=e452]: L'amour de l'enseignement, du mentorat et de la réussite des autres
+              - listitem [ref=e453]:
+                - paragraph [ref=e454]: Passion pour la réflexion créative sur la manière d'utiliser la technologie de façon sûre et bénéfique, et qui favorise ultimement l'avancement des systèmes d'IA sûrs.
+            - heading "About Anthropic" [level=2] [ref=e455]:
+              - strong [ref=e456]: About Anthropic
+            - paragraph [ref=e457]: Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems.
+            - heading "About the role" [level=2] [ref=e458]:
+              - strong [ref=e459]: About the role
+            - paragraph [ref=e460]: As a Partners Solutions Architect on the Applied AI team at Anthropic, you will be a Pre-Sales architect focused on cultivating technical relationships with our Global and Regional System Integrators (GSIs/RSIs), and our cloud partners (AWS and GCP). You will strengthen our relationships with key partners to accelerate indirect revenue, enable their AI practices, and execute on long-term GTM strategy.
+            - heading "Responsibilities:" [level=2] [ref=e461]:
+              - strong [ref=e462]: "Responsibilities:"
+            - list [ref=e463]:
+              - listitem [ref=e464]:
+                - paragraph [ref=e465]:
+                  - strong [ref=e466]: Strategic Technical Partnership
+                  - text: ": Be a technical thought partner to the Anthropic GTM partnerships team, providing technical expertise to better understand the partner landscape, driving key strategic programs, and identifying opportunities to deepen partner technical capabilities. Embed with GSI and cloud partner technical teams to enable their AI practices, support troubleshooting, evangelize Anthropic in their developer communities, and serve as an escalation point for complex technical issues."
+              - listitem [ref=e467]:
+                - paragraph [ref=e468]:
+                  - strong [ref=e469]: "Joint Solution Development:"
+                  - text: Collaborate with partners to identify high value industry-specific GenAI applications, develop joint solutions and codify reference architectures / best practices to accelerate time to deployment
+              - listitem [ref=e470]:
+                - paragraph [ref=e471]:
+                  - strong [ref=e472]: "Customer Deal Support:"
+                  - text: Intervene directly to unblock strategic customer deals where partners are the primary delivery vehicle, providing deep technical expertise and solution architecture guidance.
+              - listitem [ref=e473]:
+                - paragraph [ref=e474]:
+                  - strong [ref=e475]: "Partner Ecosystem & Events:"
+                  - text: "Represent Anthropic at partner events such as GSI customer workshops, AWS summits, and industry conferences. Lead or support partner-specific developer events, hackathons, and technical enablement sessions, especially for technically native communities.Product Feedback: Validate and gather feedback on Anthropic's products and offerings, especially as they relate to partner use cases and deployment patterns, and deliver this feedback to relevant Anthropic teams to inform product roadmap and partner strategy."
+            - heading "You may be a good fit if you have:" [level=2] [ref=e476]:
+              - strong [ref=e477]: "You may be a good fit if you have:"
+            - list [ref=e478]:
+              - listitem [ref=e479]:
+                - paragraph [ref=e480]: 5+ years of experience in technical customer-facing/partner-facing roles such as Solutions Architect, Sales Engineer, Partner Sales Engineer, Technical Account Manager
+              - listitem [ref=e481]:
+                - paragraph [ref=e482]: Track record of successfully partnering with GSIs and/or cloud providers to solve complex technical challenges, from initial solution design through customer delivery
+              - listitem [ref=e483]:
+                - paragraph [ref=e484]: Exceptional ability to build relationships with and communicate technical concepts to diverse stakeholders to include C-suite executives, engineering & IT teams, and more
+              - listitem [ref=e485]:
+                - paragraph [ref=e486]: Strong presentation & technical communication skills with the ability to translate requirements between technical and business stakeholders
+              - listitem [ref=e487]:
+                - paragraph [ref=e488]: Experience designing scalable cloud architectures and integrating with enterprise systems
+              - listitem [ref=e489]:
+                - paragraph [ref=e490]: Familiarity with common LLM frameworks and tools or a background in machine learning or data science
+              - listitem [ref=e491]:
+                - paragraph [ref=e492]: Excitement for engaging in cross-organizational collaboration, working through trade-offs, and balancing competing priorities
+              - listitem [ref=e493]:
+                - paragraph [ref=e494]: A love of teaching, mentoring, and helping others succeed
+              - listitem [ref=e495]:
+                - paragraph [ref=e496]: Passion for thinking creatively about how to use technology in a way that is safe and beneficial, and ultimately furthers the goal of advancing safe AI systems
+          - generic [ref=e497]:
+            - heading "Logistics" [level=2] [ref=e498]:
+              - strong [ref=e499]: Logistics
+            - paragraph [ref=e500]:
+              - strong [ref=e501]: "Minimum education:"
+              - text: Bachelor’s degree or an equivalent combination of education, training, and/or experience
+            - paragraph [ref=e502]:
+              - strong [ref=e503]: "Required field of study:"
+              - text: A field relevant to the role as demonstrated through coursework, training, or professional experience
+            - paragraph [ref=e504]:
+              - strong [ref=e505]: "Minimum years of experience:"
+              - text: Years of experience required will correlate with the internal job level requirements for the position
+            - paragraph [ref=e506]:
+              - strong [ref=e507]: "Location-based hybrid policy:"
+              - text: Currently, we expect all staff to be in one of our offices at least 25% of the time. However, some roles may require more time in our offices.
+            - paragraph [ref=e508]:
+              - strong [ref=e509]: "Visa sponsorship:"
+              - text: We do sponsor visas! However, we aren't able to successfully sponsor visas for every role and every candidate. But if we make you an offer, we will make every reasonable effort to get you a visa, and we retain an immigration lawyer to help with this.
+            - paragraph [ref=e510]:
+              - strong [ref=e511]: We encourage you to apply even if you do not believe you meet every single qualification.
+              - text: Not all strong candidates will meet every single qualification as listed. Research shows that people who identify as being from underrepresented groups are more prone to experiencing imposter syndrome and doubting the strength of their candidacy, so we urge you not to exclude yourself prematurely and to submit an application if you're interested in this work. We think AI systems like the ones we're building have enormous social and ethical implications. We think this makes representation even more important, and we strive to include a range of diverse perspectives on our team.
+              - strong [ref=e512]: Your safety matters to us.
+              - text: To protect yourself from potential scams, remember that Anthropic recruiters only contact you from @anthropic.com email addresses. In some cases, we may partner with vetted recruiting agencies who will identify themselves as working on behalf of Anthropic. Be cautious of emails from other domains. Legitimate Anthropic recruiters will never ask for money, fees, or banking information before your first day. If you're ever unsure about a communication, don't click any links—visit
+              - link "anthropic.com/careers" [ref=e514] [cursor=pointer]:
+                - /url: http://anthropic.com/careers
+              - text: directly for confirmed position openings.
+            - heading "How we're different" [level=2] [ref=e515]:
+              - strong [ref=e516]: How we're different
+            - paragraph [ref=e517]: We believe that the highest-impact AI research will be big science. At Anthropic we work as a single cohesive team on just a few large-scale research efforts. And we value impact — advancing our long-term goals of steerable, trustworthy AI — rather than work on smaller and more specific puzzles. We view AI research as an empirical science, which has as much in common with physics and biology as with traditional efforts in computer science. We're an extremely collaborative group, and we host frequent research discussions to ensure that we are pursuing the highest-impact work at any given time. As such, we greatly value communication skills.
+            - paragraph [ref=e518]: "The easiest way to understand our research directions is to read our recent research. This research continues many of the directions our team worked on prior to Anthropic, including: GPT-3, Circuit-Based Interpretability, Multimodal Neurons, Scaling Laws, AI & Compute, Concrete Problems in AI Safety, and Learning from Human Preferences."
+            - heading "Come work with us!" [level=2] [ref=e519]:
+              - strong [ref=e520]: Come work with us!
+            - paragraph [ref=e521]:
+              - text: Anthropic is a public benefit corporation headquartered in San Francisco. We offer competitive compensation and benefits, optional equity donation matching, generous vacation and parental leave, flexible working hours, and a lovely office space in which to collaborate with colleagues.
+              - strong [ref=e522]: "Guidance on Candidates' AI Usage:"
+              - text: Learn about
+              - link "our policy" [ref=e523] [cursor=pointer]:
+                - /url: https://www.anthropic.com/candidate-ai-guidance
+              - text: for using AI in our application process.
+        - generic [ref=e524]:
+          - img [ref=e525]
+          - generic [ref=e527]:
+            - paragraph [ref=e528]: Create a Job Alert
+            - paragraph [ref=e529]: Interested in building your career at Anthropic? Get future opportunities sent straight to your email.
+            - link "Create alert" [ref=e530] [cursor=pointer]:
+              - /url: https://my.greenhouse.io/users/sign_in?job_board=anthropic&source=job_alert_post
+      - separator [ref=e531]
+      - generic [ref=e532]:
+        - generic [ref=e534]:
+          - heading "Apply for this job" [level=2] [ref=e536]
+          - generic [ref=e537]:
+            - paragraph [ref=e539]: "*"
+            - paragraph [ref=e540]: indicates a required field
+        - generic [ref=e541]:
+          - generic [ref=e542]:
+            - generic [ref=e545]:
+              - generic [ref=e546]: First Name*
+              - textbox "First Name" [ref=e547]: François
+            - generic [ref=e550]:
+              - generic [ref=e551]: Last Name*
+              - textbox "Last Name" [ref=e552]: Pina
+            - generic [ref=e555]:
+              - generic [ref=e556]: Email*
+              - textbox "Email" [ref=e557]: francois@deers.fr
+            - group "Phone" [ref=e559]:
+              - generic [ref=e560]: Phone
+              - generic [ref=e563]:
+                - generic [ref=e564]: Country
+                - generic [ref=e565]:
+                  - log [ref=e567]
+                  - generic [ref=e569]:
+                    - generic [ref=e570]:
+                      - generic [ref=e763]: "+33"
+                      - combobox "Country" [ref=e572]
+                    - button "Toggle flyout" [ref=e574] [cursor=pointer]:
+                      - img [ref=e575]
+              - generic [ref=e579]:
+                - generic [ref=e580]: Phone
+                - textbox "Phone" [ref=e582]: +33 6 79 37 05 05
+            - group "Resume/CV" [ref=e584]:
+              - generic [ref=e585]: Resume/CV
+              - generic [ref=e764]:
+                - img [ref=e765]
+                - paragraph [ref=e769]: 2026-06-25-applied-ai-architect-partnerships-cv.pdf
+                - button "Remove file" [ref=e770] [cursor=pointer]:
+                  - img [ref=e771]
+          - generic [ref=e602]:
+            - separator [ref=e603]
+            - generic [ref=e606]:
+              - generic [ref=e607]: Are you open to working in-person in one of our offices 25% of the time?*
+              - generic [ref=e608]:
+                - log [ref=e610]
+                - generic [ref=e612]:
+                  - generic [ref=e613]:
+                    - generic [ref=e777]: "Yes"
+                    - combobox "Are you open to working in-person in one of our offices 25% of the time?" [ref=e616]
+                  - generic [ref=e617]:
+                    - button "Clear selections" [ref=e779] [cursor=pointer]:
+                      - img [ref=e780]
+                    - button "Toggle flyout" [ref=e618] [cursor=pointer]:
+                      - img [ref=e619]
+            - generic [ref=e621]:
+              - generic [ref=e623]:
+                - generic [ref=e624]: AI Policy for Application*
+                - generic [ref=e625]:
+                  - log [ref=e627]
+                  - generic [ref=e629]:
+                    - generic [ref=e630]:
+                      - generic [ref=e786]: "Yes"
+                      - combobox "AI Policy for Application" [ref=e633]
+                    - generic [ref=e634]:
+                      - button "Clear selections" [ref=e788] [cursor=pointer]:
+                        - img [ref=e789]
+                      - button "Toggle flyout" [ref=e635] [cursor=pointer]:
+                        - img [ref=e636]
+              - paragraph [ref=e640]:
+                - text: We believe that AI will have a transformative impact on the world, and we’re seeking exceptional candidates who collaborate thoughtfully with Claude to realize this vision. At the same time, we want to understand your unique skills, expertise, and perspective through our hiring process. We invite you to review our
+                - link "AI partnership guidelines for candidates" [ref=e641] [cursor=pointer]:
+                  - /url: https://www.anthropic.com/candidate-ai-guidance
+                - text: and confirm your understanding by selecting “Yes.”
+            - generic [ref=e642]:
+              - generic [ref=e644]:
+                - generic [ref=e645]: Why Anthropic?*
+                - textbox "Why Anthropic?" [ref=e646]: "Le poste d'Applied AI Architect prolonge exactement ce que je fais aujourd'hui : aider des entreprises à passer de l'idée à un déploiement LLM en production, avec des cadres d'évaluation solides. Travailler côté Anthropic, en partant de Claude et de son API, est la suite naturelle de ma pratique. Mes dernières missions l'illustrent. Pour un éditeur cybersécurité, j'ai mis en production un modèle open-weight (Qwen3, ~35B) avec une couche d'abstraction model-agnostic, un routing par criticité escaladant vers un modèle frontière, et des pipelines d'évaluation continus : performance équivalente pour un coût total cinq fois inférieur. Pour une administration centrale, j'ai livré un moteur de recherche documentaire souverain (retrieval hybride, re-ranking par cross-encoder) validé sur plus de 1 400 questions réelles. Côté dirigeants comme côté équipes d'ingénierie, je traduis l'enjeu LLM en architecture, conformité et trajectoire de déploiement. Ce qui me motive chez Anthropic, c'est la conviction que la sécurité et la fiabilité ne sont pas un frein mais la condition d'un déploiement d'IA à grande échelle, une approche que je partage et que je défends auprès de mes clients et partenaires. Mes 17 années chez Safran, Thales et ArianeGroup m'ont appris à piloter des programmes critiques exigeants, et mon activité de formateur IA m'a appris à rendre un assistant comme Claude réellement appropriable par les équipes qui démarrent. J'aimerais mettre cette double posture d'architecte et de pédagogue au service de l'écosystème de partenaires qui déploient Claude."
+              - paragraph [ref=e649]: Why do you want to work at Anthropic? (We value this response highly - great answers are often 200-400 words.)
+            - generic [ref=e652]:
+              - generic [ref=e653]: Do you require visa sponsorship?*
+              - generic [ref=e654]:
+                - log [ref=e656]
+                - generic [ref=e658]:
+                  - generic [ref=e659]:
+                    - generic [ref=e795]: "No"
+                    - combobox "Do you require visa sponsorship?" [ref=e662]
+                  - generic [ref=e663]:
+                    - button "Clear selections" [ref=e797] [cursor=pointer]:
+                      - img [ref=e798]
+                    - button "Toggle flyout" [ref=e664] [cursor=pointer]:
+                      - img [ref=e665]
+            - generic [ref=e669]:
+              - generic [ref=e670]: Will you now or will you in the future require employment visa sponsorship to work in the country in which the job you're applying for is located? *
+              - generic [ref=e671]:
+                - log [ref=e673]
+                - generic [ref=e675]:
+                  - generic [ref=e676]:
+                    - generic [ref=e804]: "No"
+                    - combobox "Will you now or will you in the future require employment visa sponsorship to work in the country in which the job you're applying for is located?" [ref=e679]
+                  - generic [ref=e680]:
+                    - button "Clear selections" [ref=e806] [cursor=pointer]:
+                      - img [ref=e807]
+                    - button "Toggle flyout" [ref=e681] [cursor=pointer]:
+                      - img [ref=e682]
+            - generic [ref=e684]:
+              - generic [ref=e686]:
+                - generic [ref=e687]: Additional Information
+                - textbox "Additional Information" [ref=e688]
+              - paragraph [ref=e691]: Add a cover letter or anything else you want to share.
+            - generic [ref=e692]:
+              - generic [ref=e694]:
+                - generic [ref=e695]: LinkedIn Profile
+                - textbox "LinkedIn Profile" [ref=e696]: https://www.linkedin.com/in/francoispina
+              - paragraph [ref=e699]:
+                - text: Please ensure to provide
+                - emphasis [ref=e700]: either
+                - text: your LinkedIn profile or Resume, we require at least one of the two.
+            - generic [ref=e703]:
+              - generic [ref=e704]: Are you open to relocation for this role? *
+              - generic [ref=e705]:
+                - log [ref=e707]
+                - generic [ref=e709]:
+                  - generic [ref=e710]:
+                    - generic [ref=e813]: "No"
+                    - combobox "Are you open to relocation for this role?" [ref=e713]
+                  - generic [ref=e714]:
+                    - button "Clear selections" [ref=e815] [cursor=pointer]:
+                      - img [ref=e816]
+                    - button "Toggle flyout" [ref=e715] [cursor=pointer]:
+                      - img [ref=e716]
+            - generic [ref=e720]:
+              - generic [ref=e721]: What is the address from which you plan on working? If you would need to relocate, please type "relocating".
+              - textbox "What is the address from which you plan on working? If you would need to relocate, please type \"relocating\"." [ref=e722]: Saint-Germain-en-Laye (Île-de-France), France
+            - generic [ref=e725]:
+              - generic [ref=e726]: Have you ever interviewed at Anthropic before?*
+              - generic [ref=e727]:
+                - log [ref=e729]: option No, selected.
+                - generic [ref=e731]:
+                  - generic [ref=e732]:
+                    - generic [ref=e822]: "No"
+                    - combobox "Have you ever interviewed at Anthropic before?" [active] [ref=e735]
+                  - generic [ref=e736]:
+                    - button "Clear selections" [ref=e824] [cursor=pointer]:
+                      - img [ref=e825]
+                    - button "Toggle flyout" [ref=e737] [cursor=pointer]:
+                      - img [ref=e738]
+          - button "Submit application" [ref=e741] [cursor=pointer]
+  - contentinfo [ref=e742]:
+    - generic [ref=e743]:
+      - paragraph [ref=e744]: Powered by
+      - link "Greenhouse logo" [ref=e745] [cursor=pointer]:
+        - /url: https://www.greenhouse.com
+        - img "Greenhouse logo" [ref=e746]
+  - iframe [ref=e760]:
+    - generic [ref=f2e6]:
+      - text: protected by
+      - strong [ref=f2e7]: reCAPTCHA

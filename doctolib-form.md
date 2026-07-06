@@ -1,0 +1,137 @@
+- generic [active] [ref=e1]:
+  - img "Banner" [ref=e3]
+  - main [ref=e4]:
+    - generic [ref=e5]:
+      - link "Doctolib Logo" [ref=e7] [cursor=pointer]:
+        - /url: https://careers.doctolib.com/
+        - img "Doctolib Logo" [ref=e8]
+      - separator [ref=e9]
+      - generic [ref=e10]:
+        - generic [ref=e12]:
+          - heading "Apply for this job" [level=2] [ref=e14]
+          - generic [ref=e15]:
+            - paragraph [ref=e17]: "*"
+            - paragraph [ref=e18]: indicates a required field
+        - generic [ref=e19]:
+          - generic [ref=e20]:
+            - generic [ref=e23]:
+              - generic [ref=e24]: First Name*
+              - textbox "First Name" [ref=e25]
+            - generic [ref=e28]:
+              - generic [ref=e29]: Last Name*
+              - textbox "Last Name" [ref=e30]
+            - generic [ref=e33]:
+              - generic [ref=e34]: Email*
+              - textbox "Email" [ref=e35]
+            - group "Phone" [ref=e37]:
+              - generic [ref=e38]: Phone
+              - generic [ref=e41]:
+                - generic [ref=e42]: Country*
+                - generic [ref=e43]:
+                  - log [ref=e45]
+                  - generic [ref=e47]:
+                    - combobox "Country" [ref=e50]
+                    - button "Toggle flyout" [ref=e52] [cursor=pointer]:
+                      - img [ref=e53]
+                  - textbox
+              - generic [ref=e57]:
+                - generic [ref=e58]: Phone*
+                - textbox "Phone" [ref=e59]
+            - generic [ref=e60]:
+              - generic [ref=e62]:
+                - generic [ref=e63]: Location (City)
+                - generic [ref=e64]:
+                  - log [ref=e66]
+                  - combobox "Location (City)" [ref=e71]
+              - button "Locate me" [ref=e72] [cursor=pointer]
+            - group "Resume/CV*" [ref=e74]:
+              - generic [ref=e75]: Resume/CV*
+              - generic [ref=e77]:
+                - generic [ref=e79]:
+                  - button "Attach" [ref=e80] [cursor=pointer]
+                  - generic [ref=e81]: Attach
+                  - button "Attach" [ref=e82]
+                - button "Google Drive" [ref=e84] [cursor=pointer]
+                - generic [ref=e86]:
+                  - button "Enter manually" [ref=e87] [cursor=pointer]
+                  - generic [ref=e88]: Enter manually
+                - paragraph [ref=e89]: "Accepted file types: pdf, doc, docx, txt, rtf"
+            - group "Cover Letter" [ref=e91]:
+              - generic [ref=e92]: Cover Letter
+              - generic [ref=e94]:
+                - generic [ref=e96]:
+                  - button "Attach" [ref=e97] [cursor=pointer]
+                  - generic [ref=e98]: Attach
+                  - button "Attach" [ref=e99]
+                - button "Google Drive" [ref=e101] [cursor=pointer]
+                - generic [ref=e103]:
+                  - button "Enter manually" [ref=e104] [cursor=pointer]
+                  - generic [ref=e105]: Enter manually
+                - paragraph [ref=e106]: "Accepted file types: pdf, doc, docx, txt, rtf"
+          - generic [ref=e107]:
+            - separator [ref=e108]
+            - generic [ref=e111]:
+              - generic [ref=e112]: LinkedIn
+              - textbox "LinkedIn" [ref=e113]
+            - generic [ref=e116]:
+              - generic [ref=e117]: Other Social Accounts
+              - textbox "Other Social Accounts" [ref=e118]
+            - generic [ref=e119]:
+              - generic [ref=e121]:
+                - generic [ref=e122]: Reasonable Accommodation
+                - textbox "Reasonable Accommodation" [ref=e123]
+              - paragraph [ref=e126]:
+                - text: Your comfort and general accessibility are important to us. Please let us know if you require any
+                - link "accommodations" [ref=e127] [cursor=pointer]:
+                  - /url: https://media.doctolib.com/image/upload/mkg/file/reasonable_accommodations_illustration_eng.pdf
+                - text: during the interview process.
+            - generic [ref=e128]:
+              - generic [ref=e130]:
+                - generic [ref=e131]: Please tell us if you have been a Public Official or a Close Family Member of a Public Official in the last 5 years?*
+                - generic [ref=e132]:
+                  - log [ref=e134]
+                  - generic [ref=e136]:
+                    - generic [ref=e137]:
+                      - generic [ref=e138]: Select...
+                      - combobox "Please tell us if you have been a Public Official or a Close Family Member of a Public Official in the last 5 years?" [ref=e140]
+                    - button "Toggle flyout" [ref=e142] [cursor=pointer]:
+                      - img [ref=e143]
+                  - textbox
+              - paragraph [ref=e147]: This information is necessary to assess any possible conflict of interest.
+            - group "Job Offers Communication" [ref=e149]:
+              - generic [ref=e150]: Job Offers Communication
+              - generic [ref=e151]:
+                - checkbox "I wish to receive career related information from Doctolib via email" [ref=e153]
+                - generic [ref=e154]: I wish to receive career related information from Doctolib via email
+          - separator [ref=e155]
+          - generic [ref=e156]:
+            - heading "Diversity & Inclusion - Voluntary Equal Opportunity Monitoring" [level=3] [ref=e157]
+            - paragraph [ref=e160]: At Doctolib, we celebrate diversity and strive for an inclusive recruitment process. We invite you to share your gender identity to help us improve our practices. Participation is voluntary and will not affect your application. Your information will be anonymized and kept confidential, in line with our privacy policy.
+            - generic [ref=e162]:
+              - generic [ref=e163]: How would you describe your gender identity?
+              - generic [ref=e164]:
+                - log [ref=e166]
+                - generic [ref=e168]:
+                  - generic [ref=e169]:
+                    - generic [ref=e170]: Select...
+                    - combobox "How would you describe your gender identity?" [ref=e172]
+                  - button "Toggle flyout" [ref=e174] [cursor=pointer]:
+                    - img [ref=e175]
+          - separator [ref=e177]
+          - generic [ref=e198]:
+            - checkbox "By checking this box, I agree to allow Doctolib to retain my data for future opportunities for employment for up to 730 days after the conclusion of consideration of my current application for employment." [ref=e200]
+            - generic [ref=e201]: By checking this box, I agree to allow Doctolib to retain my data for future opportunities for employment for up to 730 days after the conclusion of consideration of my current application for employment.
+          - generic [ref=e203]:
+            - checkbox "By checking this box, I consent to Doctolib collecting, storing, and processing my responses to the demographic data surveys above." [ref=e205]
+            - generic [ref=e206]: By checking this box, I consent to Doctolib collecting, storing, and processing my responses to the demographic data surveys above.
+          - button "Submit application" [ref=e179] [cursor=pointer]
+  - contentinfo [ref=e180]:
+    - generic [ref=e181]:
+      - paragraph [ref=e182]: Powered by
+      - link "Greenhouse logo" [ref=e183] [cursor=pointer]:
+        - /url: https://www.greenhouse.com
+        - img "Greenhouse logo" [ref=e184]
+  - iframe [ref=e209]:
+    - generic [ref=f2e6]:
+      - text: protected by
+      - strong [ref=f2e7]: reCAPTCHA
