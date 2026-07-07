@@ -110,3 +110,9 @@ Notes relayées par François pendant la visio (dernière étape, a priori confi
 **Résultat (confirmé par François en fin de RDV) : entretien terminé, ça s'est bien passé.** Dernière étape du fit technique/culturel validée côté ressenti. Process désormais complet côté entretiens (Yuna RH ✓, Quentin tech ✓, Maxence décideur/package ✓, Seifeddine archi ✓, Frédéric CTO/co-fondateur ✓).
 
 **À faire (post-RDV) :** attendre le retour/formalisation **Yuna** (proposition/contrat écrit — c'est ce qui matérialise le 90 k€ fixe acté) ; caler le **RDV client BNP Cardif** (Aurore, « au plus tôt », idéalement avant congés 09/07). `contacts.jsonl` mis à jour (Frédéric : entretien réalisé 06/07). Statut tracker : `entretien` maintenu jusqu'à proposition écrite. ⏰ Vigilance congés 09-27/07 : si pas de proposition écrite d'ici le 08/07, relancer Yuna avant le départ.
+
+## 2026-07-07 — Relance préparée (2 brouillons Gmail prêts à envoyer)
+Deux brouillons Gmail créés pour verrouiller le dossier avant les congés (départ 09/07) :
+1. **À Yuna** (cc Maxence) — « Suite entretien Frédéric — prochaines étapes avant mes congés » : remerciement, demande la **proposition écrite avant le 09/07** (matérialise le 90 k€ fixe + revoyure 12 mois), signale dispo Cardif 7-8/07.
+2. **À Aurore** (cc Yuna) — « Disponibilités pour le rendez-vous client — mission TAS Pricing Dynamique » : confirme l'intérêt, propose créneaux **7-8/07** (sinon retour 28/07, démarrage août).
+Envoi à faire par François (07/07 matin). ⏰ Si pas de proposition écrite d'ici le 08/07 au soir, relancer Yuna par téléphone avant le départ.
