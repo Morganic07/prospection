@@ -2868,5 +2868,21 @@
     "canal": "email",
     "email": "lettres-drh-recrutement@sorbonne-universite.fr",
     "gmail_draft_id": "r9104338411496065475"
+  },
+  {
+    "url": "https://jobs.ashbyhq.com/openai-deployment-company/ac3b7c6f-073b-4660-836c-ca6cca5a2e17/application",
+    "titre": "Forward Deployed Engineer (Senior Applied AI Software Engineer)",
+    "employeur": "OpenAI Deployment Company (DeployCo)",
+    "lieu": "Paris, France (hybride + déplacements clients)",
+    "source": "site-carriere",
+    "secteur": "prive",
+    "score_agent": 8,
+    "statut": "postulé",
+    "description": "DeployCo, filiale de deploiement d'OpenAI (lancee 11/05/2026). Senior Applied AI Software Engineer / Forward Deployed Engineer : owner technique des deploiements IA en entreprise, agents LLM en production, evaluation, prototype->prod, mentorat. Python/SQL, RAG, agents, fine-tuning. Ashby ATS.",
+    "date_trouvee": "2026-07-07",
+    "lettre_pdf": "lettres/2026-07-07-deployco-forward-deployed-engineer-paris.pdf",
+    "cv_pdf": "lettres/2026-07-07-deployco-forward-deployed-engineer-paris-cv.pdf",
+    "canal": "ATS Ashby (clic final utilisateur)",
+    "date_postulation": "2026-07-07"
   }
 ]

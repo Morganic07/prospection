@@ -25,6 +25,12 @@ Ingénieur (Centrale Nantes, ESIGELEC) + 25 ans d'expérience : aérospatial (Th
 - Secteurs : tech, industrie, secteur public (DSI, DTNum), conseil, IA souveraine
 - Pas de postes purement commerciaux/BD sans ancrage technique
 
+## Dépôt de candidature (ATS externe)
+
+- **Pré-remplissage systématique, sans demander.** Pour tout formulaire ATS externe (Ashby, Greenhouse, Lever, Workday, SmartRecruiters...), ouvrir le formulaire, remplir tous les champs (nom, email, tél, LinkedIn, upload CV/lettre, questions standard type autorisation de travail = oui, citoyen UE) et s'arrêter **pile avant le bouton Submit**. Ne pas proposer l'option A/B : le pré-remplissage est le comportement par défaut.
+- **Le clic final "Submit" reste à François** (action externe irréversible sous son identité). Ne jamais soumettre soi-même, ne jamais marquer `postulé` sans confirmation ATS.
+- Nécessite le **MCP Playwright connecté** (`mcp__plugin_playwright_playwright__*`). S'il est absent, le signaler et fournir le lien direct + les PDF + les réponses prêtes à coller.
+
 ## Style de communication avec Claude
 
 - **Langue :** français, tutoiement implicite (on travaille en équipe)
