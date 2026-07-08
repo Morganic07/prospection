@@ -19,3 +19,6 @@ Entretien **non technique, organisationnel**. Points :
 
 ## 2026-07-15 — Round 2 (à venir)
 Avec **Elsa + un profil technique** (pas encore désigné). Programme : discussion **expérience + fiche de poste**, puis **mise en situation**. → préparation en cours (voir `prep-mise-en-situation-2026-07-15.md`). Heure à confirmer (invitation Elsa à venir).
+
+## 2026-07-08 — Relance invitation round 2 (brouillon)
+Vérification Gmail : aucune invitation reçue pour le round 2 du 15/07 (dernier mail d'Elsa : 03/07, confirmation round 1). Brouillon de relance créé dans le fil « Proposition d'entretien » (draft r7790568287022091286, cc Nathanaël Romano + Ishan Bhojwani, tutoiement) : demande de confirmation de la date du 15/07 et du créneau, dispo en visio (déplacement). Envoyé le 08/07 à 09h23. Événement calendrier à créer une fois le créneau confirmé.
