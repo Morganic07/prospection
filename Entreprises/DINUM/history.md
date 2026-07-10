@@ -22,3 +22,7 @@ Avec **Elsa + un profil technique** (pas encore désigné). Programme : discussi
 
 ## 2026-07-08 — Relance invitation round 2 (brouillon)
 Vérification Gmail : aucune invitation reçue pour le round 2 du 15/07 (dernier mail d'Elsa : 03/07, confirmation round 1). Brouillon de relance créé dans le fil « Proposition d'entretien » (draft r7790568287022091286, cc Nathanaël Romano + Ishan Bhojwani, tutoiement) : demande de confirmation de la date du 15/07 et du créneau, dispo en visio (déplacement). Envoyé le 08/07 à 09h23. Événement calendrier à créer une fois le créneau confirmé.
+
+## 2026-07-08 10h09 — Round 2 CONFIRMÉ : mercredi 15/07 à 14h30, EN PRÉSENTIEL
+Réponse d'Elsa Le Duigou (mail 08/07 10h09, cc Romano + Bhojwani) : **entretien confirmé mercredi 15 juillet à 14h30, dans les locaux DINUM (20 avenue de Ségur, 75007 Paris)**, se présenter à l'accueil.
+⚠️ **Point de friction : présentiel demandé alors que François est en congés (09-24/07)** et avait indiqué être en déplacement / préférer la visio dans sa relance. À arbitrer : se déplacer à Paris le 15/07 ou renégocier une visio.
