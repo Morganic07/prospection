@@ -24,7 +24,7 @@
 - **Séniorité inversée** (manager plus jeune que le candidat) : valoriser le « je fais » plutôt que le « je dirige ». Autonomie, exécution, pas de posture de mentor.
 - **Pédagogie** : son goût pour la transmission résonne avec l'activité de formateur IA (ORPI, Cronite) — l'axe « autonomisation des équipes métier » de l'offre.
 
-**Le pôle Données (probables futurs collègues)** : Marie Péju, data analyst freelance depuis sept. 2025, ex-DossierFacile — startup d'État : Airflow, Metabase, tests de modèles IA. Cheikh Niang, géomaticien alternant depuis janv. 2026 — base spatiale usage des sols / ZAN, PostGIS, **extraction automatisée via LLM** (ils utilisent déjà des LLM !). Data engineer non identifié.
+**Le pôle Données** : voir la section 8 (profils LinkedIn vérifiés le 13/07 au matin).
 
 ---
 
@@ -95,10 +95,62 @@ La lettre promet — être aligné, il l'a probablement relue :
 
 ## 7. Pièges et points de vigilance
 
-- **Dataviz + géospatial = point le plus mince du dossier.** Si question directe : honnêteté (Metabase/outils BI côté pratique, pas expert SIG) + rebond : « c'est pour ça qu'un géomaticien dans l'équipe est précieux ; mon rôle est de prioriser et fiabiliser ce qu'on visualise, pas de remplacer l'expertise carto ». Ne pas bluffer un jury qui a un géomaticien.
+- **Dataviz + géospatial = point le plus mince du dossier.** Si question directe : honnêteté (outils BI côté pratique, pas expert SIG) + rebond : « c'est pour ça qu'un géomaticien dans l'équipe est précieux ; mon rôle est de prioriser et fiabiliser ce qu'on visualise, pas de remplacer l'expertise carto ». Ne pas bluffer un jury qui a un géomaticien. **Leur stack BI = Apache Superset + Grist** (cf. §8) — c'est ce vocabulaire-là qu'il faut employer, pas Metabase.
 - **Ne PAS mentionner spontanément le process DINUM en cours** (round 2 le 15/07). La connaissance de l'écosystème « IA dans l'État » se montre sans citer sa candidature.
 - **Albert/assistant IA** : rester constructeur (l'enjeu = l'évaluation rigoureuse avant la prod), aucune moquerie sur les ratés médiatiques.
 - **DGFiP** : si on demande l'issue du test — vérité assumée : les 2 postes pourvus par des candidats déjà en négociation, compliments appuyés du jury sur la partie RAG, porte ouverte explicite pour un recontact. C'est un signal de crédibilité, pas un échec.
 - **Chiffres** : rester exact (0,821 Top-1 hybride, 1 427 questions, +3 pts significatifs). Il est du genre à vérifier.
 - **Salaire** : cat A fonction publique — si le sujet vient, rappeler la fourchette de marché évoquée côté DINUM (71-112 k€ selon niveau) sans ancrer trop tôt.
 - Congés 09-24/07 : dispo pour une suite de process en visio pendant cette période, présentiel possible dès fin juillet.
+
+---
+
+## 8. Le pôle Données — profils LinkedIn vérifiés (13/07, via MCP Unipile)
+
+### 🔑 Ambroise Coulomb — LE PRÉDÉCESSEUR (trouvaille majeure)
+
+`linkedin.com/in/ambroise-coulomb-88b234a2` — **Data Project Manager à la DGALN de juin 2022 à juin 2025**. Parti depuis ~1 an : **le poste visé est très probablement sa succession**, et le siège est vide depuis un an — ce qui explique que Cyril, fraîchement promu, cherche à être soulagé.
+
+Parcours : ENSAE + M2 Data Sciences Paris-Saclay + HEC ; avant ça Atos (XAI — IA explicable), papernest (growth/analytics engineering), Chappuis Halder.
+
+**Sa fiche LinkedIn décrit le poste mot pour mot** — c'est le contenu réel du job, à reprendre en miroir :
+- définir la vision de l'offre Données de la direction ;
+- **accompagnement à la création de startups d'État** (dimension absente du brief initial — à mentionner !) ;
+- analyse de données : **dbt, Python, Apache Superset** ;
+- outils de visualisation pour le pilotage des politiques publiques ;
+- **formation des agents aux outils numériques (Grist, Superset)** ;
+- publication de jeux de données sur data.gouv ;
+- **anonymisation de jeux de données en vue de leur publication** ;
+- recrutement.
+
+**Trois conséquences directes :**
+1. **Corriger la stack dans mon discours : ce n'est PAS Metabase, c'est Apache Superset + Grist.** (Metabase venait du passé DossierFacile de Marie Péju, pas de la DGALN.) Dire « Superset » et « Grist » = parler leur langue.
+2. **L'anonymisation avant publication est une mission explicite du poste**, et c'est le terrain de recherche de Cyril (CNIL, Imperial Computational Privacy Group). Ce n'est pas un sujet annexe : c'est probablement le sujet où il jugera la profondeur du candidat. Le préparer sérieusement (k-anonymat, agrégation, ré-identification par croisement, doctrine « la donnée sensible ne sort jamais »).
+3. La **formation des agents** est explicitement dans le poste → l'axe formateur IA (ORPI, Cronite) n'est pas un bonus, c'est une exigence.
+
+### Marie Péju — data analyst (la pair senior, pas une junior)
+
+`linkedin.com/in/marie-péju-b3033457` — freelance à la DGALN depuis **sept. 2025**, sur la mission libellée **« DGALN | Vert Impact »** → elle travaille très probablement sur la mesure d'impact du **Fonds Vert**, le chantier phare. Environ 10 ans d'expérience : M2 Modélisation aléatoire (Paris Cité), MASS/MAEF Paris 1 ; MFG Labs (Spark, détection de fraude, segmentation), **OVO Energy à Londres** (ML, systèmes de reco, GCP), Auchan (Marketing Mix Modeling, animation d'ateliers de recueil de besoins + formation), ActuRx (tables de mortalité sur open data pour l'accès à l'assurance emprunteur — santé/actuariat), **DossierFacile** (Airflow, Metabase, **tests de pertinence de modèles IA dans l'administration**), et **formatrice data literacy** (Dathappy).
+
+→ Posture : c'est une **experte confirmée**, pas une exécutante. Ne jamais parler d'elle comme d'une ressource à piloter. Elle a déjà fait de l'évaluation de modèles IA dans l'administration — un allié naturel sur le discours « on mesure avant de croire ».
+
+### Cheikh Niang — géomaticien (l'usage LLM déjà en place)
+
+`linkedin.com/in/cheikh-niang-193b52329` — en poste depuis **janv. 2026**, statut stage/alternance, M2 Géomatique Paris 8 (**qui se termine en juillet 2026** — sa continuité est une vraie question RH). Rattaché à la **sous-direction Territoires et Usagers (TU)**.
+
+Ce qu'il fait vraiment : **extraction automatisée par LLM de variables de localisation sur des corpus textuels massifs — décisions du Conseil d'État et des cours administratives d'appel** (R + Python), pour alimenter une base spatiale inédite de l'usage des sols depuis les années 1990 (PostGIS), au service de la **sobriété foncière / ZAN**. Compétences : QGIS/ArcGIS, PostGIS, R, Python, Docker, LLM, regex.
+
+→ **C'est le cas d'usage IA maison le plus concret, et c'est un angle en or** : de l'extraction LLM sur du corpus juridique tourne déjà, mais rien n'indique qu'elle soit **évaluée**. C'est exactement la valeur d'un référent IA — « quel est le taux d'erreur de l'extraction ? sur quel jeu de référence annoté ? ». Transposer le raisonnement bot-dtnum (jeu d'éval, métriques, résultats négatifs assumés) à son pipeline : proposition immédiatement actionnable, et ça valorise son travail au lieu de le concurrencer.
+
+### Data engineer
+
+**Introuvable sur LinkedIn** malgré plusieurs recherches → probablement un prestataire, ou pas de profil public. Ne pas faire semblant de le connaître ; c'est même une bonne question à poser (« qui tient le datahub Airflow aujourd'hui — un agent, un prestataire ? »).
+
+### Bonus écosystème
+
+- **Christel Fiorina** (`linkedin.com/in/christel-fiorina`) — IGEDD, MBA Data & IA, **co-fondatrice de la startup d'État « Inspection augmentée »**, se présente comme « intrapreneuse IA ». Confirme que le réflexe startup d'État est vivant au ministère — cohérent avec la mission « accompagnement à la création de startups d'État » du poste.
+- **Yasna Bedja** — chargée de mission mobilité et **recrutement** à la DGALN : probable interlocutrice RH pour la suite du process.
+
+### ⚠️ Détail à ne pas rater
+
+Le **headline LinkedIn de Cyril est périmé** : il affiche toujours « **Adjoint** au responsable de la mission numérique de la DGALN ». Il n'a pas mis à jour son profil depuis sa promotion de mai 2026. **Ne surtout pas le désigner comme adjoint** — il est le responsable de la mission numérique (et RSSI).

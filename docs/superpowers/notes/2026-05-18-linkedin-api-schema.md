@@ -265,3 +265,36 @@ Contrairement à `category:"jobs"`, une entrée POST **n'a AUCUN champ structur�
   (`urn:li:member:<num>`), `.public_identifier`, `.headline`,
   `.location`, `.network_distance` (ex. `DISTANCE_2`), `.premium` (bool)
 - `.paging.total_count` plafonné à `1000`. Pagination cursor identique.
+
+## POST /api/v1/linkedin/search — category:"people" + GET /api/v1/users/{id}
+
+> Section AJOUTÉE le 2026-07-13 (vérifiée en conditions réelles, préparation entretien DGALN).
+
+### 1. Trouver une personne
+Même endpoint `/search` que `jobs`/`posts`, avec `category:"people"` :
+
+```json
+{"api":"classic","category":"people","keywords":"Marie Péju data analyst"}
+```
+
+Chaque `.items[]` a `.type = "PEOPLE"` et porte : `id` (provider_id `ACoAA…`), `name`, `member_urn`,
+`public_identifier`, `profile_url`, `headline`, `location`, `network_distance` (`DISTANCE_2`/`DISTANCE_3`).
+Pagination et `cursor` identiques à `jobs`.
+
+⚠️ Le `headline` peut être **périmé** (profil non mis à jour) — ne jamais s'y fier seul pour le poste actuel.
+
+### 2. Profil complet — la bonne méthode
+`GET https://api2.unipile.com:13465/api/v1/users/{public_identifier}?account_id=…&linkedin_sections=*`
+
+Renvoie un objet `UserProfile` **propre et compact** : `work_experience[]` (avec `position`, `company`,
+`description` complète, `start`/`end` au format `M/D/YYYY`, `status` = Freelance/Internship/Contract…),
+`education[]`, `skills[]`, `languages[]`, `summary`, `recommendations`.
+
+**Préférer cet endpoint au passe-plat Voyager** (`POST /api/v1/linkedin` avec
+`decorationId=…FullProfileWithEntities-93`) : ce dernier dépasse 100 000 chars et impose de passer par un
+fichier temporaire + découpage Python, alors que `/users/{id}` tient directement en contexte.
+
+### Usage typique
+Avant un entretien : chercher le recruteur, **le prédécesseur au poste** et les futurs collègues.
+Les dates de fin (`end`) d'une expérience révèlent un siège vacant — et la `description` du prédécesseur
+décrit souvent la fiche de poste réelle mieux que l'annonce publiée.
