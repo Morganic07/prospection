@@ -1,4 +1,4 @@
-# Brief entretien DGALN — vendredi 10/07/2026, 16h30-17h30 (visio)
+# Brief entretien DGALN — lundi 13/07/2026, 13h30-14h30 (visio : https://visio.numerique.gouv.fr/utf-hljv-eba) — reprogrammé depuis le 10/07 16h30
 
 **Poste** : Data product owner et référent(e) IA de la DGALN (réf. 2026-2297433) — Tour Séquoia, La Défense. Pôle Données de la mission numérique : 1 data engineer, 1 data analyst, 1 géomaticien. Sous la responsabilité directe de l'interlocuteur du jour.
 **Lien visio** : https://visio.numerique.gouv.fr/utf-hljv-eba (invitation agenda acceptée).

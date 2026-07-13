@@ -26,3 +26,9 @@ Vérification Gmail : aucune invitation reçue pour le round 2 du 15/07 (dernier
 ## 2026-07-08 10h09 — Round 2 CONFIRMÉ : mercredi 15/07 à 14h30, EN PRÉSENTIEL
 Réponse d'Elsa Le Duigou (mail 08/07 10h09, cc Romano + Bhojwani) : **entretien confirmé mercredi 15 juillet à 14h30, dans les locaux DINUM (20 avenue de Ségur, 75007 Paris)**, se présenter à l'accueil.
 ⚠️ **Point de friction : présentiel demandé alors que François est en congés (09-24/07)** et avait indiqué être en déplacement / préférer la visio dans sa relance. À arbitrer : se déplacer à Paris le 15/07 ou renégocier une visio.
+
+## 2026-07-12 — Clarification du format : 2 temps convenus (visio pendant les congés, puis rencontre)
+Précision de François (accord convenu avec Elsa, non reflété dans le fil Gmail — le dernier mail écrit du 08/07 mentionnait encore « dans nos locaux ») : le process se fait **en 2 temps** :
+1. **Entretien 1 le mercredi 15/07 14h30-15h45 EN VISIO** (François en congés 09-24/07) : parcours + cas pratique travaillé ensemble ; un **cas écrit à réaliser chez soi** est transmis à l'issue.
+2. **Rencontre en présentiel ensuite** (entretien 2, 45 min, avec le responsable du département ou son adjoint — Nathanaël Romano ou Ishan Bhojwani), après le retour de congés.
+Réponse définitive visée par la DINUM : **fin juillet**. Brouillon Gmail préparé pour demander à Elsa le lien visio du 15/07 (verrouille le format par écrit). ⚠️ L'invitation agenda du 15/07 porte toujours l'adresse Ségur en lieu — à ignorer si la visio est confirmée.

@@ -116,3 +116,15 @@ Deux brouillons Gmail créés pour verrouiller le dossier avant les congés (dé
 1. **À Yuna** (cc Maxence) — « Suite entretien Frédéric — prochaines étapes avant mes congés » : remerciement, demande la **proposition écrite avant le 09/07** (matérialise le 90 k€ fixe + revoyure 12 mois), signale dispo Cardif 7-8/07.
 2. **À Aurore** (cc Yuna) — « Disponibilités pour le rendez-vous client — mission TAS Pricing Dynamique » : confirme l'intérêt, propose créneaux **7-8/07** (sinon retour 28/07, démarrage août).
 Envoi à faire par François (07/07 matin). ⏰ Si pas de proposition écrite d'ici le 08/07 au soir, relancer Yuna par téléphone avant le départ.
+
+## 2026-07-09 → 2026-07-10 — PROMESSE D'EMBAUCHE REÇUE, NÉGOCIÉE ET ACCEPTÉE ✅
+- **09/07 16h12** — Yuna Bellec envoie la **promesse d'embauche sur mission** (PJ, cc Maxence Mamy) et demande un retour d'acceptation par mail.
+- **10/07 10h39** — François pose 3 questions avant acceptation : (1) CDI avec maintien intégral du fixe y compris intercontrat ? (2) politique de frais de mission ? (3) revue de salaire à 6-12 mois ?
+- **10/07 14h01 — Réponses de Maxence Mamy (Directeur Général Devoteam AI Apps)** :
+  1. **CDI confirmé**, fixe intégralement maintenu en toutes circonstances, intercontrat compris.
+  2. **Frais réels remboursés** sur justificatifs hors trajet domicile-travail (barème kilométrique fiscal si véhicule validé, péages/parkings, repas plafonnés) ; sujets en IDF donc peu de déplacements ; politique de frais interne non transmissible.
+  3. **Évaluations annuelles en mars, pas de réévaluation automatique.** ⚠️ La revoyure à 12 mois actée par SMS avec Maxence (cf. 2026-07-02) n'est pas reprise par écrit — à re-poser lors de la signature du contrat ou à l'évaluation de mars 2027.
+  - Maxence réitère l'option freelance si François préfère, en précisant qu'elle ferme des portes (ex. sujets BNP).
+- **10/07 18h27 — ACCEPTATION FORMELLE envoyée par François** (« Je vous confirme mon accord pour la proposition d'embauche ») ; réponse Maxence 19h03 : « Super nouvelle ! À très vite ! ».
+- **Statut tracker → `offre acceptée`.**
+- **Prochaines étapes** : contrat de travail écrit à recevoir/signer, date de démarrage à caler (visé août, congés 09-24/07), RDV client BNP Cardif avec Aurore Bourçois à reprogrammer, et clarifier l'articulation avec les process publics encore actifs (DGALN 13/07, DINUM 15/07).

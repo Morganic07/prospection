@@ -1260,11 +1260,14 @@
     "lieu": "Levallois-Perret (92)",
     "score_agent": 8,
     "raison": "Architecture end-to-end solutions IA (GenAI, ML, NLP), cloud multi-provider + on-premise — cœur de métier de François (CTO nocodeia+, LLM on-premise, RAG). Position senior CDI IDF.",
-    "statut": "entretien",
+    "statut": "offre acceptée",
     "date_trouvee": "2026-05-23",
     "source": "devoteam",
     "secteur": "prive",
-    "date_postulation": "2026-05-23"
+    "date_postulation": "2026-05-23",
+    "date_offre": "2026-07-09",
+    "date_acceptation": "2026-07-10",
+    "notes": "Promesse d'embauche CDI reçue 09/07 (Yuna Bellec), CDI + maintien salaire intercontrat confirmés par Maxence Mamy (DG AI Apps) le 10/07 ; acceptation formelle envoyée par mail le 10/07 18h27, confirmée par Maxence."
   },
   {
     "url": "https://www.devoteam.com/jobs/microsoft-agentic-ai-developer-142767884706161350",
@@ -1657,11 +1660,13 @@
     "titre": "Senior Engineering Manager",
     "employeur": "Tomorro",
     "score_agent": 6,
-    "statut": "entretien",
+    "statut": "abandonné",
     "source": "wttj",
     "secteur": "prive",
     "date_trouvee": "2026-05-25",
-    "date_postulation": "2026-05-25"
+    "date_postulation": "2026-05-25",
+    "date_abandon": "2026-07-12",
+    "notes": "Process figé après étape 1 (02/06) ; relances 12/06 et 22/06 sans réponse. Abandon acté par François le 12/07 suite à l'acceptation de l'offre Devoteam."
   },
   {
     "url": "https://www.welcometothejungle.com/fr/companies/thales/jobs/responsable-de-la-direction-technique-business-unit-defense-et-secteur-public-f-h_velizy-villacoublay",
