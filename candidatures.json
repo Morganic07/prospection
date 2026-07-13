@@ -721,7 +721,7 @@
     "lieu": "Paris, France (Hybride)",
     "source": "linkedin",
     "secteur": "prive",
-    "statut": "postulé",
+    "statut": "refusé",
     "score_keyword": 8,
     "score_agent": 5,
     "raison": "Rôle gouvernance/pilotage fintech sans lien avec IA/LLM/MLOps ; aucune expertise paiements.",
@@ -2889,5 +2889,21 @@
     "cv_pdf": "lettres/2026-07-07-deployco-forward-deployed-engineer-paris-cv.pdf",
     "canal": "ATS Ashby (clic final utilisateur)",
     "date_postulation": "2026-07-07"
+  },
+  {
+    "url": "https://www.linkedin.com/jobs/view/4432650855",
+    "titre": "Engagement Manager Data - H/F",
+    "employeur": "Tata Consultancy Services (TCS) France",
+    "lieu": "Paris (sur site, deplacements Europe/Inde)",
+    "source": "linkedin",
+    "secteur": "prive",
+    "score_agent": 7,
+    "statut": "postulé",
+    "description": "Direction de la Data Stream de TCS France Delivery : data engineering, analytics, plateformes data cloud. Management de 150-200 collaborateurs, delivery multi-cloud (Azure/AWS/GCP), competences IA attendues, RFx et soutenance orale, relation CXO. 20+ ans d'XP requis. Recruteuse : Anastasiia Naidis. Contexte : TCS annonce ~8900 forward-deployed AI engineers au niveau groupe (aucune offre France de ce type publiee a ce jour).",
+    "date_trouvee": "2026-07-13",
+    "lettre_pdf": "lettres/2026-07-13-tcs-engagement-manager-data.pdf",
+    "cv_pdf": "lettres/2026-07-13-tcs-engagement-manager-data-cv.pdf",
+    "canal": "LinkedIn Easy Apply (envoi confirme par Francois) - pas de champ lettre de motivation, lettre non transmise",
+    "date_postulation": "2026-07-13"
   }
 ]
