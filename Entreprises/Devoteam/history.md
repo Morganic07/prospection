@@ -128,3 +128,18 @@ Envoi à faire par François (07/07 matin). ⏰ Si pas de proposition écrite d'
 - **10/07 18h27 — ACCEPTATION FORMELLE envoyée par François** (« Je vous confirme mon accord pour la proposition d'embauche ») ; réponse Maxence 19h03 : « Super nouvelle ! À très vite ! ».
 - **Statut tracker → `offre acceptée`.**
 - **Prochaines étapes** : contrat de travail écrit à recevoir/signer, date de démarrage à caler (visé août, congés 09-24/07), RDV client BNP Cardif avec Aurore Bourçois à reprogrammer, et clarifier l'articulation avec les process publics encore actifs (DGALN 13/07, DINUM 15/07).
+
+## 2026-07-10 19:04 — Yuna demande les pièces du dossier contractuel (resté 6 jours sans réponse)
+Juste après le « Super nouvelle ! » de Maxence, **Yuna demande, pour rédiger le contrat** : état civil (date + lieu de naissance), adresse postale, n° de sécurité sociale, **et la date de démarrage** ; en PJ : attestation carte vitale, RIB, dernier diplôme, pièce d'identité.
+⚠️ **Le mail est passé inaperçu** — noyé en fin de fil « Promesse d'embauche », derrière un message de félicitations. Congés du 09/07 aidant. **Leçon : les demandes RH actionnables arrivent en fin de fil, après les messages de convivialité.**
+
+## 2026-07-16 — Pièces envoyées à Yuna + DATE DE DÉMARRAGE ANNONCÉE : lundi 3 août 2026 ✅
+- **François a envoyé le mail à Yuna** (cc Maxence, en réponse au fil) avec les informations administratives et les 4 pièces jointes (carte vitale, RIB, diplôme, pièce d'identité). **Les pièces jointes ont été ajoutées par François lui-même** (données sensibles jamais manipulées ni stockées par le cerveau — cf. `feedback-franceconnect-handoff`).
+- **Date de démarrage annoncée : lundi 3 août 2026.** C'est la donnée qui débloque la rédaction du contrat côté Yuna (« dès que nous aurons ta date de démarrage »). Cohérent avec le « démarrage août » annoncé à Aurore le 03/07.
+- **Le dossier contractuel est désormais complet côté François. La balle est chez Yuna : contrat écrit à recevoir.**
+
+**⏰ Vigilance — 2 points ouverts, non soldés :**
+1. **La revoyure à 12 mois n'existe toujours que par SMS.** Actée avec Maxence le 03/07, elle n'a pas été reprise dans les réponses écrites du 10/07 (où Maxence a au contraire précisé : évaluations en mars, **pas de réévaluation automatique**). Le mail du 16/07 ne la re-pose pas non plus. → **La relire dans le contrat à réception, et la re-poser à ce moment-là si absente.** C'est le dernier moment de levier : après signature, le sujet retombe à mars 2027.
+2. **Le RDV client BNP Cardif n'est toujours pas calé** (Aurore le voulait « au plus tôt » dès le 03/07). Démarrage annoncé au 3 août → il reste ~2 semaines. À relancer.
+
+**Note process (2026-07-16)** : le dossier `projets/devoteam/` du second cerveau a été rempli par erreur en doublon de celui-ci, puis réduit à un simple pointeur vers ce répertoire. **Source de vérité Devoteam = ici.**
