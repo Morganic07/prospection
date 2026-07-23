@@ -95,3 +95,10 @@ _(à vérifier : la question a-t-elle bien été posée en fin d'entretien ?)_
 - [ ] Arbitrage **DGALN (90 k€ + 45 j de congés, démarrage 1er oct.) vs Devoteam (90 k€ fixe, offre acceptée,
       démarrage août)** — voir `Strategie/history.md`. **Les deux offres sont au même salaire** : l'arbitrage se
       joue sur la nature du poste et les congés, pas sur la rémunération.
+
+**2026-07-21 (15h34)** — **FIN DU PROCESS — la DGALN se retire sur la rémunération.** Réponse de Cyril Miras à
+la relance du 15/07 : « Après échanges en interne, les propositions de rémunération qui sont susceptibles de
+vous être proposées ne seront vraisemblablement pas à la hauteur de vos prétentions salariales. » Les RH n'ont
+donc pas validé les 90 k€ évoqués en entretien. Mail courtois (« échange passionnant et précis »), mais c'est
+un retrait : pas de proposition formelle à attendre en septembre. **Conséquence : l'arbitrage DGALN vs Devoteam
+n'a plus lieu d'être — Devoteam (signé, démarrage 3 août) reste seul en course.** Statut tracker → `refusé`.

@@ -571,8 +571,10 @@
     "score_agent": 8,
     "raison": "Alignement fort : Head of = séniorité CTO 20 ans, domaine AI + digital transformation que François maîtrise (architectures IA, MLOps, gouvernance), Massy IDF hybride sans contrainte de présentiel total. Légère spécificité du périmètre IP/brevets chez Nokia, mais le cœur du poste (stratégie AI, data foundations, workflows IA, cross-functional leadership) colle parfaitement au profil.",
     "canal_depot": "handoff LinkedIn / portail employeur",
-    "statut": "postulé",
-    "date_postulation": "2026-05-20"
+    "statut": "refusé",
+    "date_postulation": "2026-05-20",
+    "date_refus": "2026-07-14",
+    "raison_refus": "Mail Nokia Talent Acquisition 14/07 : « the role currently requires a different combination of skills and experience »."
   },
   {
     "url": "https://www.linkedin.com/jobs/view/4407593780",
@@ -1666,7 +1668,7 @@
     "date_trouvee": "2026-05-25",
     "date_postulation": "2026-05-25",
     "date_abandon": "2026-07-12",
-    "notes": "Process figé après étape 1 (02/06) ; relances 12/06 et 22/06 sans réponse. Abandon acté par François le 12/07 suite à l'acceptation de l'offre Devoteam."
+    "notes": "Process figé après étape 1 (02/06) ; relances 12/06 et 22/06 sans réponse. Abandon acté par François le 12/07 suite à l'acceptation de l'offre Devoteam. Refus formel reçu le 21/07 (Pauline Vrand Billas, retour de congés) : le manager a retenu d'autres profils. Propose de garder contact. François avait déjà abandonné le 12/07."
   },
   {
     "url": "https://www.welcometothejungle.com/fr/companies/thales/jobs/responsable-de-la-direction-technique-business-unit-defense-et-secteur-public-f-h_velizy-villacoublay",
@@ -2588,14 +2590,16 @@
     "source": "linkedin",
     "secteur": "prive",
     "score_agent": 8,
-    "statut": "postulé",
+    "statut": "refusé",
     "description": "Applied AI Architect, Partnerships. Anthropic. En tant qu'architecte des solutions partenaires au sein de l'équipe d'IA appliquée, vous serez architecte avant-vente (Pre-Sales) chargé d'entretenir des relations techniques avec nos intégrateurs de systèmes mondiaux et régionaux (GSI/RSI) et nos partenaires cloud (AWS et GCP). Renforcer nos relations avec les partenaires clés pour accélérer les revenus indirects, permettre leurs pratiques d'IA, exécuter la stratégie GTM. Responsabilités : partenariat technique stratégique (thought partner technique pour l'équipe partenariats GTM, s'intégrer aux équipes techniques GSI et cloud) ; développement conjoint de solutions (applications GenAI à grande valeur industrielle, architectures de référence) ; assistance aux offres clients (débloquer des transactions stratégiques) ; écosystème de partenaires et événements (AWS summits, hackathons) ; retours sur les produits. Profil : 5+ ans en rôles techniques orientés clients et partenaires (architecte de solutions, ingénieur commercial, technical account manager), partenariats avec GSI et cloud providers, communication technique vers C-suite, architectures cloud évolutives, frameworks LLM, machine learning/data science. Hybrid.",
     "date_trouvee": "2026-06-25",
     "lettre_pdf": "lettres/2026-06-25-applied-ai-architect-partnerships.pdf",
     "cv_pdf": "lettres/2026-06-25-applied-ai-architect-partnerships-cv.pdf",
     "canal": "ats",
     "apply_url": "https://job-boards.greenhouse.io/anthropic/jobs/5161728008?gh_src=LinkedIn",
-    "date_postulation": "2026-06-25"
+    "date_postulation": "2026-06-25",
+    "date_refus": "2026-07-13",
+    "raison_refus": "Mail Greenhouse 13/07 22h09 : « we have decided not to move forward with your application »."
   },
   {
     "url": "https://www.linkedin.com/jobs/view/4427779023",
@@ -2700,7 +2704,7 @@
     "source": "csp",
     "secteur": "public",
     "score_agent": 7,
-    "statut": "entretien",
+    "statut": "refusé",
     "description": "Data product owner et référent(e) IA de la DGALN. Direction générale de l'aménagement, du logement et de la nature (DGALN), Tour Séquoia, Paris La Défense (Hauts-de-Seine 92). Cat A, télétravail possible, date limite 02/07/2026, postuler par mail. Missions : comprendre les besoins des équipes de la DGALN et services déconcentrés en visualisation de données et les traduire en exigences pour les produits data ; spécifier et prioriser le backlog de l'équipe data ; permettre l'accès aux données dans le cadre réglementaire (confidentialité, anonymisation) ; piloter pertinence/qualité/fiabilité des données ; autonomiser les équipes métiers ; veille IA dans l'État ; bonnes pratiques d'IA générative (sécurisation, sobriété) ; contribuer à la stratégie data et IA de la direction. Sous la responsabilité du chef de la mission numérique ; pôle Données (1 data engineer, 1 data analyst, 1 géomaticien). Management de projets et de prestataires possible. S'appuie sur experts techniques, DINUM, établissements publics. Profil : compétences data/IA, contribution positive aux politiques publiques.",
     "date_trouvee": "2026-06-25",
     "lettre_pdf": "lettres/2026-06-25-data-product-owner-et-referent-e-ia-de-la-dgaln.pdf",
@@ -2708,7 +2712,9 @@
     "canal": "email",
     "email": "cyril.miras@developpement-durable.gouv.fr",
     "gmail_draft_id": "r5159930605855054964",
-    "date_postulation": "2026-06-25"
+    "date_postulation": "2026-06-25",
+    "date_refus": "2026-07-21",
+    "raison_refus": "Mail Cyril Miras 21/07 : après échanges internes, les propositions de rémunération « ne seront vraisemblablement pas à la hauteur de vos prétentions salariales ». Fin du process côté DGALN."
   },
   {
     "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/dtnum-75---sdan-brr---cheffe-de-projet-transverse-ia-sic-reference-MINT_BS075ACA-121549/",

@@ -46,3 +46,12 @@ c'est la première qui décide. Demande formulée à Cyril en fin d'entretien.
 
 **À trancher avant fin juillet :** à salaire égal et avec plus de congés, est-ce que le poste DGALN vaut le coût
 relationnel d'une démission en période d'essai chez Devoteam — sachant que la DGALN n'a encore rien signé ?
+
+## 2026-07-21 — Arbitrage DGALN vs Devoteam : tranché de fait, la DGALN se retire
+
+Le dilemme « à trancher avant fin juillet » s'est résolu tout seul : **Cyril Miras confirme par mail (21/07)
+que les RH ne suivront pas sur les 90 k€** (« vraisemblablement pas à la hauteur de vos prétentions
+salariales »). Pas de proposition formelle en septembre, pas de démission en période d'essai à envisager.
+**Devoteam reste la voie unique : CDI signé, démarrage lundi 3 août chez BNP Paribas Cardif.** Les fronts
+encore ouverts (DINUM, Geopost/Soluxan, Tenth Revolution) sont des opportunités parallèles, plus des
+alternatives à arbitrer contre Devoteam avant le démarrage.
