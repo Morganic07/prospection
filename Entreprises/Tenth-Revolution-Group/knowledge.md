@@ -27,6 +27,7 @@ Mission freelance ouverte **via Capgemini** (gros cabinet intermédiaire) pour u
 - **Profil recherché :** consultant **senior transverse** — pilotage de transformation, **adoption de l'agentic coding**, accompagnement de l'évolution des compétences.
 - **Livrable notable :** **production vidéo** attendue dans la mission.
 - **Lieu / rythme :** **Nanterre**, **2 jours/semaine sur site**.
+- **TJM :** **850 €/jour**.
 
 Angle de positionnement : quasi identique à la mission Geopost (adoption outils de dev IA + montée en compétences des équipes) → forte réutilisabilité du pitch et de l'expérience.
 
