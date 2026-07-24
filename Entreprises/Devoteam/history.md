@@ -143,3 +143,7 @@ Juste après le « Super nouvelle ! » de Maxence, **Yuna demande, pour rédiger
 2. **Le RDV client BNP Cardif n'est toujours pas calé** (Aurore le voulait « au plus tôt » dès le 03/07). Démarrage annoncé au 3 août → il reste ~2 semaines. À relancer.
 
 **Note process (2026-07-16)** : le dossier `projets/devoteam/` du second cerveau a été rempli par erreur en doublon de celui-ci, puis réduit à un simple pointeur vers ce répertoire. **Source de vérité Devoteam = ici.**
+
+## 2026-07-23 07:30 — Aurore clôt la tâche « à étoffer » sur le dossier de compétences (aucune action requise)
+- Notification Google Docs (mail du 23/07 05:35 UTC, no-reply) : **Aurore a marqué comme terminée** la tâche « à étoffer » qu'elle avait assignée à François le 03/07 sur le pitch profil du `dossier_competences_François_Pina.pptx` (« Architecte IA spécialisé dans les déploiements souverains… »). **Elle ne demande rien** — l'objet du mail (« dossier_competenc... - à étoffer @francois.pina ») ressemble à une demande d'update mais c'est une clôture.
+- ⚠️ Les 2 points de vigilance du 16/07 restent ouverts à **J-10 du démarrage (lundi 3 août)** : **contrat écrit toujours pas reçu de Yuna**, et **RDV client BNP Cardif toujours pas calé** avec Aurore. Retour de congés le 27/07 → relancer Yuna (contrat) et Aurore (RDV client) dès le retour.
