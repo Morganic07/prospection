@@ -2920,8 +2920,9 @@
     "source": "free-work",
     "secteur": "prive",
     "score_agent": 9,
-    "statut": "candidature prête",
-    "date_trouvee": "2026-07-27"
+    "statut": "postulé",
+    "date_trouvee": "2026-07-27",
+    "date_postulation": "2026-07-27"
   },
   {
     "url": "https://www.free-work.com/fr/tech-it/job-mission/consultant-en-architecture/senior-ai-technical-lead-ai-architecture-enablement-governance",
@@ -2931,8 +2932,9 @@
     "source": "free-work",
     "secteur": "prive",
     "score_agent": 8,
-    "statut": "candidature prête",
-    "date_trouvee": "2026-07-27"
+    "statut": "postulé",
+    "date_trouvee": "2026-07-27",
+    "date_postulation": "2026-07-27"
   },
   {
     "url": "https://www.free-work.com/fr/tech-it/job-mission/architecte-de-base-de-donnees/ingenieur-architecte-ia-senior",
@@ -2942,7 +2944,8 @@
     "source": "free-work",
     "secteur": "prive",
     "score_agent": 8,
-    "statut": "candidature prête",
-    "date_trouvee": "2026-07-27"
+    "statut": "postulé",
+    "date_trouvee": "2026-07-27",
+    "date_postulation": "2026-07-27"
   }
 ]
