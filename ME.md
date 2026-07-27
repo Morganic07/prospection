@@ -57,13 +57,20 @@ Ingénieur (Centrale Nantes, ESIGELEC) + 25 ans d'expérience : aérospatial (Th
 | Marquer comme postulé sans confirmation de soumission | Vérifier le message de confirmation ATS avant de mettre à jour |
 | Mettre les points de friction PAR ÉCRIT dans les mails pro (frais, salaire, griefs, dossiers morts) | Politique de François (2026-07-27) : pas de frontal, il n'est pas juriste et ne veut pas passer pour un « chieur ». À l'écrit : posture positive et orientée service (« comment puis-je aider ? »). Les leviers de négociation se gardent pour l'ORAL. Claude peut et doit dire les choses crûment à François en privé ; c'est François qui décide ensemble avec lui quand et comment utiliser chaque levier. |
 
-## 🧵 L'histoire à raconter (OBLIGATOIRE dans tout CV/candidature technique)
+## 🧵 L'histoire à raconter : ADAPTER LE RÉCIT AU POSTE (règle du 27/07/2026)
 
-**Le récit vrai : François code depuis ses 14 ans et n'a JAMAIS arrêté.** Toute présentation qui laisse déduire « dev jusqu'en 2005, puis manager, puis IA en 2024 » est FAUSSE par omission et fait perdre des missions (cas WERIN, 27/07/2026 : refus « profil pas assez développeur » alors que le fil existait dans le git).
+**Avant de générer un CV ou une lettre, identifier le critère dominant de l'offre, et choisir le récit dominant en conséquence.** Le parcours de François permet quatre récits, tous vrais ; l'erreur est de servir le mauvais (cas WERIN, 27/07/2026 : le client voulait « un développeur sénior avant tout », le CV racontait l'architecte ex-manager → refus alors que le fil du code existait).
 
-Les preuves du fil continu, à mobiliser selon le contexte :
+| Le poste demande | Récit dominant | En tête du CV |
+|---|---|---|
+| Développeur sénior, hands-on, agentic coding | **Le fil du code continu depuis 14 ans** (voir preuves ci-dessous) | « Développeur & Architecte IA », réalisations « conçues ET codées par moi » + stack |
+| Architecte IA, choix techniques, industrialisation | Architecte de bout en bout, systèmes en production | « Architecte IA », les 3 réalisations phares, rigueur systèmes critiques |
+| Head of AI / CTO / direction | Dirigeant technique : 25 ans d'ingénierie, management, P&L, emlyon | Leadership, équipes, transformation, conseil C-level |
+| Coach / formateur / adoption IA | Formateur-praticien : ClaudeCoder, ORPI/Cronite, conduite du changement | Enablement, pédagogie, « autant transmettre que construire » |
+
+**Preuves du fil du code continu** (à dégainer quand le récit « développeur » s'impose, ou en une ligne de sécurité dans les autres récits) :
 - 1999-2005 : dev embarqué C professionnel chez Thales, brevet US 20020041203 A1.
 - 2005-2023 (années management) : formation diplômante ISAE-SUPAERO développement logiciel embarqué EN COURS DE CARRIÈRE (2012-2013), certificat ENSTA, projets perso versionnés : scraper Binance (2020, public), robots de trading algorithmique (2023-2024), fork Quivr (2023).
 - 2024-2026 : 40+ dépôts en 2 ans, app.deers.fr et chat.deers.fr en prod, serveurs MCP, plugins Claude Code publics, installeur Apple Silicon. Claude Code/Cursor quotidiens.
 
-Règles : (1) mission technique → titre « Développeur & Architecte », jamais « Architecte » seul ni « Direction » ; (2) réalisations à la première personne « conçu ET codé par moi » + stack ; (3) vérifier quel CV le recruteur VOIT réellement (sur Free-work le CV partagé CVthèque part automatiquement en plus du CV adapté) ; (4) les 18 ans ArianeGroup/Safran se compressent en un bloc, jamais en tête. Modèle de référence : `lettres/2026-07-27-cv-cvtheque-freework-dev-architecte.md`.
+Règles transverses, quel que soit le récit : (1) ne jamais laisser un récit contredire le critère dominant de l'offre ; (2) vérifier quel CV le recruteur VOIT réellement (sur Free-work le CV partagé CVthèque part automatiquement en plus du CV adapté) ; (3) le récit non choisi reste disponible en une ligne, jamais effacé (un CTO qui code est un atout, un dev qui a dirigé aussi). Modèle du récit développeur : `lettres/2026-07-27-cv-cvtheque-freework-dev-architecte.md`.
