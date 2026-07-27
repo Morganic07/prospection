@@ -196,8 +196,8 @@ def main():
         subject=args.subject,
         body=body,
         attachments=attachments,
-        cc=args.cc or None,
-        bcc=args.bcc or None,
+        cc=",".join(args.cc) or None,
+        bcc=",".join(args.bcc) or None,
         html_body=html_body,
         secret=secret,
     )
