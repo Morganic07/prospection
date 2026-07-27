@@ -1,5 +1,10 @@
 # Mise à jour profils Collective & Malt — textes à coller
 
+> ✅ **Déployé le 2026-07-27** par Claude (extension Chrome). Adaptations : titres limités à 50 caractères
+> sur les deux plateformes et intro Collective à 500 caractères → versions condensées (détail dans
+> `Strategie/history.md`). Photo Malt/LinkedIn chargée sur Collective. Catégorie Malt = Coach Agile,
+> dispo 3 j/sem, TJM inchangé.
+
 Objectif : aligner les deux profils sur le créneau « adoption du développement
 assisté par IA par les équipes de dev » (celui des missions Geopost et
 Tenth Revolution), sans toucher à LinkedIn.

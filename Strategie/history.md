@@ -55,3 +55,33 @@ salariales »). Pas de proposition formelle en septembre, pas de démission en p
 **Devoteam reste la voie unique : CDI signé, démarrage lundi 3 août chez BNP Paribas Cardif.** Les fronts
 encore ouverts (DINUM, Geopost/Soluxan, Tenth Revolution) sont des opportunités parallèles, plus des
 alternatives à arbitrer contre Devoteam avant le démarrage.
+
+## 2026-07-27 — Profils Collective.work et Malt mis à jour (positionnement « adoption du dev assisté par IA »)
+
+Déploiement effectué par Claude via l'extension Chrome (connexions manuelles par François), sur la base
+de `Strategie/2026-07-27-maj-profils-collective-malt.md`. Adaptations découvertes en route :
+les titres sont limités à **50 caractères sur les deux plateformes** et l'intro Collective à **500 caractères**
+→ textes condensés.
+
+**Collective.work :**
+- Titre : « Coach adoption IA équipes de dev — Claude Code » (46/50).
+- Intro condensée (499/500) : passage à l'échelle de la pratique d'équipe, workflows agentiques, ClaudeCoder,
+  25 ans d'ingénierie (Thales/Safran/ArianeGroup), références ORPI/Groupama/SPIE/Cronite/iTrust, FR/EN.
+- Expertises ajoutées (taxonomie) : AI, Copilot, LLMs / Large language models, Training, Coaching,
+  Agile Coaching, Change Management. « Claude Code » et « Cursor » absents de la taxonomie (suggestion envoyée).
+  Les 12 expertises existantes ont été conservées.
+- Photo de profil remplacée par celle de Malt/LinkedIn.
+
+**Malt :**
+- Titre : « Coach adoption IA équipes de dev — Claude Code » (identique à Collective).
+- Description remplacée par le texte préparé (intégral, avec puces).
+- Compétences (14) : Gestion de projet, Conduite du changement, Conception et déploiement d'agents IA,
+  IA générative (conservées) + Claude Code, Cursor, Github Copilot, Adoption de l'IA, Formation,
+  coaching d'équipe, TDD, Code Review, MLOps, Automatisation. Retirées : SaaS, Direction générale,
+  Python, ML&DL, NLP, Langchain, Hugging Face, Data science, Pytorch, Docker, Kubernetes.
+- Catégorie : « Coach Agile » (Principal). ⚠️ A remplacé les 3 anciennes (Architecte & Urbaniste SI,
+  Ingénieur IA, Tech Executive) — à réévaluer si besoin.
+- Disponibilité : « 3 jours par semaine » (compatible missions 2 j/sem type Geopost).
+- TJM inchangé (1 100 €/j affiché).
+
+Objectif : capter d'autres missions du créneau Geopost / Tenth Revolution.

@@ -24,6 +24,8 @@
 | choisirleservicepublic.gouv.fr | Hebdo | `/choisirleservicepublic-search` |
 | Welcome to the Jungle | Ponctuel | `/welcometothejungle-search` |
 | Chasseurs de tête | Au fil des mises en relation | contacts.jsonl |
+| Collective.work (missions freelance) | Inbound — profil MAJ 27/07 (coach adoption IA, Claude Code) | Plateforme |
+| Malt (missions freelance) | Inbound — profil MAJ 27/07, catégorie Coach Agile, dispo 3 j/sem | Plateforme |
 
 ## Grille de scoring des offres
 
