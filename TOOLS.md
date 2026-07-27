@@ -62,3 +62,11 @@
 ## Règle de création de skill
 
 Si un workflow est expliqué 2× dans la même semaine → créer un skill dans `.claude/skills/<nom>/SKILL.md`.
+
+## Boîtes mail de François (routage des réponses recruteurs)
+
+| Adresse | Statut | Accès Claude |
+|---|---|---|
+| francois.pina@deers.fr (+ alias francois@deers.fr) | boîte principale, coordonnées actuelles des CV adaptés | ✅ MCP Gmail |
+| **francoispina@free.fr** | boîte ACTIVE : adresse du compte Free-work, du profil LinkedIn et de l'ancien CV CVthèque → **les recruteurs y répondent** | ❌ AUCUN accès Claude : si un mail est introuvable dans Gmail, il est probablement là → demander à François de le transférer ou de le coller |
+| francois@nocodeiaplus.fr, contact@1farm2go.com | boîtes secondaires (nocodeia, OFTG) | ✅ via la même boîte Gmail |
