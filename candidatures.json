@@ -2911,5 +2911,38 @@
     "cv_pdf": "lettres/2026-07-13-tcs-engagement-manager-data-cv.pdf",
     "canal": "LinkedIn Easy Apply (envoi confirme par Francois) - pas de champ lettre de motivation, lettre non transmise",
     "date_postulation": "2026-07-13"
+  },
+  {
+    "url": "https://www.free-work.com/fr/tech-it/job-mission/data-scientist/295-data-scientist-expert-ia-generative-senior-claude-h-f",
+    "titre": "Data Scientist / Expert IA Générative - Senior Claude (Réf. 295)",
+    "employeur": "Nicholson SAS (client final : grand groupe du secteur de l'énergie)",
+    "lieu": "Nanterre, Île-de-France (hybride, 2 jours/semaine sur site)",
+    "source": "free-work",
+    "secteur": "prive",
+    "score_agent": 9,
+    "statut": "candidature prête",
+    "date_trouvee": "2026-07-27"
+  },
+  {
+    "url": "https://www.free-work.com/fr/tech-it/job-mission/consultant-en-architecture/senior-ai-technical-lead-ai-architecture-enablement-governance",
+    "titre": "Senior AI Technical Lead - AI Architecture, Enablement & Governance",
+    "employeur": "NOVAMINDS",
+    "lieu": "Île-de-France (télétravail partiel)",
+    "source": "free-work",
+    "secteur": "prive",
+    "score_agent": 8,
+    "statut": "candidature prête",
+    "date_trouvee": "2026-07-27"
+  },
+  {
+    "url": "https://www.free-work.com/fr/tech-it/job-mission/architecte-de-base-de-donnees/ingenieur-architecte-ia-senior",
+    "titre": "Ingénieur / Architecte IA Senior - Agentic Factory",
+    "employeur": "WERIN GROUP DIGITAL",
+    "lieu": "Levallois-Perret, Île-de-France (télétravail partiel)",
+    "source": "free-work",
+    "secteur": "prive",
+    "score_agent": 8,
+    "statut": "candidature prête",
+    "date_trouvee": "2026-07-27"
   }
 ]
