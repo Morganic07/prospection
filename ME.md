@@ -56,3 +56,14 @@ Ingénieur (Centrale Nantes, ESIGELEC) + 25 ans d'expérience : aérospatial (Th
 | Retenir les offres co-fondateur | Risque financier non souhaité |
 | Marquer comme postulé sans confirmation de soumission | Vérifier le message de confirmation ATS avant de mettre à jour |
 | Mettre les points de friction PAR ÉCRIT dans les mails pro (frais, salaire, griefs, dossiers morts) | Politique de François (2026-07-27) : pas de frontal, il n'est pas juriste et ne veut pas passer pour un « chieur ». À l'écrit : posture positive et orientée service (« comment puis-je aider ? »). Les leviers de négociation se gardent pour l'ORAL. Claude peut et doit dire les choses crûment à François en privé ; c'est François qui décide ensemble avec lui quand et comment utiliser chaque levier. |
+
+## 🧵 L'histoire à raconter (OBLIGATOIRE dans tout CV/candidature technique)
+
+**Le récit vrai : François code depuis ses 14 ans et n'a JAMAIS arrêté.** Toute présentation qui laisse déduire « dev jusqu'en 2005, puis manager, puis IA en 2024 » est FAUSSE par omission et fait perdre des missions (cas WERIN, 27/07/2026 : refus « profil pas assez développeur » alors que le fil existait dans le git).
+
+Les preuves du fil continu, à mobiliser selon le contexte :
+- 1999-2005 : dev embarqué C professionnel chez Thales, brevet US 20020041203 A1.
+- 2005-2023 (années management) : formation diplômante ISAE-SUPAERO développement logiciel embarqué EN COURS DE CARRIÈRE (2012-2013), certificat ENSTA, projets perso versionnés : scraper Binance (2020, public), robots de trading algorithmique (2023-2024), fork Quivr (2023).
+- 2024-2026 : 40+ dépôts en 2 ans, app.deers.fr et chat.deers.fr en prod, serveurs MCP, plugins Claude Code publics, installeur Apple Silicon. Claude Code/Cursor quotidiens.
+
+Règles : (1) mission technique → titre « Développeur & Architecte », jamais « Architecte » seul ni « Direction » ; (2) réalisations à la première personne « conçu ET codé par moi » + stack ; (3) vérifier quel CV le recruteur VOIT réellement (sur Free-work le CV partagé CVthèque part automatiquement en plus du CV adapté) ; (4) les 18 ans ArianeGroup/Safran se compressent en un bloc, jamais en tête. Modèle de référence : `lettres/2026-07-27-cv-cvtheque-freework-dev-architecte.md`.
