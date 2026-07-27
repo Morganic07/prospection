@@ -3,7 +3,7 @@
 > ✅ **Déployé le 2026-07-27** par Claude (extension Chrome). Adaptations : titres limités à 50 caractères
 > sur les deux plateformes et intro Collective à 500 caractères → versions condensées (détail dans
 > `Strategie/history.md`). Photo Malt/LinkedIn chargée sur Collective. Catégorie Malt = Coach Agile,
-> dispo 3 j/sem, TJM inchangé.
+> dispo « À temps plein » (choix final de François), TJM inchangé.
 
 Objectif : aligner les deux profils sur le créneau « adoption du développement
 assisté par IA par les équipes de dev » (celui des missions Geopost et

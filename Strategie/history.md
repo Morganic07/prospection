@@ -81,7 +81,7 @@ les titres sont limités à **50 caractères sur les deux plateformes** et l'int
   Python, ML&DL, NLP, Langchain, Hugging Face, Data science, Pytorch, Docker, Kubernetes.
 - Catégorie : « Coach Agile » (Principal). ⚠️ A remplacé les 3 anciennes (Architecte & Urbaniste SI,
   Ingénieur IA, Tech Executive) — à réévaluer si besoin.
-- Disponibilité : « 3 jours par semaine » (compatible missions 2 j/sem type Geopost).
+- Disponibilité : « 3 jours par semaine », puis corrigée le jour même à « À temps plein » à la demande de François.
 - TJM inchangé (1 100 €/j affiché).
 
 Objectif : capter d'autres missions du créneau Geopost / Tenth Revolution.
