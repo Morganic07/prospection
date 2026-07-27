@@ -55,3 +55,4 @@ Ingénieur (Centrale Nantes, ESIGELEC) + 25 ans d'expérience : aérospatial (Th
 | Stocker ou manipuler des identifiants (impots.gouv, FranceConnect) | Jamais — clic final laissé à l'utilisateur |
 | Retenir les offres co-fondateur | Risque financier non souhaité |
 | Marquer comme postulé sans confirmation de soumission | Vérifier le message de confirmation ATS avant de mettre à jour |
+| Mettre les points de friction PAR ÉCRIT dans les mails pro (frais, salaire, griefs, dossiers morts) | Politique de François (2026-07-27) : pas de frontal, il n'est pas juriste et ne veut pas passer pour un « chieur ». À l'écrit : posture positive et orientée service (« comment puis-je aider ? »). Les leviers de négociation se gardent pour l'ORAL. Claude peut et doit dire les choses crûment à François en privé ; c'est François qui décide ensemble avec lui quand et comment utiliser chaque levier. |
