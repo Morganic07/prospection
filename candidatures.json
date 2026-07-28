@@ -2956,8 +2956,9 @@
     "source": "free-work",
     "secteur": "prive",
     "score_agent": 9,
-    "statut": "candidature prête",
-    "date_trouvee": "2026-07-28"
+    "statut": "postulé",
+    "date_trouvee": "2026-07-28",
+    "date_postulation": "2026-07-28"
   },
   {
     "url": "https://www.free-work.com/fr/tech-it/job-mission/architecte-de-base-de-donnees/architecte-ai",
@@ -2967,8 +2968,9 @@
     "source": "free-work",
     "secteur": "prive",
     "score_agent": 8,
-    "statut": "candidature prête",
-    "date_trouvee": "2026-07-28"
+    "statut": "postulé",
+    "date_trouvee": "2026-07-28",
+    "date_postulation": "2026-07-28"
   },
   {
     "url": "https://carrieres.econocom.com/offres-emploi/ (réf. jvi4ah624b - Consultants seniors IA agentique, vue sur Free-work le 27/07)",
@@ -2978,8 +2980,9 @@
     "source": "free-work",
     "secteur": "prive",
     "score_agent": 8,
-    "statut": "candidature prête",
-    "date_trouvee": "2026-07-28"
+    "statut": "postulé",
+    "date_trouvee": "2026-07-28",
+    "date_postulation": "2026-07-28"
   },
   {
     "url": "https://www.free-work.com/fr/tech-it/job-mission/lead-developer/tech-lead-agentic-ai-ia-generative-h-f",
@@ -2989,7 +2992,8 @@
     "source": "free-work",
     "secteur": "prive",
     "score_agent": 7,
-    "statut": "candidature prête",
-    "date_trouvee": "2026-07-28"
+    "statut": "postulé",
+    "date_trouvee": "2026-07-28",
+    "date_postulation": "2026-07-28"
   }
 ]
