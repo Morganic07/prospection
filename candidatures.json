@@ -2947,5 +2947,49 @@
     "statut": "refusé",
     "date_trouvee": "2026-07-27",
     "date_postulation": "2026-07-27"
+  },
+  {
+    "url": "https://www.free-work.com/fr/tech-it/job-mission/data-engineer/alsl-lead-agentic-ai-engineer",
+    "titre": "Lead Agentic AI Engineer",
+    "employeur": "Pickmeup (client final : éditeur de contenu / média français à forte audience)",
+    "lieu": "Paris (télétravail partiel)",
+    "source": "free-work",
+    "secteur": "prive",
+    "score_agent": 9,
+    "statut": "candidature prête",
+    "date_trouvee": "2026-07-28"
+  },
+  {
+    "url": "https://www.free-work.com/fr/tech-it/job-mission/architecte-de-base-de-donnees/architecte-ai",
+    "titre": "Architecte AI (Agentic AI Blueprint)",
+    "employeur": "VISIAN",
+    "lieu": "Paris (télétravail partiel)",
+    "source": "free-work",
+    "secteur": "prive",
+    "score_agent": 8,
+    "statut": "candidature prête",
+    "date_trouvee": "2026-07-28"
+  },
+  {
+    "url": "https://carrieres.econocom.com/offres-emploi/ (réf. jvi4ah624b - Consultants seniors IA agentique, vue sur Free-work le 27/07)",
+    "titre": "Consultant senior spécialisé en IA agentique",
+    "employeur": "Econocom Infogérance et Systèmes",
+    "lieu": "Bois-Colombes, Île-de-France",
+    "source": "free-work",
+    "secteur": "prive",
+    "score_agent": 8,
+    "statut": "candidature prête",
+    "date_trouvee": "2026-07-28"
+  },
+  {
+    "url": "https://www.free-work.com/fr/tech-it/job-mission/lead-developer/tech-lead-agentic-ai-ia-generative-h-f",
+    "titre": "Tech Lead - Agentic AI / IA générative",
+    "employeur": "Softcorp (client final : grand groupe bancaire international, Securities Services)",
+    "lieu": "Île-de-France (télétravail partiel, déplacements ponctuels)",
+    "source": "free-work",
+    "secteur": "prive",
+    "score_agent": 7,
+    "statut": "candidature prête",
+    "date_trouvee": "2026-07-28"
   }
 ]
