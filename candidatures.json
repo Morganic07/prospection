@@ -2673,13 +2673,14 @@
     "source": "linkedin",
     "secteur": "prive",
     "score_agent": 7,
-    "statut": "candidature prête",
+    "statut": "abandonné",
     "description": "Architecte IA/GEN AI. Capgemini. Data Architects drive change that creates business opportunity through data driven insights. Architects shape and translate Business strategy to data products and needs into realisable, sustainable technology solutions. Architects take end-to-end solution delivery ownership from idea to benefits delivery. Managing Data Architect: design, deliver and manage complete data architecture solutions ; demonstrate leadership of topics in the architect community ; work as a stream lead at CIO or CTO level for an internal or external client ; lead Capgemini operations relating to market development and/or service delivery excellence ; role model in their local community. Certification: preferably Capgemini Architects certification level 2 or above, relevant data architecture certifications, TOGAF 9 or equivalent.",
     "date_trouvee": "2026-06-25",
     "lettre_pdf": "lettres/2026-06-25-architecte-ia-gen-ai.pdf",
     "cv_pdf": "lettres/2026-06-25-architecte-ia-gen-ai-cv.pdf",
     "canal": "ats",
-    "apply_url": "https://careers.capgemini.com/job/Issy-les-Moulineaux-Architecte-IAGEN-AI/1202385401/"
+    "apply_url": "https://careers.capgemini.com/job/Issy-les-Moulineaux-Architecte-IAGEN-AI/1202385401/",
+    "notes": "Offre fermee le 22/07/2026 (constat du 29/07), candidature jamais deposee."
   },
   {
     "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/ingenieure-ia---viginum-hf-reference-2026-2302013/",
@@ -3020,5 +3021,17 @@
     "date_trouvee": "2026-07-29",
     "notes": "Scale-up FR business planning. Role FDE explicite. Cible 2-5 ans exp (surqualification assumee dans la lettre). 180 candidats au 29/07. Depot via Lever: https://jobs.lever.co/pigment/a1be33de-4f92-4a74-9ea2-30965b384666/apply",
     "date_postulation": "2026-07-29"
+  },
+  {
+    "url": "https://www.linkedin.com/jobs/view/4443682868",
+    "titre": "AI Engineering Coach (F/H)",
+    "employeur": "Seequalis",
+    "lieu": "Courbevoie (hybride)",
+    "source": "linkedin",
+    "secteur": "prive",
+    "score_agent": 9,
+    "statut": "candidature prête",
+    "date_trouvee": "2026-07-29",
+    "notes": "Cabinet conseil groupe Everience, 80 consultants. Fiche quasi sur mesure: adoption dev augmente IA, Claude Code/Cursor, BMAD cite, playbooks, coaching, avant-vente. 2 candidats au 29/07 10h. Easy Apply. Recruteuse: Mai Soumare."
   }
 ]
