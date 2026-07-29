@@ -42,3 +42,8 @@ Précision de François (accord convenu avec Elsa, non reflété dans le fil Gma
 1. **Entretien 1 le mercredi 15/07 14h30-15h45 EN VISIO** (François en congés 09-24/07) : parcours + cas pratique travaillé ensemble ; un **cas écrit à réaliser chez soi** est transmis à l'issue.
 2. **Rencontre en présentiel ensuite** (entretien 2, 45 min, avec le responsable du département ou son adjoint — Nathanaël Romano ou Ishan Bhojwani), après le retour de congés.
 Réponse définitive visée par la DINUM : **fin juillet**. Brouillon Gmail préparé pour demander à Elsa le lien visio du 15/07 (verrouille le format par écrit). ⚠️ L'invitation agenda du 15/07 porte toujours l'adresse Ségur en lieu — à ignorer si la visio est confirmée.
+
+## 2026-07-29 — REFUS : Architecte de solution, département IA dans l'État
+- Mail d'Elsa Le Duigou (10h10, en réponse à la relance de François du 28/07) : « après une réflexion collective et une comparaison des profils, nous avons finalement fait le choix de retenir une autre candidature ». Le dernier entretien avec Nathanaël/Ishan évoqué fin juillet n'a donc pas eu lieu.
+- Porte laissée ouverte : « si un autre poste correspond à ton profil (notamment vis-à-vis de tes connaissances d'acheteur), je n'hésiterai pas à te recontacter ». À noter : c'est le profil ACHETEUR qui a retenu son attention pour la suite.
+- Statut candidatures.json : entretien -> refusé. Pas de relance à programmer.

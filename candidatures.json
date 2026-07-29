@@ -2460,7 +2460,7 @@
     "source": "csp",
     "secteur": "public",
     "score_agent": 9,
-    "statut": "entretien",
+    "statut": "refusé",
     "description": "Architecte de Solutions IA - Accompagnement ministériel H/F. DINUM (Direction Interministérielle du Numérique), Département Intelligence artificielle dans l'État, Pôle Accompagnement IA, 20 avenue de Ségur 75007 Paris. Cat A, télétravail possible, date limite 12/07/2026. Mission : accompagner les ministères dans l'intégration technique de solutions d'IA dans leurs SI, du cadrage architectural à la mise en production, sur des sujets à fort enjeu public (traitement de dossiers complexes, interrogation de corpus juridiques massifs, transcription de réunions, extraction d'informations dans documents administratifs). Vous intervenez auprès des équipes ministérielles pour transformer des cas d'usage en solutions opérationnelles, en garantissant l'adoption des briques mutualisées du socle IA de l'État et l'interopérabilité. Profil : Bac+5 ingénierie/informatique/architecture SI/data science ; solide expérience en architecture de SI ; maîtrise des composantes techniques de l'IA générative (APIs LLM, RAG, orchestration, évaluation) ; environnements complexes (contraintes techniques, organisationnelles, sécurité). Expérience secteur public un plus. CV + lettre de motivation obligatoires.",
     "date_trouvee": "2026-06-25",
     "lettre_pdf": "lettres/2026-06-25-architecte-de-solutions-ia-accompagnement-ministeriel-h-f.pdf",
