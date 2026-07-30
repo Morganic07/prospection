@@ -3034,5 +3034,41 @@
     "date_trouvee": "2026-07-29",
     "notes": "Cabinet conseil groupe Everience, 80 consultants. Fiche quasi sur mesure: adoption dev augmente IA, Claude Code/Cursor, BMAD cite, playbooks, coaching, avant-vente. 2 candidats au 29/07 10h. Easy Apply. Recruteuse: Mai Soumare.",
     "date_postulation": "2026-07-30"
+  },
+  {
+    "url": "https://www.linkedin.com/jobs/view/4446058633",
+    "titre": "Head of AI Delivery",
+    "employeur": "Rakam AI",
+    "lieu": "Paris (hybride)",
+    "source": "linkedin",
+    "secteur": "prive",
+    "score_agent": 8,
+    "statut": "candidature prête",
+    "date_trouvee": "2026-07-30",
+    "notes": "Startup usine a systemes IA pour SaaS B2B. 70k fixe + variable OTE 90k + BSPCE, trajectoire COO. 36 candidats au 30/07. Easy Apply. Process: CEO Jean en R1."
+  },
+  {
+    "url": "https://www.linkedin.com/jobs/view/4446037238",
+    "titre": "Consulting Manager - Stratégie IA Gen & Agents AI",
+    "employeur": "WEnvision",
+    "lieu": "Neuilly-sur-Seine (2j TT)",
+    "source": "linkedin",
+    "secteur": "prive",
+    "score_agent": 8,
+    "statut": "candidature prête",
+    "date_trouvee": "2026-07-30",
+    "notes": "Cabinet conseil groupe SFEIR. Positionnement identique au sien (copilotes utiles vs POC jetables). 41 candidats au 30/07. Easy Apply. R1: Claire-Gil Maumy (TA)."
+  },
+  {
+    "url": "https://www.linkedin.com/jobs/view/4446573481",
+    "titre": "Head of AI Ops",
+    "employeur": "Pelico",
+    "lieu": "Paris (hybride)",
+    "source": "linkedin",
+    "secteur": "prive",
+    "score_agent": 9,
+    "statut": "candidature prête",
+    "date_trouvee": "2026-07-30",
+    "notes": "Scale-up orchestration manufacturing (72 MUSD leves, clients Airbus/Safran/Daikin). Transformation agent-first interne, AIgent Hub, RAG/MCP exiges. 36 candidats au 30/07. Depot: careers.pelico.io (Teamtailor)."
   }
 ]
