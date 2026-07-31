@@ -6,6 +6,10 @@
 - **Lecture** : la réponse d'Aurore à la proposition d'aide du 27/07 arrive sous forme d'action concrète : le mini-CV est vraisemblablement la pièce qu'elle présentera au client Thales. Le cc Maxence + Yuna officialise la mobilisation. **Le levier contrat (mission staffée → contrat, cf. appel Yuna du 29/07) passe par ce RDV** : mini-CV à soigner et à rendre dans la journée.
 - **Actions** : (1) mini-CV à formaliser aujourd'hui sur le template Slides — angle Thales (8 ans de maison 1999-2007, avionique/systèmes d'atterrissage) ; (2) préparer le brief en amont du RDV dès qu'Aurore envoie les infos poste.
 
+## 2026-07-31 après-midi — MINI-CV LIVRÉ À AURORE (demande du matin soldée le jour même)
+- **Slide reportée par François dans le document d'Aurore** (mini_cv_François_Pina.pptx sur son Drive) : version finale avec photo ronde, logos clients (iliad, DGFiP, ITrust, DEERS) et ligne Thales.
+- **Mail de confirmation ENVOYÉ à Aurore** (réponse au fil « UPDATE THALES et Mini cv », sans cc) : modifications visibles dans le doc, disponibilité pour ajuster, « je me tiens prêt » pour le RDV client de la semaine prochaine. **Balle chez Aurore : créneaux du RDV client Thales.**
+
 ## 2026-06-09 — Entretien RH (Yuna Bellec, HRBP)
 Visio, préfiltre. Issue très positive (>30 min). Suites annoncées : test orienté développeur logiciel + 2e entretien avec élargissement vers l'architecture IA. François opte pour CDI (vs freelance). Rému : Devoteam annonce ~90 k€ en point de départ, Yuna encourage à négocier à la hausse (plancher RH, pas plafond). Tutoiement établi avec Yuna.
 
