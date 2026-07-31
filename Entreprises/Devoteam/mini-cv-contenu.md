@@ -1,4 +1,4 @@
-# Mini-CV — François PINA (contenu à coller dans mini_cv_François_Pina.pptx)
+# Mini-CV : François PINA (contenu à coller dans mini_cv_François_Pina.pptx)
 
 > Demandé par Aurore le 2026-07-31 (tâche Google Docs, « ce jour »).
 > Slides : https://docs.google.com/presentation/d/1q81hoFVQH3cFs3Ftj4fMeE7ako8sXvgD/edit
