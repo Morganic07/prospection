@@ -1,5 +1,11 @@
 # Devoteam AI Apps — Historique
 
+## 2026-07-31 09:23 — 2 mails d'Aurore : Thales avance (RDV client semaine prochaine), mini-CV demandé POUR AUJOURD'HUI
+- **Mail 1 (« UPDATE THALES et Mini cv à formuler », cc Maxence + Yuna)** : suite à l'appel de François avec Yuna du 30/07. Aurore se dit « entièrement mobilisée », **le RDV client Thales devrait se tenir la semaine prochaine** (semaine du 3 août). Un échange en amont décrira le poste : c'est du **gré à gré hors plateformes, il n'existe pas de fiche de poste écrite** ; Aurore travaille le sujet avec un collègue commercial du périmètre. Les créneaux étaient espérés cette semaine mais **le client tarde** (impératifs divers). Elle tient François informé « dans les plus brefs délais ».
+- **Mail 2 (notification Google Docs, 09:14)** : Aurore assigne une tâche à François sur `mini_cv_François_Pina.pptx` (Slides, id `1q81hoFVQH3cFs3Ftj4fMeE7ako8sXvgD`) : « sur la base de ce template pourrais tu formaliser ton MINI CV **ce jour** s'il te plait ? ». C'est un nouveau document (mini-CV), distinct du dossier de compétences du 03/07.
+- **Lecture** : la réponse d'Aurore à la proposition d'aide du 27/07 arrive sous forme d'action concrète : le mini-CV est vraisemblablement la pièce qu'elle présentera au client Thales. Le cc Maxence + Yuna officialise la mobilisation. **Le levier contrat (mission staffée → contrat, cf. appel Yuna du 29/07) passe par ce RDV** : mini-CV à soigner et à rendre dans la journée.
+- **Actions** : (1) mini-CV à formaliser aujourd'hui sur le template Slides — angle Thales (8 ans de maison 1999-2007, avionique/systèmes d'atterrissage) ; (2) préparer le brief en amont du RDV dès qu'Aurore envoie les infos poste.
+
 ## 2026-06-09 — Entretien RH (Yuna Bellec, HRBP)
 Visio, préfiltre. Issue très positive (>30 min). Suites annoncées : test orienté développeur logiciel + 2e entretien avec élargissement vers l'architecture IA. François opte pour CDI (vs freelance). Rému : Devoteam annonce ~90 k€ en point de départ, Yuna encourage à négocier à la hausse (plancher RH, pas plafond). Tutoiement établi avec Yuna.
 
