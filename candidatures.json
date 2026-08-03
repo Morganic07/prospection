@@ -3124,8 +3124,9 @@
     "secteur": "prive",
     "score_agent": 6,
     "raison": "Poste de Senior Manager en cabinet : construction d'offre, avant-vente, reponses aux appels d'offres, delivery de missions de transformation IA. Le fond IA colle, mais la moitie du poste est du developpement commercial - or ME.md ecarte les postes a dominante BD sans ancrage technique. A arbitrer par Francois.",
-    "statut": "candidature prête",
+    "statut": "postulé",
     "date_trouvee": "2026-08-03",
-    "notes": "2 candidats au 03/08. 55 bd Haussmann Paris 8e, hybride. Depot SmartRecruiters oneclick : REFUSE EN 403 depuis le VPS (anti-bot) - a faire depuis le PC de Francois. Lettre + CV : lettres/2026-08-03-senior-manager-transformation-ia-luxe-retail-h-f*"
+    "notes": "2 candidats au 03/08. 55 bd Haussmann Paris 8e, hybride. DEPOSEE le 03/08 a 16h25 via SmartRecruiters oneclick depuis le PC (Dedenne) : le 403 anti-bot du VPS ne se reproduit PAS depuis penguin, le formulaire s'ouvre normalement. Formulaire complet : identite, email francois@deers.fr, ville, telephone, URL LinkedIn, CV et champ 'Message pour l'equipe de recrutement' (la lettre y a ete collee en entier, 1914 caracteres). Confirmation a l'ecran : 'Votre candidature a bien ete envoyee'. CV : lettres/2026-08-03-senior-manager-transformation-ia-luxe-retail-h-f-cv.pdf",
+    "date_postulation": "2026-08-03"
   }
 ]
