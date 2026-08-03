@@ -3074,5 +3074,57 @@
     "date_trouvee": "2026-07-30",
     "notes": "Scale-up orchestration manufacturing (72 MUSD leves, clients Airbus/Safran/Daikin). Transformation agent-first interne, AIgent Hub, RAG/MCP exiges. 36 candidats au 30/07. Depot: careers.pelico.io (Teamtailor).",
     "date_postulation": "2026-07-30"
+  },
+  {
+    "url": "https://www.linkedin.com/jobs/view/4444561439",
+    "titre": "Chef.fe de Projet Transformation IA F/H",
+    "employeur": "Colas Rail",
+    "lieu": "Puteaux (92), sur site, deplacements France et international",
+    "source": "linkedin",
+    "secteur": "prive",
+    "score_agent": 8,
+    "raison": "Role de chef d'orchestre transformation IA (cadrage de cas d'usage, business cases, KPI, adoption, formation des collaborateurs) : recouvre exactement la double posture architecte + formateur de Francois. Groupe Bouygues, environnement industriel proche de son ADN aerospatial. Reserves : poste sur site avec deplacements internationaux, cible 5-10 ans d'XP (FP en a 25, risque de surqualification percue), et non technique par construction.",
+    "statut": "candidature prête",
+    "date_trouvee": "2026-08-03",
+    "notes": "133 candidats au 03/08. Manager identifiee : Alexandra Mazard, Head of Digital Transformation & Innovation chez Colas Rail (LinkedIn alexandra-mazard, 2e degre, 2 relations communes). ATTENTION : le lien de candidature SAP SuccessFactors (colas.jobs.hr.cloud.sap, job 119664) renvoie 'You can t view this job because it s not available at this time' et l'offre est absente du moteur de recherche du portail Colas - canal de depot casse cote employeur au 03/08. Lettre + CV generes : lettres/2026-08-03-chef-fe-de-projet-transformation-ia-f-h*"
+  },
+  {
+    "url": "https://www.linkedin.com/jobs/view/4446584796",
+    "titre": "Consultant Transformation IA / AI Coding",
+    "employeur": "TechTribe",
+    "lieu": "Paris, hybride",
+    "source": "linkedin",
+    "secteur": "prive",
+    "score_agent": 9,
+    "raison": "Meilleur fit metier du lot : audit de maturite IA d'une codebase, deploiement d'agents de codegen en CI/CD et IDE, KPI de productivite, formation des equipes de dev - c'est le metier ClaudeCoder de Francois, chez une ESN partenaire directe d'Anthropic. Le filtre ecole d'ingenieur tombe passe 10 ans d'XP. Reserve : fourchette 60-90 k EUR, soit au mieux le niveau du package Devoteam deja signe.",
+    "statut": "candidature prête",
+    "date_trouvee": "2026-08-03",
+    "notes": "95 candidats au 03/08. Employeur reel non nomme dans l'annonce (mention 'Theodoer' = groupe Theodo, annonce portee par TechTribe). Depot = LinkedIn Easy Apply (clic et upload par Francois)."
+  },
+  {
+    "url": "https://www.linkedin.com/jobs/view/4446209138",
+    "titre": "Experienced AI adoption Lead",
+    "employeur": "Ayvens",
+    "lieu": "Paris (annonce LinkedIn) - a verifier, l'URL Workday pointe sur Madrid-Majadahonda",
+    "source": "linkedin",
+    "secteur": "prive",
+    "score_agent": 7,
+    "raison": "Poste d'adoption pure (programmes AI for All, acculturation, formations, gouvernance, pipeline de demandes IA, change management) chez un loueur de flottes du groupe Societe Generale : correspond au versant formateur et conduite du changement. Reserves : lieu ambigu (Paris vs Madrid), ATS Workday laborieux, dimension technique faible.",
+    "statut": "à postuler",
+    "date_trouvee": "2026-08-03",
+    "notes": "0 candidat au 03/08 (offre publiee le jour meme). Depot Workday : compte candidat obligatoire, handoff login Francois."
+  },
+  {
+    "url": "https://www.linkedin.com/jobs/view/4448168068",
+    "titre": "Senior Manager Transformation IA [Luxe-Retail] (H/F)",
+    "employeur": "Adone Conseil (groupe Magellan Partners)",
+    "lieu": "Paris, hybride",
+    "source": "linkedin",
+    "secteur": "prive",
+    "score_agent": 6,
+    "raison": "Poste de Senior Manager en cabinet : construction d'offre, avant-vente, reponses aux appels d'offres, delivery de missions de transformation IA. Le fond IA colle, mais la moitie du poste est du developpement commercial - or ME.md ecarte les postes a dominante BD sans ancrage technique. A arbitrer par Francois.",
+    "statut": "à postuler",
+    "date_trouvee": "2026-08-03",
+    "notes": "2 candidats seulement au 03/08 (offre publiee le matin meme). Depot SmartRecruiters (jobs.smartrecruiters.com/Magellan) : automatisable sans creation de compte."
   }
 ]
