@@ -3111,9 +3111,10 @@
     "secteur": "prive",
     "score_agent": 7,
     "raison": "Poste d'adoption pure (programmes AI for All, acculturation, formations, gouvernance, pipeline de demandes IA, change management) chez un loueur de flottes du groupe Societe Generale : correspond au versant formateur et conduite du changement. Reserves : lieu ambigu (Paris vs Madrid), ATS Workday laborieux, dimension technique faible.",
-    "statut": "candidature prête",
+    "statut": "postulé",
     "date_trouvee": "2026-08-03",
-    "notes": "0 candidat au 03/08 (offre publiee le jour meme). Le poste est OUVERT SUR 3 SITES : Madrid Majadahonda, PARIS, Amsterdam (verifie sur le portail Workday) - le doute sur la localisation est leve. Depot Workday : creation de compte candidat obligatoire des l'etape 1/7 (email + mot de passe), donc handoff. Lettre + CV : lettres/2026-08-03-experienced-ai-adoption-lead*"
+    "notes": "Poste ouvert sur TROIS sites dont Paris (Madrid Majadahonda, Paris, Amsterdam), ref Workday JR_10040589. DEPOSEE le 04/08 a 09h55 (compte candidat Workday cree par Francois le 03/08 au soir). Dossier complet : 4 experiences, formation Centrale Nantes, 4 competences, CV ET lettre de motivation (Workday demande explicitement la lettre en piece jointe, c'est la seule des 3 candidatures du lot ou elle part telle quelle). Email de contact francois@deers.fr. Docs : lettres/2026-08-03-experienced-ai-adoption-lead.pdf et -cv.pdf. Dossier FR assume alors que l'annonce est en anglais (arbitrage Francois).",
+    "date_postulation": "2026-08-04"
   },
   {
     "url": "https://www.linkedin.com/jobs/view/4448168068",
