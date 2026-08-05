@@ -99,6 +99,22 @@ Raccrocher. Ne confirmer aucune donnée personnelle (adresse, email, date de nai
 
 ---
 
+## SMS de reprise de contact (appel manqué)
+
+Le numéro est une ligne mobile AT&T : un SMS passe, et c'est un usage courant chez les recruteurs US. Règle : le premier SMS ne donne RIEN (pas d'email, pas de mention d'une candidature), on qualifie d'abord. L'email ne part qu'une fois l'interlocuteur identifié.
+
+SMS 1, à envoyer depuis le 06 79 37 05 05 :
+
+> Hello, this is François Pina. I missed a call from this number today. May I ask who this is and what it's regarding? I'm based in France (CET), happy to schedule a call. Best, François
+
+SMS 2, seulement après identification (recruteur nommé + société) :
+
+> Great to hear from you. Yes, I'm very interested. The best way to schedule is by email: francois@deers.fr. Mornings your time work well for me. Looking forward to it.
+
+Si la réponse est vague ou commerciale : ne plus répondre.
+
+---
+
 ## Antisèche des faits (ne pas se tromper au téléphone)
 
 | Fait | Valeur |
