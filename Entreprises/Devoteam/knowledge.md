@@ -25,3 +25,25 @@ Practice **AI Apps** de Devoteam (Levallois-Perret). Pitch : passer de l'expéri
 
 ## Pourquoi François colle à AI Apps
 Terrain exact : MLOps, RAG, agents, LLM on-prem, secteurs régulés (cyber/public/défense). Mission cible identifiée : **architecte end-to-end pricing dynamique en banque** (serving temps réel <200 ms, conformité DORA/RGPD, explicabilité). À éviter : pur dev applicatif sans composante archi/IA (cf. « revamping d'application » écarté).
+
+## Dates canoniques des documents Devoteam (validées par François le 05/08/2026)
+
+Référence unique pour mini CV (`mini_cv_François_Pina.pptx`) et dossier de compétences
+(`dossier_competences_François_Pina_ENRICHI.pptx`), après le travail de cohérence du 05/08
+(détail : cerveau, `projets/devoteam/livrables/20260805_reponses_dates_aurore.md`).
+
+**Réalisations phares (alignées dans les 2 documents)** :
+| Réalisation | Dates |
+|---|---|
+| Copilote IA parsing de logs de sécurité - ITrust (« acteur télécom ») | 02/11/2025 - 30/07/2026 |
+| Serving LLM souverain on-premise - iTrust / Groupe iliad (« éditeur cybersécurité ») | 01/02/2026 - 30/07/2026 |
+| Moteur de recherche documentaire souverain - DGFiP (« administration centrale ») | POC 01/06/2026 - 30/06/2026 |
+| Plateforme agentique & serveurs MCP - DEERS (mini CV uniquement) | 05/01/2026 - 30/07/2026 |
+
+- **Toutes les fins au 30/07/2026 sont voulues** : veille du CDI Devoteam (03/08/2026), François en attente de sa première mission. Ne pas « corriger » en « présent ».
+- Les dates de début (copilote nov. 2025, serving LLM fév. 2026) incluent des phases de cadrage antérieures aux premières traces du cerveau (repo itrust : 16/03/2026) : les dates de François font foi.
+- Le CV de candidature (`lettres/2026-05-23-ai-architect-cv.pdf`) ne contient aucune de ces réalisations : aucune contradiction possible avec l'ATS Devoteam.
+
+**Expériences - socle validé** : Thales 1999-2005 puis 2005-2007, Safran 2009-2012 puis 2012-2015, ArianeGroup 2016-2020 puis 2020-2023, DEERS fondée 05/2024. Le CV envoyé le 23/05 portait un décalage d'un an (Thales PLM « 2005-2009 », Safran DTPM « 2011-2015 »), erreur reconnue par François : dossier et LinkedIn ont les bonnes dates.
+
+**Écarts résiduels laissés au choix de François (au 05/08 soir)** : débuts CTO nocodeia+ (slide 1 dossier « 2024 », page 3 « 01/07/2025 », mini CV/LinkedIn « janvier 2026 ») et Formateur DEERS (« 2024 » / « 01/05/2025 » / « janvier 2026 ») ; coquille mini CV « 0102:2026 » à corriger en « 01:02:2026 ».
