@@ -25,7 +25,7 @@ esac
 # souvent dans ~/.claude/jobs/<id>/tmp/, qui doit rester controle.
 case "$FILE" in
   */.claude/hooks/*|*/.claude/skills/*|*/.claude/projects/*|*/skills/*|*/memory/*|*/inbox/*|*/Activity/*|/srv/cerveaux/chat/*) exit 0 ;;
-  *CLAUDE.md|*ME.md|*TOOLS.md|*README*|*GUIDE*|*COWORK*|*INDEX.md|*knowledge.md|*history*.md|*MEMORY.md) exit 0 ;;
+  *CLAUDE.md|*ME.md|*TOOLS.md|*README*|*GUIDE*|*COWORK*|*INDEX.md|*knowledge.md|*history*.md|*MEMORY.md|*profil_linkedin.md|*AGENTS.md) exit 0 ;;
 esac
 
 HITS=""
