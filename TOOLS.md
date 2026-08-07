@@ -23,6 +23,30 @@
 | Email direct | `scripts/create_draft.py` → brouillon Gmail → l'utilisateur envoie |
 | FranceConnect / impots.gouv.fr | **Auth manuelle uniquement** — jamais stocker identifiants |
 
+## Sortie IP résidentielle (tunnel Pi) — contre les 403 des ATS
+
+Depuis le 2026-08-07, le VPS peut sortir avec l'IP résidentielle de la maison
+(82.229.43.207, Free) au lieu de son IP OVH (37.59.110.43) que certains ATS
+bloquent (SmartRecruiters renvoyait 403 sur les pages de dépôt). Chaîne : tunnel
+SSH SOCKS vers le Pi de la maison (compte `vps@pi-maison`, via Tailscale, Pi
+relié en CPL filaire : 15-20 Mo/s, latence 9 ms).
+
+Usage, à la demande seulement (jamais de tunnel permanent) :
+
+```bash
+ssh -o BatchMode=yes -o ExitOnForwardFailure=yes -f -N -D 1081 vps@pi-maison
+curl --socks5-hostname localhost:1081 https://api.ipify.org   # doit rendre 82.229.x.x
+# navigateur Playwright : lancer Chromium avec --proxy-server=socks5://localhost:1081
+pkill -f "ssh.*-D 1081"    # TOUJOURS couper après usage
+```
+
+État des tests : IP résidentielle et SmartRecruiters homepage 200 validés
+(07/08, wifi puis filaire). **Pas encore testé sur un vrai dépôt de candidature**
+(page `/candidature/` d'un ATS jusqu'au clic final) : c'est le prochain test à
+faire, il peut invalider la règle « dépôts ATS impossibles depuis le VPS ».
+Infra documentée dans le cerveau : `projets/impression-vps-pi/` (accès SSH) et
+`projets/sauvegarde-vps-pi/` (le même lien sert à la sauvegarde nocturne).
+
 ## ATS connus par entreprise
 
 | Entreprise | ATS |
