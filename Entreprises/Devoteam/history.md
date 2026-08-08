@@ -1,5 +1,13 @@
 # Devoteam AI Apps — Historique
 
+## 2026-08-07 12:10 — Réponse d'Aurore : 4 missions sur la table, dispo demandée pour lundi 15h (mission 2)
+Réponse d'Aurore (cc Yuna, Maxence) au retour de François du matin même (11h59) sur la fiche THALES CortAIx. Message resté non lu jusqu'au scan du 08/08 (routine quotidienne) : action à ne pas manquer avant lundi.
+- **Mission 1, THALES CortAIx** : Aurore transmet les éléments de François à Thales, envisage de monter le rendez-vous la semaine prochaine (semaine du 10/08). Elle demande si François a des contraintes de planning.
+- **Mission 2, THALES au forfait Devoteam** : Aurore propose un point **lundi 10/08 à 15h** pour en dire plus et présenter le produit concerné. Demande de disponibilité.
+- **Mission 3, BNP** : Aurore avance sur plusieurs pistes, attend des retours côté budget et timing de démarrage avant de transmettre des fiches de poste. Rien à faire pour l'instant.
+- **Mission 4, Airbus Hélicoptères (nouvelle)** : présentation de l'offre Devoteam au client prévue le 4 septembre. Si accord, mission au forfait exclusif Devoteam AI Apps, réinstanciation on-premise de la plateforme agentique/GenAI avec personnalisation, démarrage visé en octobre, potentiellement menée en parallèle de la mission 2 Thales.
+- **Action requise de François** : répondre à Aurore pour confirmer sa disponibilité lundi 15h (mission 2) et indiquer ses contraintes de planning pour le rendez-vous Thales de la semaine prochaine (mission 1). Événement calendrier créé le 08/08 pour ne pas rater la fenêtre avant lundi.
+
 ## 2026-07-31 09:23 — 2 mails d'Aurore : Thales avance (RDV client semaine prochaine), mini-CV demandé POUR AUJOURD'HUI
 - **Mail 1 (« UPDATE THALES et Mini cv à formuler », cc Maxence + Yuna)** : suite à l'appel de François avec Yuna du 30/07. Aurore se dit « entièrement mobilisée », **le RDV client Thales devrait se tenir la semaine prochaine** (semaine du 3 août). Un échange en amont décrira le poste : c'est du **gré à gré hors plateformes, il n'existe pas de fiche de poste écrite** ; Aurore travaille le sujet avec un collègue commercial du périmètre. Les créneaux étaient espérés cette semaine mais **le client tarde** (impératifs divers). Elle tient François informé « dans les plus brefs délais ».
 - **Mail 2 (notification Google Docs, 09:14)** : Aurore assigne une tâche à François sur `mini_cv_François_Pina.pptx` (Slides, id `1q81hoFVQH3cFs3Ftj4fMeE7ako8sXvgD`) : « sur la base de ce template pourrais tu formaliser ton MINI CV **ce jour** s'il te plait ? ». C'est un nouveau document (mini-CV), distinct du dossier de compétences du 03/07.
