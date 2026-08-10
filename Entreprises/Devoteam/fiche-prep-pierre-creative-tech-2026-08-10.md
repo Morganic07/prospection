@@ -11,7 +11,7 @@
 | 1 | **Aurore Bourçois** | Business manager, porte les 4 missions | fait, 10/08 15h00 |
 | 2 | **Pierre** | Devoteam, entité **Creative Tech**, manager de Michel | **10/08 17h30** |
 | 3 | **Michel** | Devoteam, senior, a déjà beaucoup échangé avec le client. Présente le produit, l'organisation, la méthodologie | à caler demain ou après-demain (11 ou 12/08) |
-| 4 | **Olivier Albez** | Côté client (Thales / CortAIx). L'entretien qui compte | cette semaine si Michel est vu à temps (dixit Aurore) |
+| 4 | **Olivier Albiez** | Côté client (Thales / CortAIx). L'entretien qui compte | cette semaine si Michel est vu à temps (dixit Aurore) |
 
 Michel joue le rôle de **briefeur interne**, pas d'interlocuteur client. Aurore l'a dit
 explicitement, le but est de réussir l'entretien avec Olivier.
@@ -34,7 +34,7 @@ explicitement, le but est de réussir l'entretien avec Olivier.
 
 1. **Le produit** : c'est quoi, à quel stade (POC, en production, à refondre), qui l'a écrit,
    quelle stack ? Ce que Creative Tech y a déjà livré.
-2. **L'organisation Thales en face** : qui est Olivier Albez dans CortAIx (rôle, périmètre), qui
+2. **L'organisation Thales en face** : qui est Olivier Albiez dans CortAIx (rôle, périmètre), qui
    décide du staffing, qui d'autre sera dans la boucle ?
 3. **La squad à monter** : combien de personnes visées, sur quel périmètre, est-ce qu'on recrute
    avec le client ou est-ce qu'on hérite d'une équipe existante ? Quel calendrier de montée en charge ?
@@ -74,4 +74,4 @@ Ne pas dérouler le CV. Trois phrases suffisent :
 - Un passage du call est resté incompris à la transcription (« une plus grande entité chez les
   bottines ») : entité Devoteam ou Thales non identifiée, à faire préciser.
 - Nom de famille de Pierre et de Michel : inconnus.
-- Orthographe d'Olivier Albez : non vérifiée.
+- Orthographe d'Olivier Albiez : non vérifiée.
