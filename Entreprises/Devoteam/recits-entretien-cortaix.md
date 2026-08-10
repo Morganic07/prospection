@@ -77,3 +77,43 @@ GADIRU contredit la phrase suivante.
   raconté.
 - **Honnêteté à tenir** : les tests sont pratiqués systématiquement, mais le cycle TDD strict est
   une pratique en cours de remise en route, pas dix ans de rituel quotidien. Ne pas bluffer.
+
+## Précisions données par François le 10/08 au soir (à ne pas déformer)
+
+### La chaîne d'outillage réelle chez Safran
+
+| Rôle | Outil |
+|---|---|
+| Exigences | **DOORS** |
+| Traçabilité et **couverture des exigences** | **Reqtify** |
+| Vecteurs de test décrivant le comportement | écrits par des **équipes indépendantes** |
+| Gestion de configuration | **Synergy** |
+
+Contexte : **atelier de développement G4+** chez Safran (définition exacte à préciser par François :
+atelier logiciel interne, référentiel, ou génération de calculateur ?).
+
+**⚠️ Nuance à tenir absolument : ce n'était PAS du TDD.** Les vecteurs décrivaient le comportement
+attendu, mais ils étaient réalisés par des équipes indépendantes, comme l'exige la DO-178B en
+DAL A. Objectif : la **preuve**, pas la conception. Le TDD, lui, fait écrire le test au développeur
+avant son code, pour obtenir un retour immédiat sur le découpage, en acceptant le risque qu'il teste
+ses propres angles morts. Présenter les vecteurs G4+ comme du TDD serait faux et se verrait
+immédiatement face à un coach craft.
+
+**Ce qui reste vrai et transposable** : la description du comportement existe avant le code. Qui
+l'écrit dépend de ce qu'on cherche, la preuve ou la vitesse de conception.
+
+### Les deux angles forts que ça donne
+
+1. **La couverture des exigences comme « autre schéma »** (réponse à la question bloquante
+   d'Olivier) : Reqtify mesurait quelle exigence est vérifiée par quel test, et ce qui reste
+   orphelin. Ce n'est plus une théorie, c'est un outil pratiqué.
+2. **L'analyse d'impact**, l'angle le plus original du dossier : avec la traçabilité tenue, une
+   exigence qui change dit immédiatement quels tests rejouer. Le logiciel non certifié a gagné en
+   vitesse et perdu ça : on relance toute la suite parce qu'on ne sait plus ce qui dépend de quoi.
+   Ouvre directement sur le Model-Based Testing d'Olivier (Smartesting), où le modèle qui change
+   régénère les tests.
+
+### La question à lui poser sur ce terrain
+
+« Sur des projets où l'indépendance de vérification est imposée, comment vous articulez ça avec le
+TDD ? » C'est une vraie tension, rarement résolue, et elle est pile dans son domaine.
