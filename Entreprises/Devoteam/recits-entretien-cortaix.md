@@ -89,8 +89,8 @@ GADIRU contredit la phrase suivante.
 | Vecteurs de test décrivant le comportement | écrits par des **équipes indépendantes** |
 | Gestion de configuration | **Synergy** |
 
-Contexte : **atelier de développement G4+** chez Safran (définition exacte à préciser par François :
-atelier logiciel interne, référentiel, ou génération de calculateur ?).
+Contexte : **atelier de développement G4+**, l'**atelier logiciel interne de Safran** (confirmé par
+François le 10/08).
 
 **⚠️ Nuance à tenir absolument : ce n'était PAS du TDD.** Les vecteurs décrivaient le comportement
 attendu, mais ils étaient réalisés par des équipes indépendantes, comme l'exige la DO-178B en
