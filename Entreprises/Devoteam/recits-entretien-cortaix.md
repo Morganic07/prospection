@@ -17,8 +17,9 @@
 **Il couvre les trois axes à lui seul.** Faits donnés par François :
 
 - Équipement **GADIRU**, chez **Safran**, niveau **DAL A** (le plus critique : défaillance
-  catastrophique). Conséquences normatives : couverture **MC/DC**, traçabilité bidirectionnelle
-  exigence vers vérification, indépendance exigée sur une partie des objectifs.
+  catastrophique), sous **DO-178B** (confirmé par François le 10/08). Conséquences normatives :
+  **critère d'arrêt à 100 % de couverture MC/DC**, traçabilité bidirectionnelle exigence vers
+  vérification, indépendance exigée sur une partie des objectifs.
 - **Cycle de développement itératif et incrémental**, avec des **développeurs internes ET des
   fournisseurs**, pour raccourcir les cycles.
 - Le compromis trouvé : **assumer une dette documentaire** pendant les itérations, à condition que
@@ -34,15 +35,18 @@
   intérêts qui divergent.
 - Axe 3 : la vérification comme discipline contractuelle, et la réponse à la question du recul.
 
-**La chute, qui répond au critère bloquant sur la couverture** : ne pas piloter par un pourcentage
-de lignes. En DAL A la question est de savoir si chaque exigence est vérifiée et si la structure du
-code a été exercée au niveau que la criticité impose. Le MC/DC couvre les conditions, pas les
-lignes. Réflexe conservé aujourd'hui sur du logiciel non certifié : piloter par le risque et la
-traçabilité, pas par un taux.
+**La chute, qui répond au critère bloquant sur la couverture** (formulation corrigée le 10/08 après
+précision de François, l'ancienne version se contredisait) : commencer par le régime, pas par le
+refus du chiffre. En DAL A le critère d'arrêt EST 100 % de MC/DC, et ça ne se discute pas. Le point
+qui compte est ce que ce chiffre veut dire : **les tests sont dérivés des exigences, et la
+couverture structurelle sert de révélateur**. Ce qui reste non couvert est soit un test manquant,
+soit une exigence manquante, soit du code mort ou désactivé à justifier. Le pourcentage est une
+conséquence, pas un objectif. Hors certification : garder le raisonnement, abandonner le chiffre
+unique, moduler par criticité, et traiter un trou de couverture comme une question à instruire
+plutôt que comme un score à remonter.
 
-**⚠️ À vérifier avant de le raconter** : **DO-178B ou DO-178C** ? La C est parue fin 2011. Si le
-programme a démarré avant, c'était la B. Devant un public aéronautique, la nuance s'entend. En cas
-de doute, dire « DO-178 » et laisser l'interlocuteur préciser.
+**⚠️ Piège de formulation** : ne JAMAIS ouvrir par « je ne pilote pas par un pourcentage », la
+GADIRU contredit la phrase suivante.
 
 ## Axe 1, stratégie d'apprentissage : les autres munitions
 
