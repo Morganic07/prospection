@@ -1,7 +1,7 @@
 # Fiche de prep : appel Pierre (Devoteam Creative Tech) - lundi 10/08/2026 17h30
 
-> Préparée après le call Aurore de 15h00 (15 min). Appel téléphonique, c'est Pierre qui appelle
-> (à confirmer : le point n'a pas été tranché explicitement en fin de call).
+> Préparée après le call Aurore de 15h00 (15 min). Appel téléphonique, **c'est Pierre qui appelle**
+> (confirmé par François après le call).
 > Objectif de l'appel : **collecter du contexte**, pas se vendre. Pierre est un interne Devoteam.
 
 ## La chaîne, et où se situe cet appel
