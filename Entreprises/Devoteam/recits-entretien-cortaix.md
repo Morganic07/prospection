@@ -117,3 +117,87 @@ l'écrit dépend de ce qu'on cherche, la preuve ou la vitesse de conception.
 
 « Sur des projets où l'indépendance de vérification est imposée, comment vous articulez ça avec le
 TDD ? » C'est une vraie tension, rarement résolue, et elle est pile dans son domaine.
+
+## Profil d'Olivier Albiez (sources publiques, 10/08 au soir)
+
+**Coach software craftsmanship et agile**, co-gérant du collectif **Azaé** (Strasbourg) depuis 2015,
+signataire des manifestes Agile et Artisans du Logiciel. LinkedIn : `olivieralbiez`. Son CV est
+public sur azae.net (les coordonnées personnelles qui y figurent ne sont pas recopiées ici).
+
+- **Chez Thales depuis 2018** : d'abord Digital Factory comme coach craft, aujourd'hui CortAIx.
+  **Co-auteur du handbook « Systèmes d'information » de Thales.**
+- Ce qu'il y fait : accompagnement craft, **formations TDD, BDD, clean code, architecture
+  hexagonale, DDD, stratégie de test**, audits de code, accompagnement des Head of Disciplines vers
+  la posture de manager coach, coaching individuel, résolution de conflits.
+- Parcours dev : **Ubisoft 1999-2001** (Rayman II PC et PS2, protection logicielle, optimisation
+  d'un moteur d'1 M de lignes), **Ariane Ingénierie 2001-2006** (installe TDD et XP sur des projets
+  en difficulté), **Smartesting 2006-2013 responsable R&D** sur **CertifyIt, du Model-Based
+  Testing**, **Deliverous 2014** (premier hébergeur Docker français).
+- Langages : java, go, python, ruby, C, C++, Haskell, Lisp. DEA d'informatique, 1re année de thèse
+  aux Mines de Paris. Anglais : technique.
+- Conférences : circuit Agile Tour et FlowCon. Titres : « Voyage au centre du code », « Vous
+  arrive-t-il d'infliger de l'aide ? », « La zemblanité », « Protocoles de prise de décision »,
+  « La rémunération dans une entreprise agile ou libérée ».
+- Univers de référence : management 3.0, entreprise libérée/opale, intelligence collective, codev,
+  collectif Ajiro (« organisations saines et humaines »).
+
+**Les quatre conséquences pour l'entretien** :
+1. **Zéro récitation** : il enseigne ces définitions. Parler uniquement d'expérience vécue.
+2. **Le Model-Based Testing est son terrain** : sa question « quel autre schéma » vient
+   probablement de là. La réponse « couverture des exigences » en est la cousine.
+3. **Posture de coach attendue, pas de chef** : « infliger de l'aide » = l'aide non demandée abîme.
+4. **Le standard d'ingénierie est le sien** : demander ce qu'il couvre et ses angles morts, ne pas
+   arriver en disant ce qu'il faut changer.
+
+**Ne pas montrer qu'on a épluché son CV** : une allusion suffit (« vous venez du monde du test basé
+sur les modèles »).
+
+## L'angle « craft à l'ère des agents » (à ne pas sortir en ouverture)
+
+**Thèse** : plus le code est produit par des agents, plus les pratiques craft deviennent
+l'interface de contrôle. Quand on ne relit plus chaque ligne, il reste le test, le critère
+d'acceptation et la frontière.
+
+**Preuve côté François** : méthode BMAD (agents jouant les rôles d'une équipe agile) et création du
+module `bmad-secu` parce que la passe de revue sécurité manquait au catalogue.
+
+**Le module TEA (Test Architect Enterprise) de BMAD, qui valide la thèse** : sa raison d'être
+affichée est que **les tests générés par l'IA se dégradent**. Agent « Murat », 9 workflows.
+Recoupements avec le monde certifié :
+
+| Workflow TEA | Ce qu'il fait | Équivalent chez François |
+|---|---|---|
+| `test-design` | risques notés probabilité × impact (échelle jusqu'à 9, seuil ≥6), priorités P0-P3, plan de couverture + NFR | la logique des DAL : l'effort de preuve suit la conséquence de la défaillance |
+| `trace` | matrice exigences → tests → code, puis décision de gate (PASS/FAIL/CONCERNS/WAIVED) | **Reqtify**, sans la licence |
+| `atdd` | tests d'acceptation avant implémentation, phase rouge | BDD avec la discipline du rouge |
+| `nfr-assess` | audit des preuves NFR contre des seuils | dossier de certification |
+
+Autres workflows : `framework` (Playwright/Cypress), `ci`, `automate`, `test-review` (score 0-100),
+`teach-me-testing` (7 sessions). Modes d'engagement : No TEA, **TEA Solo** (projet non-BMAD),
+**TEA Lite** (`automate` seul, ~30 min), TEA Academy, Integrated. **Donc utilisable sur un projet
+existant ou en cours**, en autonome. Réserve : `test-design` en mode système attend un document
+d'architecture, et TEA ne remplace pas les tests de caractérisation préalables sur du legacy.
+
+**La phrase** : le certifié avait la traçabilité et les gates, payés par une lourdeur documentaire ;
+l'agile les a abandonnés pour la vitesse ; les outils d'agents les ramènent parce qu'ils redeviennent
+automatisables. François a pratiqué la version la plus lourde et travaille avec la plus légère.
+
+**La nuance anti-naïveté** : le scoring de risque de ces méthodes reste un dire d'expert au seuil
+conventionnel, là où la criticité aéronautique est dérivée d'une analyse de sécurité démontrable.
+Outil pour structurer la conversation sur le risque, pas pour clore le débat.
+
+## ⚠️ Correction de récit (10/08, après relecture de profil_linkedin.md)
+
+La formule « le fil du code depuis 1999 », utilisée dans le dossier du 05/08 et reprise plusieurs
+fois dans la journée, **ne tient pas** : François a été Embedded Software Engineer chez Thales de
+**1999 à 2002** (3 ans), puis chef de projet (logiciel d'atterrissage, Product Line), puis chez
+Safran chef de projet et transformation digitale, puis chez ArianeGroup supplier manager et
+Head of Procurement. Le code revient massivement à partir de 2024 avec DEERS.
+
+**Formulation exacte à tenir** : développeur embarqué 1999-2002, puis vingt ans à faire livrer du
+logiciel critique côté programme et équipe, retour au code à plein temps depuis deux ans.
+Face à Olivier (Ubisoft puis R&D de test), la version longue s'effondrerait à la première question
+du type « vous codiez en quoi entre 2010 et 2020 ? ».
+
+**Écart réel avec la fiche de poste** : elle demande 8 ans de développement applicatif **full
+stack** avec un framework front. À faire qualifier par Michel : bloquant ou non ?
