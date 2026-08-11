@@ -201,3 +201,69 @@ du type « vous codiez en quoi entre 2010 et 2020 ? ».
 
 **Écart réel avec la fiche de poste** : elle demande 8 ans de développement applicatif **full
 stack** avec un framework front. À faire qualifier par Michel : bloquant ou non ?
+
+## Leur sujet : refaire un radar de 5 millions de lignes
+
+### La méthode, en cinq temps
+
+1. **Décider ce qu'on ne touche pas.** On ne refactore pas un système, on refactore les zones où le
+   changement est fréquent.
+2. **Mesurer avant de coder.** Croiser complexité et fréquence de modification (historique du dépôt)
+   pour sortir les **hotspots** ; ajouter le **couplage temporel** et la carte de connaissance.
+3. **Remplacement progressif** : **strangler fig** par défaut, **branch by abstraction** pour les
+   composants internes, **bulle de contexte** + couche anticorruption. Jamais de réécriture d'un
+   bloc (gèle les évolutions, fait redécouvrir à la main des règles métier non documentées).
+4. **Le filet** : tests de caractérisation, approval testing, et surtout **exécution en parallèle**
+   sur le critique (ancien et nouveau tournent ensemble, l'ancien fait foi, on compare avant bascule).
+5. **Découper par capacité métier** (contextes bornés) et accepter que l'organisation suive
+   (**loi de Conway**).
+
+Le craft opère en dessous, à l'échelle du module, et il est ce qui empêche la nouvelle base de
+redevenir du legacy dans cinq ans.
+
+### Juger un code généré : trois familles de métriques
+
+Précaution : **le code généré déjoue les métriques classiques** (bien nommé, bien formaté,
+complexité basse, linters au vert).
+
+- **Statique** : la **duplication** en premier signal (l'agent régénère au lieu de réutiliser),
+  couplage, cycles, **tests d'architecture** qui rendent les frontières exécutables, chaîne de
+  sécurité + vérifier que les paquets importés existent réellement.
+- **Dynamique** : le **score de mutation** (seule mesure qui démasque un test généré tautologique),
+  tests de propriété, **équivalence différentielle** quand le neuf remplace de l'existant.
+- **Dans le temps** : le **taux de réécriture** du code généré dans les semaines qui suivent (le
+  plus honnête), et les quatre métriques de livraison.
+
+**La métrique que personne ne pose** : quelle part du code fusionné a été réellement lue par un
+humain. Un code que personne n'a lu est du legacy le jour de sa naissance.
+
+### Le Code Health d'Adam Tornhill et son serveur MCP (référence, pas invention)
+
+Idée de François validée par l'état de l'art : **CodeScene a publié un serveur MCP CodeHealth en
+open source**, local, qui expose les signaux de santé du code à l'agent pendant qu'il code.
+
+- **Code Health** : note de 1 à 10 de la **difficulté cognitive à comprendre le code pour un
+  humain**. 25 à 30 facteurs selon le langage : code smells établis (God Class, Brain Method,
+  violations DRY) + facteurs organisationnels (congestion des développeurs, distribution de la
+  connaissance), normalisés contre une base de codebases réelles.
+- Tornhill est une **référence établie de la culture d'Olivier** (*Your Code as a Crime Scene*,
+  *Software Design X-Rays*). Le citer place François dans sa culture, et vaut mieux qu'une idée
+  personnelle non sourcée.
+- **CodeScene a publié des benchmarks sur le refactoring agentique de legacy** : à lire avant
+  l'entretien, l'article le plus directement utile du dossier.
+  https://codescene.com/blog/making-legacy-code-ai-ready-benchmarks-on-agentic-refactoring
+
+**Deux prudences** : produit commercial (MCP local donc compatible réseau maîtrisé, mais usage en
+classifié = installation sur site + accord, à poser en question) ; chiffres de bénéfice annoncés par
+l'éditeur, à citer comme les siens.
+
+**L'intention de François derrière l'idée** : instruire les agents à comprendre ce qu'ils génèrent
+pour les itérations suivantes. Un agent ne duplique pas parce qu'il code mal, il duplique parce
+qu'il est amnésique. Le MCP devient une prothèse de mémoire structurelle : où sont les abstractions
+existantes, quelles frontières ne pas franchir, ce que la dernière passe a dégradé. C'est la
+connaissance tacite d'un développeur senior, rendue interrogeable, et ça touche les trois axes
+d'Olivier à la fois (apprentissage, test, design).
+
+**Comment le poser** : en question, jamais en solution. « Est-ce que vous avez tenté quelque chose
+dans ce sens ? » Un coach craft qui entend proposer un outil avant l'écoute du contexte entendra
+qu'on lui inflige de l'aide.
