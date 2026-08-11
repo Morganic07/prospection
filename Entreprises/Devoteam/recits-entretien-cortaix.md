@@ -342,3 +342,26 @@ choses différentes. La nuance protège.
 **Trois notions suffisent si on creuse** : langage omniprésent, contexte borné, couche
 anticorruption. Solides et peu nombreuses valent mieux que dix approximatives face à quelqu'un qui
 enseigne le sujet.
+
+### Architecture hexagonale : la couche model-agnostic du serving LLM
+
+> Sur le serving LLM on-premise, j'ai posé une couche d'abstraction qui rend le modèle
+> interchangeable sans toucher aux usages, avec un routage par criticité vers un modèle plus
+> puissant sur les cas complexes. Dit dans le vocabulaire de l'hexagonale, le modèle est un
+> adaptateur derrière un port secondaire, et le métier ignore qui répond. J'en ai fait sans en dire
+> le nom.
+
+**La question qui suivra, et il la posera** : « et vous testiez comment ? » Parce que l'intention
+d'origine de Cockburn est la **testabilité**, pas l'interchangeabilité. La réponse :
+
+> L'abstraction m'a donné deux régimes de test bien séparés. D'un côté le comportement du système,
+> testable avec un double à la place du modèle, sans GPU et sans latence. De l'autre la qualité des
+> réponses, qui demande le vrai modèle et passe par des pipelines d'évaluation en continu. Beaucoup
+> d'équipes mélangent les deux et se retrouvent avec une suite lente qui ne teste rien de fiable.
+
+**La réserve honnête à sortir soi-même** (dire où le motif peut se corrompre vaut mieux que de le
+présenter sans faille) :
+
+> Le point sur lequel je me surveille, c'est le routage par criticité. C'est une règle métier, donc
+> sa place est dans le domaine. Si elle glisse dans l'adaptateur, on garde le schéma et on perd le
+> bénéfice, ce qui est exactement le défaut que Cockburn signale lui-même.
