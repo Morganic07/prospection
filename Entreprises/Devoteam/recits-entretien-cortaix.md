@@ -186,21 +186,37 @@ automatisables. François a pratiqué la version la plus lourde et travaille ave
 conventionnel, là où la criticité aéronautique est dérivée d'une analyse de sécurité démontrable.
 Outil pour structurer la conversation sur le risque, pas pour clore le débat.
 
-## ⚠️ Correction de récit (10/08, après relecture de profil_linkedin.md)
+## Le récit du parcours : la bonne formulation (rectifiée le 11/08)
 
-La formule « le fil du code depuis 1999 », utilisée dans le dossier du 05/08 et reprise plusieurs
-fois dans la journée, **ne tient pas** : François a été Embedded Software Engineer chez Thales de
-**1999 à 2002** (3 ans), puis chef de projet (logiciel d'atterrissage, Product Line), puis chez
-Safran chef de projet et transformation digitale, puis chez ArianeGroup supplier manager et
-Head of Procurement. Le code revient massivement à partir de 2024 avec DEERS.
+**Première version (10/08), trop sévère** : basée sur `profil_linkedin.md`, qui ne liste que les
+postes salariés, j'avais conclu que « le fil du code depuis 1999 » ne tenait pas. **C'était une
+lecture incomplète** : le `ME.md` du repo contient les preuves du fil continu, et elles sont
+solides.
 
-**Formulation exacte à tenir** : développeur embarqué 1999-2002, puis vingt ans à faire livrer du
-logiciel critique côté programme et équipe, retour au code à plein temps depuis deux ans.
-Face à Olivier (Ubisoft puis R&D de test), la version longue s'effondrerait à la première question
-du type « vous codiez en quoi entre 2010 et 2020 ? ».
+**Les preuves à dégainer** (source : ME.md, section « L'histoire à raconter ») :
+- **1999-2005** : dev embarqué C professionnel chez Thales, brevet US 20020041203 A1.
+- **2005-2023, les années management** : formation diplômante **ISAE-SUPAERO développement logiciel
+  embarqué EN COURS DE CARRIÈRE (2012-2013)**, certificat ENSTA, projets perso versionnés (scraper
+  Binance public en 2020, robots de trading algorithmique 2023-2024, fork Quivr 2023).
+- **2024-2026** : 40+ dépôts en 2 ans, app.deers.fr et chat.deers.fr en production, serveurs MCP,
+  plugins Claude Code publics.
 
-**Écart réel avec la fiche de poste** : elle demande 8 ans de développement applicatif **full
-stack** avec un framework front. À faire qualifier par Michel : bloquant ou non ?
+**Formulation à tenir face à Olivier** :
+
+> J'ai piloté des programmes pendant des années sans jamais lâcher le code. En 2012, en pleine
+> période de management, j'ai repris une formation diplômante à l'ISAE-SUPAERO en développement
+> logiciel embarqué, parce que je refusais de devenir un manager qui ne comprend plus ce que fait
+> son équipe. Et depuis deux ans, je code à plein temps.
+
+**Pourquoi c'est son meilleur argument sur l'AXE 1** : quelqu'un qui reprend une formation
+diplômante en dev au milieu d'une carrière de manager est la démonstration vivante de ce
+qu'Olivier cherche à installer dans ses équipes. Ce n'est pas un discours sur l'apprentissage,
+c'est une preuve.
+
+**Ce qui reste vrai de la mise en garde** : ne pas s'appuyer sur les INTITULÉS DE POSTE pour
+raconter la continuité (ils racontent le pilotage), mais sur ces preuves-là. Et l'écart avec la
+fiche demeure sur le mot **full stack** avec framework front : c'est ce que le dossier de
+compétences réadapté (dû à Pierre lundi 17/08) doit traiter.
 
 ## Leur sujet : refaire un radar de 5 millions de lignes
 
