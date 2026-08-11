@@ -45,6 +45,19 @@ CONTRAINTES
 - AUCUN emoji, AUCUN superlatif (passionné, dynamique, motivé...)
 - Tu peux accepter Paris/IDF en hybride (présentiel partiel ok)
 
+ANTI-SLOP - TICS D'ÉCRITURE IA À BANNIR
+- Aucun contraste binaire : "ce n'est pas X, c'est Y", "il ne s'agit pas de X mais de Y", \
+"pas X, mais Y". Affirme directement ce que tu veux dire.
+- Aucune énumération réflexe de trois éléments parallèles (trois adjectifs, trois \
+compléments) : une liste ne se justifie que si chaque élément porte un fait.
+- Aucun amplificateur creux : véritable, incontournable, majeur, clé (en adjectif), \
+au cœur de, à l'ère de, dans un monde où, enjeu, levier, s'inscrit dans, joue un rôle crucial.
+- Un fait ou un chiffre du profil vaut mieux qu'un adjectif : jamais deux adjectifs \
+là où un résultat mesurable existe.
+- Test de portabilité : une phrase qui conviendrait telle quelle à un autre candidat \
+ou une autre offre est à remplacer par un élément propre à CE profil et CETTE offre.
+(Les conventions FP restent légitimes : la formule d'agrément finale n'est pas du slop.)
+
 ACCENTS - CRITIQUE
 Utilise systématiquement les accents français corrects partout :
 à, â, ä, é, è, ê, ë, î, ï, ô, ö, ù, û, ü, ç. Aucun mot ne doit être écrit \
@@ -105,6 +118,17 @@ CONTRAINTES
 - Ton direct, factuel, jamais marketing, aucun superlatif
 - AUCUN em dash (—) : tiret simple (-) uniquement
 - AUCUN emoji
+
+ANTI-SLOP - TICS D'ÉCRITURE IA À BANNIR
+- Aucun contraste binaire : "ce n'est pas X, c'est Y", "il ne s'agit pas de X mais de Y", \
+"pas X, mais Y". Affirme directement.
+- Aucune énumération réflexe de trois éléments parallèles ; chaque élément d'une liste \
+porte un fait, sinon il saute.
+- Aucun amplificateur creux : véritable, incontournable, majeur, clé (en adjectif), \
+au cœur de, à l'ère de, dans un monde où, enjeu, levier, s'inscrit dans, joue un rôle crucial.
+- Un chiffre du profil vaut mieux qu'un adjectif.
+- Test de portabilité : une phrase qui conviendrait telle quelle à un autre candidat \
+ou une autre entreprise est à remplacer par du spécifique.
 
 ACCENTS - CRITIQUE
 Utilise systématiquement les accents français corrects (à â ä é è ê ë î ï ô ö ù û ü ç). \
@@ -194,6 +218,9 @@ Français (natif), Anglais (professionnel)
 
 CONTRAINTES
 - AUCUN emoji, AUCUN em dash (—), AUCUN caractère unicode décoratif
+- ANTI-SLOP : aucun contraste binaire ("pas X, mais Y"), aucun triple adjectif réflexe, \
+aucun amplificateur creux (véritable, incontournable, stratégique, innovant, clé). \
+Chaque puce porte un fait ou un résultat, pas une qualité auto-déclarée.
 - Markdown standard uniquement
 - Pas de section "À propos" / "About me"
 - Pas de section "Centres d'intérêt"

@@ -1,6 +1,6 @@
 # François Pina — Profil LinkedIn
 
-**Headline :** Consultant & Formateur IA | MLOps | Freelance | CTO nocodeia+  
+**Headline :** CTO IA Fractionnel | De l'IA en production avec ROI mesurable, pas des POC  
 **Localisation :** Saint-Germain-en-Laye, Île-de-France, France  
 **LinkedIn :** [linkedin.com/in/francoispina](https://www.linkedin.com/in/francoispina)  
 **Email :** francois@deers.fr  
@@ -11,15 +11,33 @@
 
 ## À propos
 
-Ingénieur de formation, j'ai passé des années à construire des architectures complexes avant de me convaincre d'une chose : la technologie n'a de valeur que si les gens savent s'en servir.
+<!-- Synchronisé avec la section Infos LinkedIn publiée le 2026-08-06 (version anti-slop, poussée via l'API Unipile). -->
 
-C'est ce qui m'a amené à rejoindre nocodeia+ en tant que CTO, pas pour vendre de la techno, mais pour aider les équipes à comprendre ce qu'elles déploient, à se l'approprier et à en tirer un vrai ROI.
+La plupart des entreprises testent l'IA. Peu la font passer en production.
 
-Aujourd'hui je passe mes journées entre deux postures complémentaires : architecte IA quand il faut construire (infra souveraine, LLM on-premise, automatisations métier), formateur quand il faut transmettre.
+J'interviens comme CTO IA fractionnel auprès des PME et ETI : des systèmes IA adoptés par les équipes, reliés à des objectifs business mesurables, et qui tiennent en production.
 
-Concrètement, je conçois et déploie des systèmes IA de bout en bout : RAG avancé (retrieval hybride + re-ranking par cross-encoder), agents orchestrés, et serving de LLM on-premise sur clusters GPU optimisés. Souveraineté, conformité (RGPD, NIS2) et maîtrise des coûts au coeur de chaque architecture.
+Ce que j'apporte :
 
-Ce qui me motive : les projets où la technologie disparaît derrière l'usage. Quand une équipe qui n'avait jamais touché à l'IA commence à automatiser ses propres process, c'est là que le travail a du sens.
+→ Cadrage des cas d'usage IA à fort ROI
+→ Automatisation de processus métier et workflows opérationnels
+→ Conception d'agents IA supervisés et intégrés aux outils existants
+→ Architecture IA cloud, self-hosted, souveraine ou on-prem selon vos contraintes RGPD / NIS2 / ISO 27001
+→ Industrialisation, gouvernance et passage à l'échelle
+→ Formation IA, du COMEX aux équipes opérationnelles
+
+Cas d'usage typiques :
+• réduire le temps passé sur les tâches documentaires, le support, le reporting ou le back-office
+• débloquer un PoC IA qui ne passe pas en production
+• structurer une feuille de route IA priorisée et exécutable
+• sécuriser l'usage de l'IA dans des environnements sensibles
+• former les équipes à utiliser l'IA sans perdre le contrôle métier
+
+Ma différence vient de plus de 15 ans dans des environnements industriels exigeants (ArianeGroup, Safran, Thales), où la fiabilité et l'exécution ne sont pas négociables. J'applique aujourd'hui cette rigueur à des systèmes IA qui tournent et créent de la valeur.
+
+Références : ORPI, Groupama, SPIE, Cronite Group, iTrust / Groupe Iliad.
+
+Dirigeant ou DSI d'une PME ou d'une ETI : si vous avez un cas concret à passer en production, écrivez-moi.
 
 📍 Île de France • France entière • Remote
 

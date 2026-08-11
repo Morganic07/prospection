@@ -92,6 +92,24 @@ En cas de doute sur un terme (acronyme rare, nom de produit) : **le laisser tel 
 
 Cette passe est distincte de la relecture **factuelle** (calques de traduction, dates, diplomes) decrite a l'etape 3 : faire les deux.
 
+### 2ter. Passe anti-slop (OBLIGATOIRE, avant le draft)
+
+Les prompts du script interdisent deja les tics d'ecriture IA, mais un modele en laisse toujours passer. Verifier les deux MD generes (lettre ET CV), comme pour l'orthographe.
+
+1. **Controle mecanique** :
+```bash
+grep -nE "—|–" lettres/<file>.md   # 0 ligne attendue
+grep -inE "n.est pas (un|une|juste|seulement)|il ne s.agit pas|que vous soyez|véritable|incontournable|au c.ur de|dans un monde où|à l.ère de|enjeu majeur|joue un rôle|s.impose comme|force est de constater|il est important de noter" lettres/<file>.md
+```
+Chaque ligne renvoyee se justifie ou se reecrit. Les conventions FP normales ("Je vous prie d'agreer...", "Je reste a votre disposition" en cloture) sont legitimes : c'est le registre du genre, pas du slop.
+2. **Controle au jugement**, les trois tics que le grep ne voit pas :
+   - contraste binaire ("pas X, mais Y", "il ne s'agit pas de...") → affirmer directement ;
+   - regle de trois reflexe (trois adjectifs ou trois exemples paralleles) → garder les elements qui portent un fait ;
+   - qualite auto-declaree la ou le profil a un chiffre → mettre le resultat mesurable.
+3. Corrections avec `Edit` (ciblees, pas de reecriture, meme regle que la passe orthographique).
+
+Un hook PostToolUse (`.claude/hooks/check-slop-livrable.sh`) refait le controle mecanique sur chaque fichier texte ecrit : s'il alerte, traiter avant de creer le draft. Catalogue complet des patterns : skill `stop-ai-slop` du second cerveau (Raichu / Dedenne).
+
 ### 3. Creer le draft Gmail avec pieces jointes (via Apps Script)
 
 **Ne PAS utiliser `mcp__claude_ai_Gmail__create_draft` en inline** : la limite de taille des tool calls corrompt les base64 > ~20KB.
