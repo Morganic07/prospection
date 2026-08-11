@@ -365,3 +365,41 @@ présenter sans faille) :
 > Le point sur lequel je me surveille, c'est le routage par criticité. C'est une règle métier, donc
 > sa place est dans le domaine. Si elle glisse dans l'adaptateur, on garde le schéma et on perd le
 > bénéfice, ce qui est exactement le défaut que Cockburn signale lui-même.
+
+## Le mode d'emploi d'Olivier (rapporté par Michel, 11/08)
+
+### Son style
+- **Questions directes et très simples**, puis il creuse **jusqu'où on comprend le sujet** (méthode socratique). Répondre à la hauteur de la question : une phrase, un exemple, puis se taire.
+- **Personne n'a jamais touché ses limites à lui.** Conséquence stratégique : inutile d'essayer de tenir jusqu'au bout, il descendra toujours plus bas. **Ce qui est évalué, c'est le comportement au moment où on ne sait plus.** Le nommer, montrer la méthode pour aller chercher, puis retourner la question (« et vous, comment vous voyez ça ? »). Un coach adore quelqu'un qui apprend PENDANT l'entretien. Zéro bluff : face à quelqu'un d'aussi profond, ça se voit à la seconde.
+- **Il privilégie une tête bien faite**, mais **il faut bien expliquer les démarches**.
+- **L'entretien se jouera sur les NOMENCLATURES.** Employer les bons termes naturellement, au milieu d'un exemple, jamais en récitation d'ouverture.
+
+### 🔑 Sa phrase de mise en défaut, récurrente
+> « Pour qu'il y ait du design, il faut qu'il y ait du choix. S'il n'y a pas de choix, il n'y a pas de design. »
+
+Sa question sera donc toujours, sous une forme ou une autre : **« et vous aviez envisagé quoi d'autre ? »** Parade systématique : n'énoncer aucune solution sans ses options écartées, le critère qui a tranché, et ce qui a été sacrifié. C'est la structure d'un ADR — et François en écrit (repo iTrust, ADR-001).
+
+Alternatives préparées : couche d'abstraction LLM (vs appel direct à l'API ; critère : dépendance fournisseur et obsolescence des modèles ; prix : une indirection à maintenir) ; GADIRU en itératif (vs cycle en V ; critère : le délai ; prix : dette documentaire assumée) ; radioaltimètre (vs réimplémentation d'après la spec ; critère : on ignorait quelles bizarreries étaient des défauts ; prix : on a figé des comportements non voulus).
+
+**Réponse à garder si on est poussé sur un point suivi par convention** : « Là je n'ai pas conçu, j'ai appliqué la convention, et c'était délibéré : l'enjeu ne méritait pas une décision. Savoir où on ne conçoit pas fait partie du design. »
+
+### Ce qu'il cherche à voir
+1. **Prendre une décision et savoir la défendre.**
+2. **Comment accompagner une équipe vers une nouvelle architecture.**
+3. **En quoi c'est bien, en quoi c'est mal** — le TDD par exemple. Test anti-zélote : il ne veut pas de fanatique. Connaître le débat du *test-induced design damage* (DHH) et la réponse d'Uncle Bob (*TDD Harms Architecture*) place immédiatement.
+
+### Ses questions types, rapportées
+- « Tu as une équipe, ils doivent changer d'architecture et ils ne la connaissent pas. Que fais-tu pour les accompagner ? »
+- « Environnement Java, ils ont dû faire du Golang. Comment rendre les équipes autonomes le plus vite possible ? » (le vrai sujet : **désapprendre Java**, pas apprendre Go — risque d'écrire du Java en Go)
+- **Mise en situation** : « il faut qu'on délivre cette itération, ordre de livrer, on sacrifie les tests. » (croisement des axes 2 et 3 ; ne jamais dire non, dire oui et ce qu'on ne garantit plus ; le premier levier est le PÉRIMÈTRE, pas la qualité ; tracer la dette avec une date)
+- **fake / stub / mock / spy / dummy** à savoir distinguer (ligne de partage : vérification d'état contre vérification d'interaction).
+- **Design patterns** : vocabulaire, pas catalogue. Ancrer dans son propre code (adaptateur, stratégie, chaîne de responsabilité, décorateur, façade) et savoir dire ceux qu'on évite (singleton = état global, hiérarchies profondes, fabriques posées avant d'avoir deux implémentations).
+- **Polymorphisme** à réviser : sous-typage, paramétrique, ad hoc, structurel (Go). Le lien craft : remplacer une conditionnelle par du polymorphisme (catalogue Fowler), et c'est le mécanisme de l'inversion de dépendance — sans lui, pas d'hexagonale. Liskov comme critère de légitimité d'une hiérarchie. Et le choix : quand les cas sont stables et fermés, un branchement explicite se lit mieux.
+
+### Sa conviction sur l'apprentissage
+**Bloquer une demi-journée par semaine** pour des katas et du travail ensemble. Son analogie : former un dev, c'est comme un pompier qui se forme, sur le temps de travail.
+
+**Le prolongement que François peut apporter (plus fort que le pompier)** : l'aéronautique a institutionnalisé l'entraînement hors production. Un pilote fait des heures de simulateur sur des pannes qu'il ne verra jamais, et c'est réglementaire — précisément parce que ce temps sauterait sinon à la première tension de planning. **Le vrai sujet n'est pas d'instaurer le créneau, c'est de le défendre quand le PO débarque** : le présenter comme de la réduction de risque, et si on le sacrifie, le tracer comme une dette datée.
+
+### La nomenclature que François peut APPORTER à un formateur de vocabulaire
+**Vérification et validation.** Vérification : avons-nous construit le produit conformément aux exigences ? Validation : avons-nous construit le bon produit ? Beaucoup de développeurs les confondent. Et c'est **exactement la morale du radioaltimètre : vérification parfaite, validation ratée.** Le meilleur coup possible de cet entretien.
