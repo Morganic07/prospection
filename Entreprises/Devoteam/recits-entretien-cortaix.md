@@ -267,3 +267,78 @@ d'Olivier à la fois (apprentissage, test, design).
 **Comment le poser** : en question, jamais en solution. « Est-ce que vous avez tenté quelque chose
 dans ce sens ? » Un coach craft qui entend proposer un outil avant l'écoute du contexte entendra
 qu'on lui inflige de l'aide.
+
+## Récits validés par François le 10-11/08 (formulations à dire telles quelles)
+
+### 🌟 Le radioaltimètre analogique passé en numérique (LA meilleure anecdote du dossier)
+
+Rôle : **tech lead software faisant fonction** sur le projet.
+
+> On a fait ce qu'il faut faire : des tests de caractérisation pour reproduire le comportement
+> existant, y compris ses bizarreries, parce qu'on ne savait pas lesquelles étaient des défauts et
+> lesquelles étaient des fonctionnalités. On avait raison sur la méthode, et on est quand même
+> tombés dans un piège. L'analogique lissait naturellement les relevés, par inertie physique. Le
+> numérique remontait fidèlement la moindre irrégularité du sol. Techniquement il était plus juste,
+> et le pilote était stupéfait : il voyait sauter une valeur qui pour lui avait toujours été stable.
+
+**La leçon** : les tests de caractérisation figent ce que le système **fait**, pas ce que
+l'utilisateur **attend**. En changeant de technologie on perd des **exigences implicites** jamais
+écrites, parce qu'elles étaient des effets de bord de l'implémentation (ici, le lissage).
+
+**Pourquoi elle est en or** : elle raconte la LIMITE des tests de caractérisation, pas seulement
+leur usage ; elle est mémorable (un personnage, une surprise, une chute) ; et elle tombe pile sur
+leur sujet, puisque François a déjà refait un capteur analogique en numérique quand eux veulent
+refaire un radar. Un coach craft n'a probablement pas cette leçon en stock.
+
+**Trois usages selon ce qu'Olivier creuse** : (1) refactoring, le filet de caractérisation doit être
+complété par une validation d'usage avec le vrai utilisateur, tôt ; (2) spécification, les exigences
+les plus dangereuses sont celles que personne n'a écrites parce qu'elles allaient de soi (argument
+BDD dans son intention d'origine) ; (3) IA, un agent qui régénère du code reproduit la fonction et
+perd les propriétés émergentes non spécifiées.
+
+**Où la placer** : axe 3, ou sur la question du radar. Pas au début : c'est la cartouche la plus
+mémorable, elle mérite un moment d'écoute réelle.
+
+**⚠️ POINT OUVERT, demandé deux fois à François, toujours sans réponse** : comment ça s'est
+terminé ? Lissage numérique réintroduit, spécification révisée, ou pilotes formés au nouveau
+comportement ? La chute change la morale de l'histoire.
+
+### BDD : les MOPS d'interopérabilité air-sol
+
+> Je suis co-auteur des Minimum Operating Performance Specifications pour l'interopérabilité air-sol
+> du système d'atterrissage. Le vrai travail était de faire écrire, par des acteurs qui ne parlaient
+> pas le même langage, une définition vérifiable de ce que veut dire réussir. C'est exactement
+> l'intention du BDD, sans l'outillage.
+
+**Ce qui le rend supérieur à un exemple BDD classique** : une spécification d'interopérabilité est
+un contrat entre organisations qui ne se font pas confiance, parfois concurrentes. Le BDD en équipe
+fait s'accorder trois personnes du même bord.
+
+**Pont de vocabulaire** : c'est la conversation des « trois amigos » (métier, dev, test), jouée
+entre industriels et autorités. Critère commun : si on ne sait pas comment vérifier qu'on a réussi,
+la phrase ne rentre pas dans le document.
+
+**Preuve publique disponible** : sujet BBC News sur ce système, « How microwaves are helping planes
+land » (cf. profil_linkedin.md). Une allusion suffit.
+
+**Point de forme à vérifier** : le terme consacré dans le domaine est *Minimum Operational
+Performance Standards*. Sans effet devant Olivier (craft, pas aéro), à ajuster si l'entretien
+s'élargit à des gens de chez Thales.
+
+### DDD : l'aveu tenu, sans se sous-vendre
+
+> C'est le module dont je maîtrise le moins le vocabulaire canonique, autant le dire tout de suite.
+> En revanche j'ai rencontré le problème qu'il adresse, deux fois. Quand j'ai rapatrié une activité
+> de développement de Lisbonne à Paris, l'actif réel du transfert était le langage métier de
+> l'équipe, pas le code : c'est ce que le DDD appelle le langage omniprésent, et personne ne l'avait
+> écrit. Et sur un moteur de recherche documentaire fiscal, tout le travail consistait à réconcilier
+> la question de l'usager avec le langage de l'administration : deux contextes qui nomment
+> différemment la même réalité, et une traduction à construire entre eux plutôt qu'un vocabulaire
+> unique à imposer.
+
+**Dosage** : ne pas maîtriser le vocabulaire canonique et ne pas connaître le problème sont deux
+choses différentes. La nuance protège.
+
+**Trois notions suffisent si on creuse** : langage omniprésent, contexte borné, couche
+anticorruption. Solides et peu nombreuses valent mieux que dix approximatives face à quelqu'un qui
+enseigne le sujet.
