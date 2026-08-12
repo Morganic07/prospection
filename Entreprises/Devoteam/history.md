@@ -270,3 +270,6 @@ Invitation calendrier de Pierre Beauval (Devoteam), avec Michel Kettenhoven (Tha
 
 ## 2026-08-11 (soir) — Aurore informée du plan par SMS
 François a prévenu Aurore **par SMS** de l'avancement (appel Pierre du 10/08, RDV Michel du 11/08, qualification technique en préparation), avant sa **soutenance du forfait Thales jeudi 13/08 au matin**. Le mail envisagé pour lui demander ce dont elle avait besoin devient donc sans objet. Elle choisit qui embarque sur le forfait : elle dispose maintenant de l'information utile pour défendre le dossier.
+
+## 2026-08-11 13:53 — Liste des thématiques de qualification reçue de Michel Kettenhoven
+Mail « [Thalès] Sujets à préparer en vue de la qualification » : SOLID Principles, Hexagonal Architecture, Clean Architecture, OOP Principles, TDD, BDD, DDD, Mock vs Stubs vs Fake, Pair programming, Mob programming, Gang of Four. François a accusé réception (« Bien reçu. Merci ! »). Répond à l'action ouverte le 11/08 15:00 (« Michel envoie une liste de thématiques »). Point de synchro Thales déjà calé au calendrier lundi 17/08 9h-9h30 avec Michel. Événement calendrier créé pour la préparation de ces sujets avant le 17/08 (routine du 12/08).
