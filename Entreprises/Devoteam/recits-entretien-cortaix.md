@@ -419,3 +419,41 @@ Alternatives préparées : couche d'abstraction LLM (vs appel direct à l'API ; 
 
 ### La nomenclature que François peut APPORTER à un formateur de vocabulaire
 **Vérification et validation.** Vérification : avons-nous construit le produit conformément aux exigences ? Validation : avons-nous construit le bon produit ? Beaucoup de développeurs les confondent. Et c'est **exactement la morale du radioaltimètre : vérification parfaite, validation ratée.** Le meilleur coup possible de cet entretien.
+
+## François a signé le Manifeste du Software Craftsmanship (dit le 2026-08-17)
+
+Munition directe pour l'axe 1 (stratégie d'apprentissage) et pour la ligne « communauté de professionnels », face à un interlocuteur qui est coach craft professionnel et pour qui le forum SoCraTes compte.
+
+**À dire, et à ne pas dire.** Devant un coach craft, annoncer une signature appelle mécaniquement la question suivante : « et concrètement, qu'est-ce que ça change dans votre pratique ? » Le manifeste ne se brandit donc pas comme un badge, il s'amène **collé à un choix vécu**. Exemple prêt : la ligne « pas seulement des logiciels opérationnels, mais aussi des logiciels bien conçus » se prouve avec la refonte hexagonale de mcp-gmail, où le service marchait déjà en production et où le chantier a été décidé quand même, parce que la duplication à l'octet près pour servir une deuxième boîte annonçait la suite.
+
+**Attribution, à ne pas se tromper devant lui.** Le manifeste n'est pas l'œuvre du seul Robert C. Martin. Il sort d'un sommet de **décembre 2008 près de Chicago** (Libertyville, organisé par **Micah Martin**, 8th Light), a été **rédigé par Doug Bradbury** à partir du matériel du sommet, et publié en **mars 2009**. Robert C. Martin, Corey Haines et Ron Jeffries en sont des initiateurs et signataires. Dire « le manifeste d'Uncle Bob » devant un coach craft est le genre d'approximation qui se fait relever ; dire « le manifeste de 2009, issu du sommet de Chicago » ne coûte rien et se tient.
+
+**Les quatre lignes** (formulation à revérifier mot pour mot sur manifesto.softwarecraftsmanship.org/#/fr-fr avant de la citer) : pas seulement des logiciels opérationnels, mais aussi des logiciels bien conçus ; pas seulement l'adaptation au changement, mais aussi l'ajout constant de valeur ; pas seulement les individus et leurs interactions, mais aussi une communauté de professionnels ; pas seulement la collaboration avec le client, mais aussi des partenariats productifs.
+
+**Piste à vérifier avant d'en faire un argument** : François mentionne un MCP créé par Uncle Bob. La recherche du 17/08 ne le confirme pas. Ce qui existe publiquement, c'est un skill Claude **tiers** (« Uncle Bob Craft », mcpmarket) construit à partir de ses livres, pas un outil de lui. En revanche, une déclaration de lui circule et vaut le détour si elle se confirme : il ne lirait plus le code produit par des agents, remplaçant la revue par du **test de mutation**, la **complexité cyclomatique** et l'**analyse de dépendances**. Source secondaire seulement à ce stade (startupfortune, page inaccessible en lecture directe) : à confirmer sur cleancoder.com ou son compte public avant de la citer en entretien. Si elle tient, elle branche directement sur la section « juger un code généré : trois familles de métriques » plus haut, et sur l'angle craft à l'ère des agents.
+
+## Positionnement assumé : « je ne suis pas craft, je veux un code IA maintenable » (François, 17/08)
+
+Dit par François lui-même : il n'appartient pas au mouvement craftsmanship, son objectif est d'obtenir de l'IA un code propre et maintenable par les équipes. À dire avant qu'Olivier ne le découvre, parce que sa phrase de mise en défaut sert justement à débusquer le zélote qui récite.
+
+**La formulation.**
+
+> Je ne viens pas du mouvement craft. Je viens du logiciel critique, où la qualité n'était pas un choix d'équipe mais une exigence de certification : on ne discutait pas la couverture, on la prouvait. Aujourd'hui mon problème a changé de nature. Une partie du code est écrite par une machine, et je dois pouvoir dire si l'équipe pourra encore le maintenir dans deux ans. C'est là que vos outils deviennent les miens : sans design clair, sans tests qui disent quelque chose, sans mesure du couplage et de la complexité, je n'ai aucun moyen de juger ce que l'IA a produit.
+
+Ce que ça fait : le craft cesse d'être une identité à revendiquer et devient l'instrument de mesure. Le code généré rend la discipline plus nécessaire, pas moins, et un coach craft entend cet argument.
+
+**La dose.** Une fois, quand il ouvre sur l'apprentissage ou sur les tests. Pas de thèse centrale sur l'IA : la mission a été recadrée en pur software le 10/08 et François a acté que l'IA ne serait pas son quotidien.
+
+**La mécanique est celle du récit DDD** déjà validé : nommer la limite, dire ce qu'on vient chercher, ne pas s'excuser. Même réflexe que son refus du 12/08 de répondre à une question formulée sur Go, langage qu'il ne pratique pas.
+
+## Forums et communautés tech : point blanc assumé (François, 17/08)
+
+François ne participe ni aux forums ni aux communautés tech. C'est un critère d'Olivier (SoCraTes explicitement), mais de deuxième rang : le critère bloquant reste la couverture de test à trois détentes. Ne rien fabriquer, la relance suivante demanderait lequel, quand, et ce qu'il y a pris.
+
+**La réponse.**
+
+> Non, je ne fréquente ni les forums ni les communautés. Ma confrontation aux autres pratiques passe ailleurs. Je forme et j'accompagne des équipes qui n'ont jamais le même contexte ni les mêmes contraintes que la précédente, et j'apprends en construisant, sur des sujets choisis pour combler un manque précis. Ces dernières semaines, c'est Kubernetes, le durcissement de cluster et la chaîne CI, montés pour de vrai sur ma propre infra, pas lus. Ce qui me manque, c'est le miroir des pairs. C'est une des choses que je viens chercher ici.
+
+Pourquoi elle tient : les labs sont réels, datés et validés sur preuves (`formations/outils-factory/progression.md`) ; elle montre une pratique d'apprentissage délibérée à quelqu'un dont le métier est la stratégie d'apprentissage des équipes ; et elle fait du manque une raison de venir.
+
+**À ne pas faire** : promettre d'aller à SoCraTes pour lui plaire. La question reviendra dans six mois. Si l'envie est réelle, c'est un sujet d'après-embauche.
