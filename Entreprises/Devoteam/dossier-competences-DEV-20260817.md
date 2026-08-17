@@ -100,13 +100,34 @@ grammaire à chaque fois.
 correction automatique sur les cas en échec. Le cœur du dispositif est le harnais de vérification,
 pas le générateur.
 
-### 5. Programme GADIRS, A400M (2009-2012) : le cadre méthodologique arbitré
+### 5. MMR, Multi-Mode Receiver (Thales, 1999-2007) : certification DO-178B DAL A
+
+**Contexte.** Récepteur multimode d'aide à l'atterrissage, aéronefs civils et militaires. Charge du
+logiciel embarqué de 1999 à 2005, puis du produit de 2005 à 2007.
+
+**La preuve.** Certification DO-178B au niveau DAL A, le plus critique. Dossier de certification et
+déviations défendus devant l'EASA à Cologne. Une déviation est un écart au référentiel que l'on
+assume et que l'on justifie devant une autorité qui peut refuser.
+
+**Le passage difficile.** La renormalisation de l'interopérabilité air-sol et son impact sur le
+développement logiciel : une norme externe qui change en cours de développement, sur un produit au
+niveau de criticité maximal, et l'analyse d'impact à conduire sur du logiciel déjà écrit et déjà
+prouvé.
+
+**Livrables.** Certification obtenue, déviations argumentées et acceptées, spécifications MOPS
+d'interopérabilité air-sol co-rédigées, brevet US 20020041203 A1.
+
+### 6. Programme GADIRS, A400M (2009-2012) : le cadre méthodologique arbitré
 
 **Contexte.** Développement du GADIRS (GNSS Air Data Inertial Reference System) pour l'A400M, au poste de responsable métier logiciel critique, sous contrainte simultanée de qualité et de délai.
 
 **Ce que j'ai mis en place.** Une modification du cadre méthodologique pour introduire de
 l'agilité dans un développement certifié. Des standards créés puis enrichis par les débriefs
-d'équipe, vérifiés au plus tard lors des revues de conception.
+d'équipe, vérifiés au plus tard lors des revues de conception. Certaines fonctions applicatives
+étaient générées depuis des modèles SCADE et Simulink (model based design).
+
+**Ce que je portais.** La tenue des jalons programme. Le plan de sous-traitance produit en propre,
+et une contribution aux plans de développement, de validation et de gestion de configuration.
 
 **La décision.** Le code maquette issu de la spécification de haut niveau s'est révélé
 inutilisable. Il a fallu trancher pour une phase de redesign après la revue intermédiaire, en
@@ -141,7 +162,7 @@ l'effort là où une erreur coûte le plus cher, à l'intégration.
 | Front | Next.js et React, TypeScript, Tailwind, internationalisation, tests de composants |
 | Conception | Architecture hexagonale (ports et adaptateurs), isolation du métier, conception orientée objet, patterns comme vocabulaire d'intention |
 | Test et qualité | Stratégie de test par criticité, non-régression, protocoles d'évaluation mesurés, revue de conception |
-| Plateforme | Docker, Kubernetes (cluster durci : RBAC, politiques réseau, admission restreinte), GitOps avec ArgoCD, nginx, Linux |
+| Plateforme | Docker, Kubernetes (cluster durci : RBAC, politiques réseau, admission restreinte), nginx en frontal, Traefik en Ingress, GitOps avec ArgoCD, Linux |
 | Systèmes critiques | Cycle en V et jalons de revue, traçabilité, qualification, gestion d'interfaces et de configuration |
 | IA appliquée | Serving de modèles sur site, RAG, agents, évaluation continue, observabilité des appels |
 
@@ -161,6 +182,15 @@ Français (natif), anglais (professionnel), italien et portugais (notions), espa
 ---
 
 ## Notes internes, à ne pas transmettre
+
+- **Relecture de François, 17/08, appliquée** : slide de formation supprimée (ses publics ne sont
+  pas des développeurs : dentistes, directions informatiques), mention descendue en une ligne de
+  compétences ; slide MMR ajoutée ; model based design SCADE et Simulink ajouté au GADIRS, avec les
+  jalons programme et les plans ; nginx et Traefik nommés dans leur chaîne ; em-dash purgés du pptx
+  hérité du 30/07. Hors dossier par décision explicite : l'application Bubble de 2023, le mode de
+  production du code du SaaS (généré), et tout propos d'autofinancement.
+- **Notes d'oral correspondantes** : `recits-entretien-cortaix.md`, section « Notes techniques pour
+  Olivier, dictées par François le 2026-08-17 ».
 
 - **Ce qui n'est volontairement pas écrit** : « full stack » comme label, le TDD, le mot
   craftsmanship, Terraform, Ansible, OIDC. Aucune de ces lignes n'est soutenue par une pratique

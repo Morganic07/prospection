@@ -475,3 +475,63 @@ Récit servi à Michel Kettenhoven et validé par lui. C'est la meilleure démon
 **Pourquoi ce récit est le bon face à Olivier.** Il répond d'avance à sa phrase de mise en défaut : il y avait un choix, il a été tranché sur des critères, et le prix est nommé. Il montre aussi qu'un cadre méthodologique se modifie quand le programme l'exige, ce qui est exactement ce qu'on attend d'un lead qui doit tenir entre un coach craft et un PO qui réclame la release.
 
 **Tranché par François le 17/08** : le programme s'écrit **GADIRS**, pour **GNSS Air Data Inertial Reference System**, sur l'**A400M**. Il l'a mené **de 2009 à 2012**, en arrivant chez Safran, au poste de **responsable métier logiciel critique**. L'ancienne mention « GADIRU » du dossier est erronée. Repère de date utile : la livraison du premier appareil de série à l'Armée de l'air est du 30 septembre 2013, donc postérieure à sa période.
+
+## Notes techniques pour Olivier, dictées par François le 2026-08-17 (relecture du dossier de compétences)
+
+### Le fil directeur, en trois temps
+
+Formulation validée, à servir dès qu'on parle du code généré :
+
+> J'ai commencé par générer du code sous contrainte de preuve : SCADE et Simulink sur le GADIRS, où le modèle produit le code et où la qualification porte sur la chaîne de génération autant que sur le résultat. Puis j'ai passé deux ans avec des générateurs sans contrainte, les modèles de langage, qui produisent vite et sans rien garantir. Ce que j'installe aujourd'hui, l'hexagonale en amont et le TDD ensuite, c'est le retour de la contrainte, par une autre porte.
+
+**Vocabulaire à éviter** : « retour vers le craft ». François n'y était pas avant. Ce qui revient, c'est la contrainte de preuve, connue par la certification et formalisée autrement par le craft.
+
+### Model based design sur le GADIRS
+
+Certaines fonctions applicatives étaient générées depuis des modèles **SCADE** et **Simulink**. C'est la racine du fil ci-dessus : la question « comment faire confiance à du code que je n'ai pas écrit » est traitée par François depuis 2009, avec des outils qualifiés pour ça, quinze ans avant que l'IA la pose à tout le monde.
+
+### Bubble, 2023 (hors dossier, matière orale seulement)
+
+Application de vente de paniers maraîchers en livraison, développée sur **Bubble.io** en 2023. Décision de François le 17/08 : **ne pas l'afficher dans le dossier de compétences** (no-code, contre-productif sur un poste de tech lead software). Sert à l'oral, comme maillon du fil : un modèle visuel qui produit l'application, la version grand public du model based design. Attention, l'application est liée au dossier One Farm To Go, donc au litige en cours : parler de l'application, jamais du litige.
+
+### Le SaaS de prospection : le code est généré
+
+Le front Next.js et le back ont été produits en IA générative. **Rien de tout ça n'est écrit dans le dossier** (un dossier de compétences ne dit pas comment le code a été tapé), mais François l'annonce lui-même à l'oral dès que la slide arrive, sans attendre la question : celui qui le dit garde la main, celui qui le laisse deviner la perd. **Ne pas parler d'autofinancement** (décision du 17/08) : c'est un résultat d'entrepreneur, hors sujet pour un coach craft.
+
+Question qui suivra, à préparer : est-ce que ce code est maintenable, et comment tu le sais. C'est là que l'absence de TDD se voit le plus, et c'est ce qui justifie que ce soit le chantier suivant.
+
+### Pourquoi Node.js et Express (note demandée par François)
+
+**Poser la distinction d'entrée** : JavaScript est le langage, Node.js l'environnement d'exécution, Express le framework web. Trois objets différents, et le dire évite la confusion la plus courante sur ce terrain.
+
+**Le choix.** Le front est en Next.js et TypeScript. Node.js côté serveur donne un seul langage sur les deux moitiés, des types partagés entre client et serveur, et aucune rupture de contexte. La charge du produit est dominée par des attentes réseau (API de prospection, paiement, modèles de langage), pas par du calcul : le modèle non bloquant de Node est fait pour ça.
+
+**La limite, assumée.** Node exécute le JavaScript sur un seul fil : tout travail gourmand en processeur y bloque le reste. D'où les files de tâches et les workers séparés, qui sortent le travail lourd du fil principal. Et le typage vient de TypeScript, à la compilation, pas du runtime.
+
+**L'alternative écartée.** Python avec FastAPI, que François pratique par ailleurs. Critère qui a tranché : le front étant déjà en TypeScript, deux langages auraient coûté deux écosystèmes, deux jeux de modèles et deux chaînes d'outils, pour une application développée par une seule personne.
+
+### Plateforme : nginx et Traefik ne se remplacent pas
+
+Ils sont en série sur le VPS : nginx sur 443 avec les certificats, puis le NodePort 30080 de Traefik, puis l'Ingress, puis le Service. servicelb a été désactivé à l'installation de k3s précisément pour que nginx garde 80 et 443. nginx sert par ailleurs tous les vhosts hors cluster. Savoir où chacun se place est ce qui distingue celui qui a monté la chaîne de celui qui l'a lue.
+
+### Kubernetes durci : la nuance à tenir à l'oral
+
+La mention du dossier vient du **lab du 10 août 2026**, documenté sur preuves dans `projets/formation-outils-factory/` : ServiceAccounts dédiés sans jeton monté, NetworkPolicies en refus par défaut avec trois flux et un pod intrus effectivement bloqué, Pod Security Standards en restricted avec refus d'admission observé puis mise en conformité, sondes et preStop après un trou de service au rollout (mesuré ensuite à 127 requêtes et zéro échec). C'est réel, daté et vérifiable, **mais c'est son infrastructure et cela date de trois semaines** : le dire, sinon un client entend « a durci des clusters en production ».
+
+### Les publics accompagnés ne sont pas des développeurs
+
+Dentistes, directions informatiques de groupes (Groupe MP), agences, industrie. Aucune équipe de développement produit. La slide de formation a donc été **supprimée** du dossier et la mention descendue en une ligne de compétences, avec la formulation exacte : « formation à l'IA générative auprès de professionnels et de directions informatiques (santé, immobilier, industrie) ». Jamais « équipes techniques », qui fait entendre des ingénieurs.
+
+Formule pour l'oral, si Olivier creuse le « j'accompagne des équipes sur leurs pratiques de dev » du mail du 07/08 à Aurore : **« je forme des publics techniques et métier à l'IA générative ; les équipes de développement que j'ai encadrées, c'était chez Thales et Safran. »**
+
+### MMR : la certification, et la meilleure preuve d'arbitrage du dossier
+
+**MMR** = Multi-Mode Receiver, le récepteur multimode d'aide à l'atterrissage. François en a eu la charge au niveau **logiciel** (1999-2005) puis au niveau **produit** (2005-2007). Certification **DO-178B, niveau DAL A** (le plus critique). Le **dossier et les déviations ont été défendus devant l'EASA à Cologne**.
+
+Ce qu'il en retient comme fait saillant : la **renormalisation de l'interopérabilité air-sol et son impact sur le développement logiciel**. Une norme externe change en cours de développement, sur un produit au niveau de criticité maximal, et il faut mesurer ce que ça déplace dans du logiciel déjà écrit et déjà prouvé. C'est de l'analyse d'impact sous contrainte de preuve, et ça recoupe le récit sur la co-rédaction des MOPS validé le 10/08.
+
+**Pourquoi la déviation est l'argument décisif face à Olivier** : une déviation est un écart au référentiel qu'on assume et qu'on va justifier devant une autorité qui peut refuser. Sa phrase de mise en défaut est « pour qu'il y ait du design il faut qu'il y ait du choix ». François a fait exactement cela, avec l'EASA en face. Personne ne peut lui répondre qu'il n'a jamais eu à défendre un arbitrage.
+
+### Jalons programme sur le GADIRS
+
+La **tenue des jalons programme** était sous sa responsabilité. C'est ce qui rend l'arbitrage crédible : il ne conseillait pas sur la méthode, il portait le calendrier et décidait quand même où allait la rigueur. Parallèle direct avec le poste, où la pression vient du produit et de la release, et où Olivier cherche quelqu'un qui fasse tampon avec lui.
