@@ -535,3 +535,14 @@ Ce qu'il en retient comme fait saillant : la **renormalisation de l'interopérab
 ### Jalons programme sur le GADIRS
 
 La **tenue des jalons programme** était sous sa responsabilité. C'est ce qui rend l'arbitrage crédible : il ne conseillait pas sur la méthode, il portait le calendrier et décidait quand même où allait la rigueur. Parallèle direct avec le poste, où la pression vient du produit et de la release, et où Olivier cherche quelqu'un qui fasse tampon avec lui.
+
+### La ligne « CI/CD » de la trame Devoteam, et ce qu'elle porte vraiment (17/08)
+
+La trame du CV Analyzer impose cinq rubriques dans l'encadré technique de chaque slide, dont une nommée « CI/CD ». Relecture de François : sept réalisations affichaient ce label, aucune ne parlait d'intégration continue (MLOps, évaluation, vérification DO-178B...). Devant un coach craft, un label faux se voit. Correctif appliqué : la rubrique s'appelle **« Vérification »** partout où il n'y a pas de chaîne CI, et dit ce qui a réellement prouvé que ça marchait. Elle reste **« CI/CD » sur le seul SaaS**, avec ce qui existe dans le dépôt :
+
+- **GitHub Actions déclenché sur pull request** : construction sur deux versions de Node, lint, contrôle de types, tests avec couverture, validation des messages de commit (commitlint).
+- **Pre-commit** (husky et lint-staged) : lint et typage rejoués avant chaque commit.
+- **Publication** par semantic-release.
+- **Déploiement scripté** : construction locale, archive, redémarrage pm2, rechargement nginx. Scripté et **manuel**, donc pas de « déploiement continu » à revendiquer, et ne pas le dire à l'oral non plus.
+
+Une partie de cet outillage vient du squelette SaaS de départ. Ce qui est à François : il tourne, sur son code, avec ses tests. S'il est interrogé dessus, le dire dans cet ordre.

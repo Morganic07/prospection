@@ -91,7 +91,7 @@ peut pas prédire la sortie.
 **Résultat.** Gain de précision mesuré face aux approches classiques, temps de réponse sous
 200 ms, arbitrage qualité contre latence tranché avec des chiffres.
 
-### 4. Copilote de parsing de logs de sécurité : acteur télécom
+### 4. Copilote de parsing de logs de sécurité : acteur de cybersécurité
 
 **Contexte.** Industrialiser la prise en charge de nouveaux formats de logs sans réécrire une
 grammaire à chaque fois.
@@ -189,6 +189,12 @@ Français (natif), anglais (professionnel), italien et portugais (notions), espa
   jalons programme et les plans ; nginx et Traefik nommés dans leur chaîne ; em-dash purgés du pptx
   hérité du 30/07. Hors dossier par décision explicite : l'application Bubble de 2023, le mode de
   production du code du SaaS (généré), et tout propos d'autofinancement.
+- **Rubrique « CI/CD » de la trame (17/08)** : renommée « Vérification » sur six réalisations où
+  elle ne portait rien de tel ; conservée sur le SaaS seulement, avec la chaîne réelle (GitHub Actions
+  sur PR : build, lint, typage, tests avec couverture, commitlint ; pre-commit ; déploiement scripté,
+  manuel). Références à « data lake » supprimées, « acteur télécom » corrigé en « acteur de
+  cybersécurité », puce « bancs d'évaluation » retirée, bloc conception réécrit en « Conception et
+  tests ».
 - **Notes d'oral correspondantes** : `recits-entretien-cortaix.md`, section « Notes techniques pour
   Olivier, dictées par François le 2026-08-17 ».
 
