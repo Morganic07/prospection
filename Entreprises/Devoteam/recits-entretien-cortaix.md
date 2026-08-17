@@ -12,11 +12,11 @@
 3. **Stratégies de test mises en place** (avec le critère bloquant : quel niveau de couverture,
    pourquoi ce niveau, et quel autre schéma en prenant du recul)
 
-## Le récit maître : la GADIRU chez Safran, DAL A certifiée en itératif
+## Le récit maître : la GADIRS chez Safran, DAL A certifiée en itératif
 
 **Il couvre les trois axes à lui seul.** Faits donnés par François :
 
-- Équipement **GADIRU**, chez **Safran**, niveau **DAL A** (le plus critique : défaillance
+- Équipement **GADIRS**, chez **Safran**, niveau **DAL A** (le plus critique : défaillance
   catastrophique), sous **DO-178B** (confirmé par François le 10/08). Conséquences normatives :
   **critère d'arrêt à 100 % de couverture MC/DC**, traçabilité bidirectionnelle exigence vers
   vérification, indépendance exigée sur une partie des objectifs.
@@ -46,7 +46,7 @@ unique, moduler par criticité, et traiter un trou de couverture comme une quest
 plutôt que comme un score à remonter.
 
 **⚠️ Piège de formulation** : ne JAMAIS ouvrir par « je ne pilote pas par un pourcentage », la
-GADIRU contredit la phrase suivante.
+GADIRS contredit la phrase suivante.
 
 ## Axe 1, stratégie d'apprentissage : les autres munitions
 
@@ -395,7 +395,7 @@ présenter sans faille) :
 
 Sa question sera donc toujours, sous une forme ou une autre : **« et vous aviez envisagé quoi d'autre ? »** Parade systématique : n'énoncer aucune solution sans ses options écartées, le critère qui a tranché, et ce qui a été sacrifié. C'est la structure d'un ADR — et François en écrit (repo iTrust, ADR-001).
 
-Alternatives préparées : couche d'abstraction LLM (vs appel direct à l'API ; critère : dépendance fournisseur et obsolescence des modèles ; prix : une indirection à maintenir) ; GADIRU en itératif (vs cycle en V ; critère : le délai ; prix : dette documentaire assumée) ; radioaltimètre (vs réimplémentation d'après la spec ; critère : on ignorait quelles bizarreries étaient des défauts ; prix : on a figé des comportements non voulus).
+Alternatives préparées : couche d'abstraction LLM (vs appel direct à l'API ; critère : dépendance fournisseur et obsolescence des modèles ; prix : une indirection à maintenir) ; GADIRS en itératif (vs cycle en V ; critère : le délai ; prix : dette documentaire assumée) ; radioaltimètre (vs réimplémentation d'après la spec ; critère : on ignorait quelles bizarreries étaient des défauts ; prix : on a figé des comportements non voulus).
 
 **Réponse à garder si on est poussé sur un point suivi par convention** : « Là je n'ai pas conçu, j'ai appliqué la convention, et c'était délibéré : l'enjeu ne méritait pas une décision. Savoir où on ne conçoit pas fait partie du design. »
 
@@ -457,3 +457,21 @@ François ne participe ni aux forums ni aux communautés tech. C'est un critère
 Pourquoi elle tient : les labs sont réels, datés et validés sur preuves (`formations/outils-factory/progression.md`) ; elle montre une pratique d'apprentissage délibérée à quelqu'un dont le métier est la stratégie d'apprentissage des équipes ; et elle fait du manque une raison de venir.
 
 **À ne pas faire** : promettre d'aller à SoCraTes pour lui plaire. La question reviendra dans six mois. Si l'envie est réelle, c'est un sujet d'après-embauche.
+
+## GADIRS / A400M : le cadre méthodologique arbitré (dicté par François le 17/08, après le point Michel)
+
+Récit servi à Michel Kettenhoven et validé par lui. C'est la meilleure démonstration d'arbitrage du dossier, parce qu'il contient une décision coûteuse, assumée, et un dispositif qui la rend tenable.
+
+**Le contexte.** Programme GADIRS pour l'A400M. Il a fallu modifier le cadre méthodologique pour tenir ensemble la qualité et les délais : introduire de l'agilité dans du développement critique, ce qui n'est pas le régime naturel de ce type de programme.
+
+**Le dispositif.** Création de standards, enrichis par les débriefs d'équipe, et vérifiés au plus tard lors des phases de revue de conception. Les standards ne descendent pas d'en haut, ils remontent de la pratique, et la revue est le point de contrôle, pas le point de départ.
+
+**La question qui a forcé la décision.** Que fait-on du code maquette développé à partir de la spécification de haut niveau ? Réponse : inutilisable en l'état, impossible à réutiliser.
+
+**L'arbitrage.** Trancher pour une phase de redesign, après la revue intermédiaire, en sachant qu'elle générerait de la **dette documentaire au niveau de la conception**. La dette est choisie, nommée, et située : sur la documentation de conception, pas sur le code ni sur la preuve.
+
+**Ce qui rend l'arbitrage tenable.** Un gros focus sur les interfaces entre fonctions, avec un outil de **génération des interfaces avec les fournisseurs, centralisé**, qui permet d'anticiper les problèmes de version entre composants logiciels. Autrement dit : on accepte de la dette là où elle se rattrape, et on met l'effort là où une erreur coûte le plus, à l'intégration.
+
+**Pourquoi ce récit est le bon face à Olivier.** Il répond d'avance à sa phrase de mise en défaut : il y avait un choix, il a été tranché sur des critères, et le prix est nommé. Il montre aussi qu'un cadre méthodologique se modifie quand le programme l'exige, ce qui est exactement ce qu'on attend d'un lead qui doit tenir entre un coach craft et un PO qui réclame la release.
+
+**Tranché par François le 17/08** : le programme s'écrit **GADIRS**, pour **GNSS Air Data Inertial Reference System**, sur l'**A400M**. Il l'a mené **de 2009 à 2012**, en arrivant chez Safran, au poste de **responsable métier logiciel critique**. L'ancienne mention « GADIRU » du dossier est erronée. Repère de date utile : la livraison du premier appareil de série à l'Armée de l'air est du 30 septembre 2013, donc postérieure à sa période.
