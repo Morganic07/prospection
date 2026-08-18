@@ -302,3 +302,8 @@ Après le point Michel de 9h (accord de Michel sur la lecture du besoin d'Olivie
 François a envoyé le brouillon `r-2150275184376606484` (objet « Dossier de compétences : développement applicatif », pièce jointe `Dossier_de_competences_Francois_PINA.pptx`, 14 slides, corps court au tutoiement) et supprimé les six brouillons obsolètes. La version envoyée est `dossier_competences_François_Pina_DEV.pptx` dans ce dossier. **Balle chez Pierre** : ajustements éventuels avant présentation, puis déclenchement de l'entretien avec Olivier Albiez.
 - **Ce qui reste ouvert côté Devoteam** : la date de l'entretien Olivier ; le résultat de la soutenance forfait d'Aurore du 13/08 et son retour de congés (24/08, non confirmé) ; l'information BNP et le contact porteur de l'asset du forfait, dans le camp d'Aurore depuis le 07/08.
 - **Ce qui reste ouvert côté préparation** : `formations/craft-olivier` (0/6, quiz OOP à rejouer complet), la méthode de calcul du -30 % annoncé à Aurore, la vérification à la source de la déclaration d'Uncle Bob sur le code généré avant de la citer.
+
+## 2026-08-18 — Artifacts de la session du 17/08 (références)
+- Brief du point Michel du 17/08 : https://claude.ai/code/artifact/9df1297e-41e8-4240-a533-89da7b1ea9b0
+- Rendus du dossier de compétences pour approbation (dernière version publiée avant les ultimes retouches) : https://claude.ai/code/artifact/ee364da6-d092-4adc-b0b9-6e07ff534507
+- Le fichier qui fait foi est celui du dépôt, `dossier_competences_François_Pina_DEV.pptx`, identique à la pièce jointe envoyée à Pierre.
