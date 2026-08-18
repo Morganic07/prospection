@@ -31,3 +31,19 @@ Suite du process : entretien de vingt minutes la semaine du 31/08 pour les profi
 **Garde pour l'oral, hors page** : le journal durable est un stock de donnees personnelles (chiffrement, retention, purge), et le rejeu d'une mission en simulation depuis son journal.
 
 **Point d'arbitrage pour Francois** : la partie 2 est passee de 821 a environ 1000 mots, un peu au-dessus de la page demandee. Le paragraphe sur le zombie est le candidat a la coupe si l'on veut tenir strictement la contrainte. Artifact remis a jour (meme URL, version `v2 apres brainstorming`). Brouillon Gmail toujours pas cree.
+
+2026-08-18 17:30 - **CE POSTE N'EST PAS UN SALARIAT : c'est une association.** Question de Francois, verifiee sur l'annonce elle-meme (LinkedIn 4450645087, relue par l'API Unipile ; l'offre a ete FERMEE le 14/08 a 20h15, deux jours apres la candidature, et le fondateur a lance sa selection sur les candidats deja recus).
+
+L'annonce ne mentionne **aucun type de contrat, aucune remuneration, aucun statut**. Sa rubrique CONDITIONS tient en une phrase : « DAAT'System est actuellement en cours de constitution et prepare son premier financement. » Une societe en cours de constitution n'a pas d'existence juridique, elle ne peut donc pas signer de CDI. Le reste du texte confirme la lecture : « le/la CTO qui en prendra la responsabilite technique **aux cotes du fondateur** », « vous ne prenez pas la direction d'une technologie deja figee, vous participez a la construire ». Et la derniere etape du process annonce par Eythan Mequies le 18/08 est une « discussion franche sur les roles, les responsabilites, **le capital et les conditions d'une eventuelle association** ».
+
+Consequences pour le dossier : les deux valeurs engageantes habituelles de Francois (100 k EUR de pretention, disponibilite au 01/10/2026, cf. memoire `candidatures-valeurs-engageantes`) ne s'appliquent pas telles quelles ici ; il faudra raisonner en pourcentage au capital plus un salaire de fondateur, probablement faible ou differe jusqu'au tour de table. Point a mettre au credit du fondateur : entre l'exercice ecrit et l'association, il a prevu une etape de travail **remunere** sur un vrai sujet, donc pas de travail gratuit qui s'eternise.
+
+Questions a poser a l'entretien de 20 min de la semaine du 31/08, pas dans le mail de lundi : valorisation envisagee, pourcentage au capital, avancement reel du financement, investisseurs deja engages, date prevue de constitution de la societe.
+
+2026-08-18 17:05 - **BROUILLON DE REPONSE CREE** (`r-8010739358681269131`), en reponse au message du fondateur, **fil `1a014ebca94e0727`**. Non envoye : envoi par Francois.
+
+**Correction d'une erreur de tracage** : la reponse d'Eythan Mequies du 18/08 n'est PAS dans le fil de la candidature (`19ff51b74721abbe`, qui ne contient toujours que le mail de Francois du 12/08). Il a ouvert un **nouveau fil**, sujet « Candidature CTO DAAT'System - Francois Pina ». Son message etait encore non lu dans Gmail au moment de la creation du brouillon. Repondre dans l'ancien fil aurait sorti la reponse de la conversation qu'il suit.
+
+Forme retenue : **tout dans le corps du mail**, pas de piece jointe. Un PDF se serait mieux mis en page, mais l'enonce dit « par retour de mail », le fondateur depouille des dizaines de candidatures, et un corps de mail se lit sans clic. La machine a etats est dans un bloc `<pre>` du corps HTML, ce qui garde l'alignement des fleches sous Gmail (une police proportionnelle l'aurait deforme). Version plein texte fournie en parallele.
+
+Texte envoye : la **v3** du 18/08 (passe du skill anti-slop), sans les notes internes. Si le texte bouge encore, **recreer le brouillon** plutot que le modifier : `update_draft` casse le rattachement au fil (cf. memoire `reponses-mail-repartir-du-fil`).
