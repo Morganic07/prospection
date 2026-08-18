@@ -3106,10 +3106,13 @@
   "raison": "Meilleur fit metier du lot : audit de maturite IA d'une codebase, deploiement d'agents de codegen en CI/CD et IDE, KPI de productivite, formation des equipes de dev - c'est le metier ClaudeCoder de Francois, chez une ESN partenaire directe d'Anthropic. Le filtre ecole d'ingenieur tombe passe 10 ans d'XP. Reserve : fourchette 60-90 k EUR, soit au mieux le niveau du package Devoteam deja signe.",
   "statut": "entretien",
   "date_trouvee": "2026-08-03",
-  "notes": "95 candidats au 03/08. Employeur reel non nomme dans l'annonce (mention 'Theodoer' = groupe Theodo, annonce portee par TechTribe). Depose le 03/08 a 16h00 via Easy Apply (Dedenne) : formulaire en une etape, coordonnees + CV, aucune question filtre et AUCUN champ lettre de motivation (la lettre generee n'a pas pu etre transmise). Email de contact corrige avant envoi : LinkedIn pre-remplissait francoispina@free.fr (boite sans acces), remplace par francois@deers.fr. CV envoye : lettres/2026-08-03-consultant-transformation-ia-ai-coding-cv.pdf, charge a la main par Francois (shadow DOM). Reponse recruteur le 11/08 18h11 (LinkedIn, Olivier Lee) : propose un call de 15 min. Reponse envoyee le 12/08 (Raichu, via Unipile) avec creneaux jeudi 13 (10h-13h, apres 14h), mardi 18 ou mercredi 19. En attente du choix de creneau.",
+  "notes": "95 candidats au 03/08. Employeur reel non nomme dans l'annonce (mention 'Theodoer' = groupe Theodo, annonce portee par TechTribe). Depose le 03/08 a 16h00 via Easy Apply (Dedenne) : formulaire en une etape, coordonnees + CV, aucune question filtre et AUCUN champ lettre de motivation (la lettre generee n'a pas pu etre transmise). Email de contact corrige avant envoi : LinkedIn pre-remplissait francoispina@free.fr (boite sans acces), remplace par francois@deers.fr. CV envoye : lettres/2026-08-03-consultant-transformation-ia-ai-coding-cv.pdf, charge a la main par Francois (shadow DOM). Reponse recruteur le 11/08 18h11 (LinkedIn, Olivier Lee) : propose un call de 15 min. Reponse envoyee le 12/08 (Raichu, via Unipile) avec creneaux jeudi 13 (10h-13h, apres 14h), mardi 18 ou mercredi 19. En attente du choix de creneau. Creneau CONFIRME le 18/08 15h08 (message LinkedIn envoye par Raichu sur decision de Francois) : mercredi 19/08 a 13h30, en VISIO, lien a recevoir d'Olivier Lee sur LinkedIn. Evenement calendrier cree.",
   "date_postulation": "2026-08-03",
   "date_reponse": "2026-08-11",
-  "contact": "Olivier Lee (Senior Tech Talent Partner, LinkedIn)"
+  "contact": "Olivier Lee (Senior Tech Talent Partner, LinkedIn)",
+  "date_entretien": "2026-08-19",
+  "entretien_format": "visio 15 min, lien LinkedIn a recevoir",
+  "entretien_interlocuteur": "Olivier Lee (Senior Tech Talent Partner)"
  },
  {
   "url": "https://www.linkedin.com/jobs/view/4446209138",
@@ -3417,9 +3420,11 @@
   "score_agent": 7,
   "raison": "Scale-up parisienne (160 pers., clients Citi/KPMG/BNP), rattachement direct CEO, mandat : deploiement IA a l'echelle de l'entreprise + gouvernance logicielle (~1,1 M EUR de budget outils). Le volet adoption/formation colle au profil formateur. Reserve : ~50 % du poste est ops/outillage interne (SIRH, rationalisation), pas de l'IA pure, et l'annonce precise 'not an engineer'.",
   "notes": "Publiee le 10/08. 25 candidats au 12/08. Depot : upslide.recruitee.com/o/head-of-ai-enablement. Contact TA : Sihem Yahla (linkedin.com/in/sihemyahla). Process 3 semaines, case study 2h. Lot lettre+CV du 12/08 prêt (lettres/2026-08-12-upslide-head-of-ai-enablement*). La lettre mentionne le process de mai-juin (Team Leader IA, entretiens Hawa Timera + François Bard CTO) sur consigne de François, qui lève l'interdit de repostuler du 15/06. Dépôt Recruitee confié à Dedenne le 12/08. | DEPOSEE le 12/08 vers 14h00 sur Recruitee (confirmation a l ecran : All done, onglet marque Applied). CV + lettre joints. Reponses au formulaire : disponible 2-3 j a Paris oui, anglais C1, francais C2, aucune autorisation de travail necessaire, source LinkedIn, date de debut au 01/10/2026, pretention 100 000 EUR (plafond de la fourchette affichee 80-100 k, choix de Francois). Question ouverte du formulaire : reponse redigee reprenant les 3 axes de la lettre, dont le rappel explicite du process de mai-juin.",
-  "statut": "postulé",
+  "statut": "refusé",
   "date_trouvee": "2026-08-12",
-  "date_postulation": "2026-08-12"
+  "date_postulation": "2026-08-12",
+  "date_refus": "2026-08-17",
+  "raison_refus": "Mail de Sihem Yahla (TA) du 17/08 06h05 : « your profile does not entirely correspond with our search », candidature non retenue, vivier ouvert pour d'autres postes. Second refus UpSlide apres celui du 09/06 (Team Leader IA)."
  },
  {
   "url": "https://www.linkedin.com/jobs/view/4450645087",
@@ -3430,11 +3435,12 @@
   "secteur": "prive",
   "score_agent": 7,
   "raison": "Sur le papier, le poste reve : CTO d'une IA autonome et souveraine (agent Cara, modeles locaux, infra on-prem DAAT'One), securite et souverainete en fondation : le discours exact de Francois. MAIS societe 'en cours de constitution' qui 'prepare son premier financement' : risque pre-seed maximal (remuneration, perennite). 64 candidats au 12/08.",
-  "notes": "Publiee le 10/08. Candidature par EMAIL : e.mequies@daatsystem.com (CV + quelques lignes sur ce qu'on a construit). Fondateur : Eythan Mequies (linkedin.com/in/eythan-mequies). Brouillon Gmail créé le 12/08 (2 PJ : lettre + CV) vers e.mequies@daatsystem.com. ENVOI À FAIRE PAR FRANÇOIS. ENVOYÉ par François le 12/08 à 10h48 (vérifié dans Gmail, fil 19ff51b74721abbe).",
+  "notes": "Publiee le 10/08. Candidature par EMAIL : e.mequies@daatsystem.com (CV + quelques lignes sur ce qu'on a construit). Fondateur : Eythan Mequies (linkedin.com/in/eythan-mequies). Brouillon Gmail créé le 12/08 (2 PJ : lettre + CV) vers e.mequies@daatsystem.com. ENVOI À FAIRE PAR FRANÇOIS. ENVOYÉ par François le 12/08 à 10h48 (vérifié dans Gmail, fil 19ff51b74721abbe). | REPONSE DU FONDATEUR le 18/08 14h49 : exercice de selection identique pour tous, a rendre par mail AVANT LUNDI 24/08 23h. Deux livrables : (1) une realisation technique dont Francois est fier, lien si public, 5 lignes max sur sa contribution, la decision technique la plus discutable et ce qu'il a sacrifie ; (2) environ une page sur la durabilite des missions de Cara (agent autonome multi-etapes, sur machine cliente, sans cloud) : ce qui doit etre durable, la source de verite, que faire quand l'issue d'une action externe est inconnue au redemarrage, connecteurs aux garanties inegales, ce qu'on peut promettre au client ; finir par direction d'architecture, propriete jamais violable apres panne, scenario qui met la proposition en difficulte. Outils IA autorises, reprise a l'oral ensuite. Suite : entretien de 20 min semaine du 31/08, puis travail remunere sur un vrai sujet, puis discussion roles, capital et association.",
   "statut": "postulé",
   "date_trouvee": "2026-08-12",
   "gmail_draft_id": "r-4886646775633310212",
-  "date_postulation": "2026-08-12"
+  "date_postulation": "2026-08-12",
+  "date_reponse": "2026-08-18"
  },
  {
   "url": "https://www.linkedin.com/jobs/view/4451124174",
