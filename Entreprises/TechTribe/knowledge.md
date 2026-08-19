@@ -4,10 +4,10 @@
 
 - **Secteur :** ESN tech française indépendante, entité Data & AI créée en 2016 (croissance annoncée > 30 %/an)
 - **Taille :** plus de 700 personnes, 100 M€ de chiffre d'affaires en 2025, 15 ans d'existence
-- **Groupe :** l'annonce parle de « Theodoer » et d'un chemin vers le Partnership, donc **groupe Theodo** ; l'employeur réel n'est pas nommé dans l'offre, elle est portée par la marque TechTribe
+- **Groupe :** **l'employeur réel est Theodo**, confirmé de vive voix par Olivier Lee le 19/08/2026. L'annonce ne le nommait pas (elle parlait de « Theodoer » et d'un chemin vers le Partnership) : TechTribe est la marque qui porte l'offre. Bureaux **Paris 17e**
 - **Partenariats :** partenaire direct **Anthropic et Google** (accès aux modèles et aux équipes produits avant publication)
 - **LinkedIn :** company/techtribe-agency (company_id 91664233)
-- **Localisation du poste :** Paris, hybride (télétravail partiel, pas de full remote)
+- **Localisation du poste :** Paris 17e (locaux Theodo), hybride **2 jours par semaine sur site** (confirmé au call du 19/08)
 
 ## Postes visés
 
@@ -21,7 +21,7 @@ Annonce : https://www.linkedin.com/jobs/view/4446584796 (publiée le 29/07/2026,
 
 | Nom | Rôle | Email | Ton | Notes |
 |-----|------|-------|-----|-------|
-| - | - | - | - | `hiring_team` vide côté API Unipile ; l'annonce se termine par « Écris-moi, c'est confidentiel » sans nommer l'auteur. À identifier si réponse. |
+| Olivier Lee | Senior Tech Talent Partner (quant finance & deep tech) | olivier@tech-tribe.fr | tutoiement d'emblée, direct, s'adapte aux créneaux | Premier filtre, pas le décideur technique. Contact par messagerie LinkedIn (relation 2e niveau au départ). A tenu le call du 19/08. Travaille depuis un fuseau américain (son agenda était réglé sur America/Bogota le 19/08). |
 
 ## Contexte candidature
 
@@ -31,4 +31,6 @@ Angle retenu dans la lettre : la double posture assumée (code et architecture d
 
 **Filtre école d'ingénieur :** l'annonce est explicite et sans détour, la liste d'écoles est un vrai couperet en dessous de 7 ans d'expérience, elle s'élargit entre 6 et 10 ans, et **passé 10 ans l'expérience prime largement**. Avec 15 ans en grand groupe industriel, François passe par l'ancienneté, pas par le diplôme.
 
-**Réserve :** fourchette annoncée **60-90 k€ en CDI**, soit au mieux le niveau du package Devoteam déjà signé. C'est le point faible du dossier ; l'intérêt est le contenu du poste et l'accès aux équipes produits d'Anthropic.
+**Rémunération, état au 19/08/2026 :** l'annonce affichait 60-90 k€ ; Olivier Lee a confirmé **90 k€** au call, en précisant que c'est **négociable**. Or 90 k€ est exactement le niveau du package Devoteam déjà signé, donc à ce chiffre le changement n'a aucun intérêt financier. **François a posé sa prétention à 100 k€ pendant le call**, avec cet argument. L'intérêt du poste reste son contenu et l'accès aux équipes produits d'Anthropic.
+
+**Suite du process :** c'est **Theodo qui recontacte** si le profil l'intéresse, sans date ni engagement. Olivier a prévenu que les équipes Theodo sont en congés et que la semaine du 19/08 serait calme.
