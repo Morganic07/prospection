@@ -32,3 +32,5 @@ Format : `YYYY-MM-DD HH:MM - [événement]`
 - **Suite du process : c'est Theodo qui recontacte si le profil les interesse.** Aucune date, aucun engagement de rappel. Olivier previent que **la semaine risque d'etre calme, les equipes Theodo etant en conges**.
 
 Statut inchange dans candidatures.json : entretien. Prochain geste cote Francois : attendre, puis relancer si rien vers la rentree.
+
+2026-08-19 14:05 - Precision de Francois sur le contenu de l'echange : sur la partie **methodologie Claude Code face au craftsmanship**, les societes citees en exemple ont ete **Cronite Group et Thales**. A reutiliser telles quelles si Theodo rappelle, pour que le recit reste coherent d'un entretien a l'autre (Cronite Group est un client de la periode freelance, Thales une experience de la periode industrielle, trois postes successifs).
