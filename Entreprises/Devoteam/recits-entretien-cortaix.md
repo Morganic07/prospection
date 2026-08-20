@@ -546,3 +546,124 @@ La trame du CV Analyzer impose cinq rubriques dans l'encadré technique de chaqu
 - **Déploiement scripté** : construction locale, archive, redémarrage pm2, rechargement nginx. Scripté et **manuel**, donc pas de « déploiement continu » à revendiquer, et ne pas le dire à l'oral non plus.
 
 Une partie de cet outillage vient du squelette SaaS de départ. Ce qui est à François : il tourne, sur son code, avec ses tests. S'il est interrogé dessus, le dire dans cet ordre.
+
+## Profil de Cédric HARTLAND (sources publiques, 20/08 au soir)
+
+**L'orthographe est « Hartland », avec un H.** François l'a rapporté « Artland » : sous cette forme, ni le web
+ni LinkedIn ne renvoient quoi que ce soit. Retrouvé par recherche LinkedIn sur les variantes.
+Profil : `linkedin.com/in/hartland`. Localisation Issy-les-Moulineaux, comme le site CortAIx. Relation au 2e
+degré de François, une relation partagée.
+
+### Ce qu'il est
+
+- **Head of Discipline & Software Lead at CortAIx Factory (Thales), depuis juin 2026.** Avant cela, **Head of
+  Discipline - Software engineering chez Thales depuis septembre 2022**. Il est donc dans la maison depuis
+  quatre ans, et il tient la discipline logicielle, pas une ligne de produit.
+- Description qu'il donne lui-même de son poste actuel : approfondir le leadership d'ingénierie dans la
+  pratique, aider les équipes à livrer, et **conduire l'adoption de façons de travailler centrées sur les
+  agents IA**.
+- **Docteur en informatique et IA (Paris-Sud, 2005-2009)** : apprentissage pour le contrôle robotique
+  autonome, réseaux de neurones à mémoire, reservoir computing, stratégies évolutionnaires. Publications et
+  conférences au Canada, en Chine, en Italie. Ce n'est pas un manager qui a découvert l'IA en 2023.
+- **Enseignant de Software Craftsmanship à l'EPITA depuis octobre 2022** (filière apprentissage), toujours en
+  cours. Et avant Thales : **TDD Technical Leader puis Scrum Master chez CAST** (2010-2017), Head of
+  Engineering chez FuturMaster (migration monolithe vers microservices), Engineering Manager chez Talentsoft
+  puis PlayPlay.
+- En parallèle depuis mars 2026, **CEO de Noosia**, un SaaS de développement de compétences inspiré des
+  mécaniques de jeu free-to-play, avec des agents IA.
+- Compétences qu'il affiche lui-même sur ses deux postes actuels : **Claude Skills, GitHub Copilot, Anthropic
+  Claude, AI Agents**, software craftsmanship. Il pratique les mêmes outils que François au quotidien.
+- Certifications LinkedIn Learning orientées recrutement et management de managers (Hiring Your Team,
+  Onboarding New Hires, Managing New Managers, Delegating Tasks, 360-Degree Feedback).
+- Anglais professionnel courant, chinois élémentaire, français natif.
+- Une recommandation reçue de Frédéric Canonne, qu'il a managé 2 ans et demi : « pour la 1re fois de ma
+  carrière, j'ai eu un manager qui était également un coach ». Même registre qu'Olivier Albiez.
+
+### Son blog, Flow & Skills (depuis septembre 2025)
+
+`https://flow-and-skills.vercel.app/`, devise « Grow Potentials, drive Performance ». Douze articles connus,
+et la ligne est nette. À lire avant lundi, au moins les trois premiers :
+
+- **« The AI Amplifier: Why It Multiplies Your Team's Strengths and Its Debt Alike »** (07/06/2026). Sa phrase :
+  **« AI is a multiplier, and a multiplier has a sign. »** L'IA amplifie ce qui est déjà là, bonnes pratiques
+  comme dette, selon les fondations existantes.
+- « Reading the Radar: How AI Became an Engineering Discipline in Twelve Months » (23/02/2026).
+- « The Full Circle: 20 Years Ago I Studied AI » (19/02/2026).
+- « Why Technical Debt is Really Collaboration Debt » (02/11/2025), « Code as Shared Space » (23/11/2025),
+  « Knowledge Silos as Organizational Debt » (01/12/2025), « Discovering InnerSource » (15/12/2025).
+  Fil conducteur : la qualité de code n'est pas du perfectionnisme, c'est une condition de la collaboration.
+- « The Four Pillars of Software Craftsmanship » (16/11/2025), « The 1968 Software Crisis Never Ended »
+  (09/11/2025).
+
+### Ce que ce profil change pour l'entretien
+
+- **L'hypothèse « patron métier hors du registre craft » est fausse, et je l'avais écrite hier soir.** Cédric
+  Hartland enseigne le craftsmanship, a été référent TDD, et écrit sur les quatre piliers du craft. François
+  aura donc **deux hommes du craft en face**, pas un coach et un manager de production. Toute la matière des
+  11 sujets de Michel garde sa valeur, et le mock contre le stub peut très bien tomber.
+- **L'IA n'est pas un à-côté du poste, c'est le sujet de celui qui pilote la discipline.** Le dossier notait
+  jusqu'ici, d'après Olivier, que l'IA appliquée à l'outillage était un sujet en cours sans aide, et François
+  avait acté que l'IA ne serait pas son quotidien. Ce n'est pas contradictoire mais ce n'est plus le même
+  poids : le Head of Discipline conduit l'adoption des façons de travailler centrées agents. La question
+  « qu'est-ce que tu fais concrètement avec des agents dans ton travail de développement » est probable, et
+  François a une réponse que peu de candidats ont.
+- **Le pont le plus solide est sa propre thèse : l'IA amplifie ce qui est déjà là.** C'est exactement la
+  position que François tient depuis le début (obtenir de l'IA un code propre et maintenable par les
+  équipes, pas de la vitesse brute). Elle se raconte avec le copilote iTrust et avec les tests de
+  caractérisation : sans filet, l'agent amplifie la dette.
+- **Ne pas réciter son blog.** Le citer une fois, sur le fond, comme un point d'accord vérifié, et enchaîner
+  sur du vécu. Face à quelqu'un qui enseigne le craft, la posture déjà retenue vaut double : François
+  n'appartient pas au mouvement craftsmanship, il en prend ce qui rend le code des équipes maintenable.
+
+## Le Manifeste du Software Craftsmanship (texte intégral)
+
+Écrit à Libertyville (Illinois) en décembre 2008, publié en mars 2009, plus de 30 000 signataires.
+Site officiel : `manifesto.softwarecraftsmanship.org`. Olivier Albiez en est signataire (relevé le 10/08),
+et Cédric Hartland enseigne cette matière à l'EPITA. Le texte se copie librement, mais **uniquement en
+entier** : c'est la seule condition posée par ses auteurs, donc il est reproduit tel quel ici.
+
+### Version originale
+
+> As aspiring Software Craftsmen we are raising the bar of professional software development by practicing
+> it and helping others learn the craft. Through this work we have come to value:
+>
+> - Not only working software, but also **well-crafted software**
+> - Not only responding to change, but also **steadily adding value**
+> - Not only individuals and interactions, but also **a community of professionals**
+> - Not only customer collaboration, but also **productive partnerships**
+>
+> That is, in pursuit of the items on the left we have found the items on the right to be indispensable.
+
+### Traduction française
+
+> En tant qu'aspirants Artisans du Logiciel, nous relevons le niveau du développement logiciel
+> professionnel en le pratiquant et en aidant les autres à apprendre le métier. Ce travail nous a amenés
+> à valoriser :
+>
+> - Non seulement des logiciels opérationnels, mais aussi **des logiciels bien conçus**
+> - Non seulement l'adaptation aux changements, mais aussi **l'ajout constant de valeur**
+> - Non seulement les individus et leurs interactions, mais aussi **une communauté de professionnels**
+> - Non seulement la collaboration avec les clients, mais aussi **des partenariats productifs**
+>
+> C'est-à-dire qu'en recherchant les éléments de gauche, nous avons trouvé les éléments de droite
+> indispensables.
+
+### Ce qu'il faut en retenir pour l'oral
+
+- **La forme est le fond.** Le manifeste Agile de 2001 oppose (« plutôt que »). Celui du craft **ajoute**
+  (« non seulement, mais aussi »). Il ne corrige pas l'agilité, il la prolonge en refusant qu'elle serve
+  d'excuse à livrer du code sale. C'est le seul point de structure à connaître, et il suffit à montrer
+  qu'on a lu le texte plutôt qu'une liste de pratiques.
+- **Le manifeste ne contient ni TDD, ni pair programming, ni SOLID.** Ces pratiques sont des moyens que la
+  communauté s'est donnés, pas le texte lui-même. Confondre les deux est le marqueur de celui qui récite.
+- **La troisième ligne est celle qui coûte à François** : la communauté de professionnels. Il ne fréquente
+  ni forums ni communautés tech, c'est un critère explicite d'Olivier (SoCraTes). Le dire simplement,
+  sans rien fabriquer, et enchaîner sur ce qu'il fait à la place : transmission en interne, formation,
+  encadrement d'équipes chez Thales et Safran.
+- **La quatrième ligne est celle qui le sert le mieux** : partenariats productifs plutôt que simple
+  collaboration client. C'est exactement la posture d'un lead qui fait tampon entre un PO qui réclame la
+  release et une équipe sous pression, et c'est le besoin nommé par Olivier le 11/08.
+- **La position de François reste celle déjà arrêtée** : il n'appartient pas au mouvement craftsmanship,
+  son objectif est d'obtenir de l'IA un code propre et maintenable par les équipes. Connaître le texte
+  sert à parler la même langue, pas à se réclamer d'une appartenance. Face à un signataire et à un
+  enseignant du sujet, la revendication serait immédiatement testée.
