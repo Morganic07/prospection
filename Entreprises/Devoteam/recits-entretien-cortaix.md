@@ -830,3 +830,134 @@ rien à voir, et le dire soi-même désamorce l'objection) :
   est l'effet mesuré sur le temps de revue, qui est une mesure interne publiée.
 - **Ne pas enchaîner les trois chiffres à la suite.** Un seul suffit à l'oral, et c'est celui du temps de
   revue, parce qu'il porte sur un effet et pas sur un volume.
+
+## Le blog de Hartland lu pour de vrai : six articles, et ce qu'ils ouvrent (21/08)
+
+`https://flow-and-skills.vercel.app/`, devise « Grow Potentials, drive Performance », douze articles
+en anglais. Six lus intégralement le 2026-08-21 : les trois derniers publiés, plus les deux qui
+touchent directement à la revue de code et celui sur les quatre piliers du craft.
+
+**Règle de conversation, rappelée** : le citer une fois, sur le fond, comme un accord vérifié, puis
+enchaîner sur du vécu. Réciter son blog devant lui serait le pire usage possible de cette lecture.
+
+### 1. « The AI Amplifier » (07/06/2026), son article le plus récent et le plus engageant
+
+Sa thèse, à connaître mot pour mot parce qu'il la répète : **« AI does not add a capability to your
+team. It multiplies the one you already have »**, et **« a multiplier has a sign »**. Il l'adosse
+explicitement à l'effet Matthieu : l'IA amplifie les fondations existantes, bonnes pratiques comme
+dette.
+
+Quatre axes d'amplification qu'il détaille : vitesse contre capacité de revue, contexte contre
+hallucination, tests contre régressions, et expérience (l'avantage est inégal, il penche vers les
+seniors). Deux formules à retenir : le piège est de confondre **« generating code with building
+software »**, et la documentation n'est plus un « overhead » mais un **« substrate »** que l'agent
+consulte.
+
+Sa conclusion : les équipes qui gagnent font **« the boring, foundational work first »**.
+
+**Chiffres qu'il avance** (six réponses sécurisées sur dix avec un prompt naïf contre dix sur dix
+avec discipline, 70 % de régressions en moins avec du TDD par agents, temps jusqu'à la pull request
+divisé par deux mais attente en revue multipliée par 4,6, seniors cinq fois plus productifs que les
+juniors, vulnérabilités open source en hausse de plus de 100 % sur un an). **Ne pas les reprendre à
+son compte** : je n'ai pas vérifié leurs sources. En revanche, le « 4,6 fois plus long en revue » est
+le chiffre qui sert le mieux la conversation, parce qu'il dit que le goulot s'est déplacé vers la
+revue, ce qui est exactement le terrain de François.
+
+**L'ouverture, et c'est la meilleure du dossier** : sa thèse et celle de François sont la même, et
+François l'a vécue avant de la lire. Le copilote iTrust et les tests de caractérisation le montrent :
+sans filet, l'agent amplifie la dette. Dire l'accord en une phrase, puis raconter.
+
+### 2. « Reading the Radar » (23/02/2026)
+
+Lecture des trois derniers volumes du **ThoughtWorks Technology Radar** (octobre 2024, avril 2025,
+novembre 2025). Ce qu'il en retient est un rythme en trois temps, qu'il rapproche du cloud, du DevOps
+et des microservices : **« Explosion. Structuring. Consolidation. »** Le volume 31 signalait les
+« coding assistance antipatterns » (sur-dépendance au code généré, érosion de la compréhension du
+développeur), le 32 marque le passage de « try everything » à « engineer it properly », le 33
+consolide autour du **context engineering** et de l'adoption du protocole MCP d'Anthropic.
+
+Détail qui dit qui il est : il précise pourquoi le radar vaut quelque chose, **« ThoughtWorks doesn't
+talk to vendors »**. Il juge une source avant de s'en servir.
+
+**Sa conclusion, qui est une question déguisée pour un candidat** : « you're choosing which practices
+to adopt, which protocols to invest in, which antipatterns to avoid. These choices compound. »
+Attendre une question du type « qu'est-ce que tu as choisi d'adopter, et qu'est-ce que tu as choisi
+d'écarter ». François a une réponse rare : il utilise MCP au quotidien (serveurs maison, dont
+mcp-gmail et toubib), donc il n'est pas en train de lire le radar, il est dans la case consolidation.
+
+### 3. « The Full Circle » (19/02/2026)
+
+Récit personnel : chercheur en IA il y a vingt ans (réseaux récurrents, bandits manchots dynamiques,
+optimisation stochastique), enseignant à Polytechnique, parti en 2010 parce que **« research and
+engineering needed a bridge »** qu'il ne voyait pas. Quinze ans de trajectoire d'ingénierie et de
+management, puis retour. Le point remarquable : **docteur en IA, il s'est réinscrit à une formation
+« Build Your AI Agent »** chez Join Lion, et il écrit que c'était « necessary ». Ses trois
+conclusions : **« Pragmatism beats theory »**, les rencontres avec des praticiens accélèrent
+l'apprentissage, et **« It's time to stop exploring and start shipping »**.
+
+**Ouverture directe pour François** : c'est le même geste que l'ISAE-SUPAERO pris en cours de
+carrière. Un homme qui assume de se remettre en position d'apprenant reconnaîtra celui qui l'a fait
+aussi. À placer si la conversation va sur le parcours, jamais comme une comparaison flatteuse.
+
+### 4. « Knowledge Silos as Organizational Debt » (01/12/2025), le raccord avec notre axe 1
+
+Il définit le silo comme **« critical system information held by a single person or very small
+group »**, et le qualifie de **« form of technical and human debt that accumulates silently until
+crisis reveals it brutally »**. Le cadre est le **bus factor**, présenté comme de la gestion du
+risque, pas comme du confort d'équipe. Quatre motifs nommés : interruption, goulot, régression,
+et pourrissement de la documentation.
+
+Ses dispositifs : pair programming avec ses variantes (Strong-Style, Ping-Pong, Evil Twin, Silent),
+rotation ciblée sur les systèmes critiques, et **revue asynchrone avec les Conventional Comments**,
+dont les étiquettes sont PRAISE, SUGGESTION, ISSUE, QUESTION, NITPICK et **TEACHING**.
+
+**C'est le point le plus fort de toute cette lecture.** Il a littéralement une étiquette
+« enseignement » dans sa grille de revue de code. La section précédente de ce document (la revue de
+code comme dispositif d'apprentissage, readability et g2g) n'est donc pas une thèse à lui vendre :
+c'est une thèse qu'il tient déjà, et sur laquelle François arrive avec un précédent mesuré qu'il
+n'a probablement pas en tête (l'effet sur le temps de revue). **Enchaîner ainsi** : d'accord sur le
+principe, et voici le seul chiffre que je connaisse qui le prouve.
+
+Réserve honnête : il s'appuie sur les rapports **Accelerate / State of DevOps** sans en tirer de
+chiffre précis. Ne pas lui prêter de données qu'il n'a pas données.
+
+### 5. « Code as Shared Space » (23/11/2025)
+
+Métaphore de la colocation, rangée ou non, et la question qu'il pose : **« What kind of codebase will
+you create for those who share it with you? »** Trois lecteurs de tout code : soi-même dans six mois
+sans contexte, les collègues actuels, les mainteneurs futurs inconnus. Sa position sur la lisibilité :
+**« developers spend far more time reading code than writing it »**. Il rejette le « Not My Problem » :
+**« Anyone can improve any code »**, **« Leave code better than you found it »**.
+
+Et la phrase qui ferme la boucle avec l'axe 1 : **« Use pull requests as teaching tools »**, en
+expliquant le pourquoi et pas seulement le quoi.
+
+### 6. « The Four Pillars of Software Craftsmanship » (16/11/2025)
+
+Utile parce que François a signé le manifeste tout en assumant qu'il n'appartient pas au mouvement.
+Les quatre piliers, avec ses définitions :
+
+1. **Caring** : « recognizing that our work matters beyond the immediate task ».
+2. **Practice** : « deliberate, focused work on specific skills in safe environments where failure is
+   expected ». C'est la définition du dojo, dans ses mots.
+3. **Learning** : « continuous learning isn't optional, it's essential for staying relevant ».
+4. **Sharing** : « Knowledge locked in your head helps only you. Knowledge shared becomes team
+   knowledge ». C'est g2g, dans ses mots.
+
+Il ajoute que « these pillars form a reinforcing system » et qu'on commence par le plus naturel.
+
+**Ce que ça permet de dire sans se renier** : la position déjà retenue (« je ne suis pas craft, je
+veux un code IA maintenable par les équipes ») ne s'oppose à aucun des quatre piliers. Deux d'entre
+eux, Practice et Sharing, sont exactement ce que François fait comme formateur. Si la question de
+l'appartenance au mouvement tombe, répondre par les piliers plutôt que par l'étiquette.
+
+### Les trois questions probables, et où sont les réponses
+
+1. **« Qu'est-ce que tu fais concrètement avec des agents dans ton travail de développement ? »**
+   Probable, parce que c'est son mandat chez Thales. Réponse : le copilote iTrust, les tests de
+   caractérisation comme filet, les serveurs MCP maison. Voir les sections dédiées plus haut.
+2. **« Comment tu fais monter en compétences une squad ? »** Axe 1 d'Olivier. Réponse : la section
+   « La revue de code comme dispositif d'apprentissage » de ce document, à raccorder aux Conventional
+   Comments et à « Use pull requests as teaching tools ».
+3. **« Qu'est-ce que tu as choisi d'adopter, et qu'est-ce que tu as écarté ? »** Sortie naturelle de
+   « Reading the Radar ». Préparer un choix assumé de chaque côté, avec la raison.
