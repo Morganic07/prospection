@@ -615,6 +615,86 @@ et la ligne est nette. À lire avant lundi, au moins les trois premiers :
   sur du vécu. Face à quelqu'un qui enseigne le craft, la posture déjà retenue vaut double : François
   n'appartient pas au mouvement craftsmanship, il en prend ce qui rend le code des équipes maintenable.
 
+## La spirale d'apprentissage de Hartland, et la question du transfert vers le vrai code (20/08)
+
+Lue dans son article « Why I'm Building Noosia » (`flow-and-skills.vercel.app/posts/why-im-building-noosia`),
+le 08/03/2026, celui qui annonce sa société Noosia.
+
+### Le schéma
+
+Titre exact de la figure : « The Learning Spiral: four stations from Discovery to Mastery, with THE GAP
+where most people give up ». Quatre stations, parcourues en spirale ascendante et non en cercle :
+
+1. **Discovery** : on démarre enthousiaste, l'ignorance donne une sensation de liberté.
+2. **The Valley / Frustration**, marquée THE GAP : « Most people stop here. They conclude the skill isn't
+   for them. » C'est le point d'abandon, et c'est la cible explicite de son produit.
+3. **Conscious Competence** : « You can do it, but it takes focus. Every step is deliberate. »
+4. **Mastery** : « The skill becomes part of you: second nature. »
+
+La dimension spirale : à chaque changement de contexte on rentre à nouveau dans le cycle, un cran plus haut.
+La gamification de Noosia vise la vallée, pas le contenu : « make the effort feel like progress, celebrate
+the small wins that keep you going when the valley feels deep ».
+
+### D'où il le tire, dit par lui-même
+
+**Il cite ses sources en note de bas de page**, ce qui est en soi une information sur le personnage :
+les quatre stations viennent des **Four Stages of Competence de Noel Burch** (années 1970), la dimension
+spirale du **Spiral Curriculum de Jerome Bruner** (1960) et du **Shu Ha Ri** japonais, le parallèle
+technologique du **Hype Cycle de Gartner**. Et il conclut : « **The synthesis is my own.** » Il ne
+revendique donc que l'assemblage, ce qui est exact et honnête.
+
+Conséquences pour l'oral :
+- Ne jamais parler de « votre modèle » comme s'il l'avait inventé : il a écrit le contraire.
+- Le registre qui lui parle est celui des sources nommées. Devant lui, attribuer ce qu'on emprunte.
+- **Absent de sa liste : Dreyfus** (les cinq stades, novice à expert, 1980), qui est pourtant le modèle
+  le plus utilisé dans le monde craft (repris par Andy Hunt dans « Pragmatic Thinking and Learning »).
+  C'est une contribution possible à la conversation, jamais une correction : la différence utile est que
+  Dreyfus décrit ce qui change dans la perception du praticien (le novice suit des règles, l'expert lit
+  la situation), là où Burch décrit ce que le praticien sait de son propre niveau.
+
+### Le lien direct avec les dojos et les katas
+
+Sa vallée et le dojo décrivent le même moment. Un dojo se définit comme un endroit où se tromper ne coûte
+rien : c'est un dispositif de traversée de la vallée. Et la règle « jamais d'évaluation dans un dojo » se
+justifie par son schéma à lui, puisque la vallée est le moment où quelqu'un est objectivement au plus bas
+de sa courbe. L'évaluer là revient à le pousser dehors.
+
+Le trou de son modèle est aussi le trou connu des katas, et c'est le même : le passage du problème jouet
+au problème réel, ce qu'il appelle l'écart entre « I heard about this » et « I can actually do this ».
+Il l'écrit comme sa question de vingt ans. **C'est donc la question sur laquelle arriver avec une réponse
+construite, et pas une liste de katas.**
+
+### La réponse à préparer : comment faire redescendre l'entraînement dans le vrai code
+
+Le principe qui tient tout : **plus le support d'entraînement est réel, meilleur est le transfert et plus
+faible est la sécurité.** On ne maximise pas les deux, on choisit où on met le curseur, et on le déplace
+avec le temps. Un groupe qui débute a besoin de sécurité, donc de katas classiques ; un groupe installé
+supporte son propre code, qui transfère sans effort. Le signe qu'il est temps de bouger le curseur :
+quelqu'un propose spontanément son propre code pour la séance suivante.
+
+Quatre dispositifs concrets, du plus fort au plus léger :
+
+1. **Le kata maison.** Prendre la classe du dépôt de l'équipe qui a fait mal cette semaine, la réduire à
+   un extrait autonome qui tourne sans base ni réseau, et la jouer en randori sur une branche jetable.
+   Le transfert n'est plus à faire, le code est le leur, et il garde les noms du domaine, ce qu'un kata
+   jouet n'a jamais. C'est aussi le moment où l'on découvre ce qui empêche vraiment de tester chez eux.
+2. **Le billet de retour.** Le code du kata est jeté, donc la séance ne peut pas finir sur du code. Elle
+   finit sur une phrase écrite qui répond à « où retrouve-t-on ce cas chez nous », et cette phrase devient
+   un vrai ticket au backlog, avec un nom dessus. Sans ce billet, il ne reste rien le lendemain.
+3. **Le point de revue temporaire.** Le geste travaillé entre dans la grille de revue de code pour un mois,
+   avec une date de sortie annoncée. Exemple : « pas de double de test sur du code que nous possédons ».
+   La pratique passe ainsi du dojo au flux normal de l'équipe, sans créer une règle éternelle de plus.
+4. **Le pair de suivi.** Dans la semaine, le même binôme rejoue le geste sur du vrai code, une heure. Le
+   dojo entraîne le geste, le pair le pose en production.
+
+Comment savoir que ça a pris, sans inventer d'indicateur : **une pratique apparaît en revue de code sans
+que personne ne l'ait demandée**, et quelqu'un d'autre que l'animateur propose le kata suivant. Ce sont
+les deux seuls signaux honnêtes ; tout le reste est de la mesure de façade.
+
+**Ancrage personnel de François, à utiliser** : en DO-178B DAL A, la revue n'est pas une bonne pratique,
+c'est un dispositif obligatoire et documenté. C'est donc chez Thales le vecteur le plus naturel pour
+faire redescendre une pratique, parce que le rituel existe déjà et qu'il est tracé.
+
 ## Le Manifeste du Software Craftsmanship (texte intégral)
 
 Écrit à Libertyville (Illinois) en décembre 2008, publié en mars 2009, plus de 30 000 signataires.
@@ -667,3 +747,86 @@ entier** : c'est la seule condition posée par ses auteurs, donc il est reprodui
   son objectif est d'obtenir de l'IA un code propre et maintenable par les équipes. Connaître le texte
   sert à parler la même langue, pas à se réclamer d'une appartenance. Face à un signataire et à un
   enseignant du sujet, la revendication serait immédiatement testée.
+
+## La revue de code comme dispositif d'apprentissage : les preuves Google (20/08)
+
+Matière retenue par François le 2026-08-20, à sortir si on lui demande **comment il fait monter en
+compétences une squad**. C'est l'axe 1 d'Olivier, et c'est aussi le terrain de Hartland, qui écrit que
+la dette technique est une dette de collaboration et que le code est un espace partagé.
+
+### La réponse en une phrase
+
+Je ne fais pas monter une équipe par du catalogue de formation. Je fais de la **revue de code** le lieu
+de l'apprentissage, parce que c'est le seul rituel qui existe déjà tous les jours et que personne n'a
+besoin d'y être convoqué.
+
+### Le précédent qui donne du poids : la readability de Google
+
+- **Origine artisanale, à raconter comme telle** : dans les débuts de Google, Craig Silverstein, employé
+  numéro trois, s'asseyait avec chaque nouvel arrivant pour relire ligne à ligne son premier commit
+  important. Le dispositif industriel d'aujourd'hui est la mise à l'échelle de ce geste, pas une
+  invention de direction des ressources humaines.
+- **Aujourd'hui** : environ **20 % des ingénieurs** participent au processus, et **1 à 2 %** seulement
+  sont habilités à accorder la certification pour un langage. C'est un mentorat à l'échelle de
+  l'entreprise, adossé à la revue, qui diffuse les idiomes, la conception d'interface, la documentation
+  et la couverture de test.
+- **L'argument massue, parce qu'il est mesuré et non déclaré** : les modifications proposées par un
+  ingénieur certifié demandent **statistiquement moins de temps de revue**. C'est un des très rares
+  dispositifs d'apprentissage en entreprise dont l'effet soit chiffré autrement que par un communiqué.
+- Autour, le même écosystème : permanences hebdomadaires d'experts, système interne de questions et
+  réponses, listes de diffusion par sujet, raccourcis d'adresses mémorisables pour retrouver un
+  document, et **analyseurs statiques qui automatisent les règles au lieu de les répéter en revue**.
+  Ce dernier point compte : une règle qu'un outil peut vérifier ne doit plus occuper un humain.
+
+### Le programme g2g, et le point de bascule qui décide de tout
+
+Le programme **g2g** (Googler to Googler) repose sur plus de **7 000 volontaires** qui enseignent,
+encadrent en tête-à-tête ou conçoivent des supports. Il couvrirait près de **80 % de la formation
+interne** de l'entreprise.
+
+**Ce qui le fait tenir n'est pas l'enthousiasme, c'est la contrepartie** : chez Google, enseigner compte
+dans les attentes de progression de carrière aux niveaux seniors, et il existe des primes entre pairs.
+Sans cette contrepartie, un réseau de ce type repose sur du bénévolat pur et s'éteint à la première
+période chargée. C'est le levier organisationnel qui rend possible le levier humain, et c'est le seul
+point de la démonstration qu'un responsable peut décider seul.
+
+**À dire tel quel si on demande ce qu'un tech lead peut faire concrètement** : décompter le temps
+d'accompagnement du plan de charge, et le faire apparaître dans l'évaluation. Tant que transmettre
+coûte à celui qui transmet, aucun dispositif ne survit à un trimestre tendu.
+
+### Ce que ça donne dans une squad de huit, qui n'est pas Google
+
+Trois transpositions, à énoncer sans jamais présenter Google comme un modèle à copier (l'échelle n'a
+rien à voir, et le dire soi-même désamorce l'objection) :
+
+1. **Un référent hors ligne hiérarchique pour le nouvel arrivant.** Chez Google, le mentor du nouveau
+   n'est ni son manager, ni son référent technique, ni un membre de son équipe. La séparation est le
+   dispositif : elle crée un endroit où poser une question bête sans que la réponse compte dans une
+   évaluation.
+2. **La revue comme lieu formatif, avec un point daté.** Un geste travaillé entre dans la grille de
+   revue pour un mois, avec une date de sortie annoncée. C'est le dispositif 3 du plan de descente des
+   katas plus haut dans ce document, et Google en est la version industrielle.
+3. **La rotation de celui qui relit.** Ce qui casse le silo n'est pas la règle écrite, c'est le fait que
+   deux personnes différentes lisent le même code dans le mois.
+
+### Les raccords à tenir à l'oral
+
+- **Avec la vallée de Hartland** : c'est exactement le moment où la revue doit être formative et non
+  évaluative. Quelqu'un dans la vallée est objectivement au plus bas de sa courbe ; le noter là revient
+  à le pousser dehors. Même justification que la règle « jamais d'évaluation dans un dojo ».
+- **Avec ses articles** : « Knowledge Silos as Organizational Debt » et « Code as Shared Space ». La
+  revue est le lieu où le silo se casse, ou bien celui où il se documente. Point d'accord vérifiable,
+  à citer une fois et à quitter aussitôt pour du vécu.
+- **Ancrage personnel, le plus fort du dossier** : en DO-178B DAL A, la revue n'est pas une bonne
+  pratique, c'est un dispositif obligatoire et tracé. François a donc déjà tenu la revue comme
+  discipline contractuelle, et pas comme un rituel d'équipe qu'on abandonne quand le planning serre.
+  Chez Thales, c'est le vecteur le plus naturel pour faire redescendre une pratique.
+
+### Les précautions
+
+- **Ne pas donner ces chiffres comme un audit externe.** Ils viennent de sources Google : le chapitre
+  « Knowledge Sharing » de *Software Engineering at Google*, le site re:Work, et l'essai « Readability:
+  Google's Temple to Engineering Excellence » de Modern Descartes. Le seul élément de nature différente
+  est l'effet mesuré sur le temps de revue, qui est une mesure interne publiée.
+- **Ne pas enchaîner les trois chiffres à la suite.** Un seul suffit à l'oral, et c'est celui du temps de
+  revue, parce qu'il porte sur un effet et pas sur un volume.
