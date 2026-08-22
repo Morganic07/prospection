@@ -1099,3 +1099,40 @@ comme la consolidation de 2025 dans « Reading the Radar ». Il n'aura pas à tr
 **La dose.** La mission a été recadrée en pur software le 10/08 et François a acté que l'IA ne serait
 pas son quotidien. Cette question se pose **une fois**, au moment où la conversation va sur la
 conception ou sur l'apprentissage, jamais comme thèse centrale.
+
+## Comment François planifie : chaîne critique de Goldratt, un seul indicateur (dit le 22/08)
+
+**Dit par François** : il planifie en utilisant les principes de la chaîne critique de Goldratt, avec
+un indicateur simple, la **consommation du buffer du chemin critique**.
+
+C'est de la matière pour l'**axe 2** (tenir en écosystème pressurisé, délais) et pour la question
+« comment tu pilotes une squad sous pression » : une réponse de méthode, pas de caractère.
+
+Rappel de ce que recouvre la méthode, pour tenir le vocabulaire si on creuse (Goldratt, *Critical
+Chain*, 1997, application de la théorie des contraintes au projet) :
+
+- On retire les marges cachées de chaque tâche (chacun les gonfle pour se protéger, puis les consomme
+  par le syndrome de l'étudiant et la loi de Parkinson) et on les **regroupe en un tampon unique en
+  fin de chaîne critique**, plus des tampons d'alimentation là où des chemins secondaires rejoignent
+  la chaîne. La chaîne critique tient compte des ressources, pas seulement des dépendances.
+- On ne pilote pas les dates des tâches, on pilote **le tampon** : l'indicateur est le pourcentage de
+  tampon consommé rapporté au pourcentage de chaîne critique réalisée (la « fever chart » :
+  vert, on avance plus vite qu'on ne consomme ; rouge, l'inverse). Un seul chiffre à lire, qui dit si
+  le projet dérive avant qu'aucune date ne soit ratée.
+- Le multitâche est l'ennemi : une tâche commencée se finit, la relève est prévenue à l'avance.
+
+**Ce que ça donne à l'oral, et pourquoi ça parle à Albiez** : c'est une réponse à « comment tu tiens
+une équipe sous pression sans la cramer ». On ne met pas la pression sur les personnes, on la met sur
+un tampon partagé et visible ; les marges ne sont plus cachées dans les estimations individuelles,
+donc personne n'a à se défendre. C'est l'articulation exacte entre l'axe 2 (pression) et l'axe 1
+(apprentissage) : une équipe qui n'a pas à mentir sur ses estimations est une équipe où on peut
+dire qu'on ne sait pas.
+
+**Raccord au vécu** : c'est cohérent avec la GADIRS en itératif (dette documentaire assumée, mais
+traçabilité tenue en continu : on protège le chemin critique, pas le rituel) et avec le poste en
+souffrance décrit par Michel le 11/08 (plusieurs départs à cause de la pression). À dire en une
+phrase si la question vient, et donner l'indicateur : c'est le détail qui montre une pratique, pas une
+lecture.
+
+**À ne pas faire** : dérouler la théorie des contraintes. Nommer Goldratt une fois, donner l'indicateur,
+revenir au vécu.
