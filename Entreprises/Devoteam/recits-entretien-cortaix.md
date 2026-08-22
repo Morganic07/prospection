@@ -1206,3 +1206,40 @@ applique tel quel.
 **Ne pas surjouer** : ce n'est ni du TDD ni du mob programming sur du code. Si on demande « et sur le
 code ? », répondre par les katas joués depuis le 20/08 et le dispositif de descente dans le vrai code,
 sans prétendre à une pratique installée.
+
+## Mob programming : pas fait, mais une expérience conduite chez ArianeGroup (dit par François le 22/08)
+
+**Faits donnés par François, à ne pas déformer** :
+- Il **n'a pas fait de mob programming**. Le dire d'emblée si la question vient.
+- Il a **conduit chez ArianeGroup** (Ariane 6, période 2016-2023, Development Supplier Manager puis
+  responsable des achats Flight Control, cf. knowledge.md) une expérience où **tous les experts
+  travaillaient ensemble pour trouver une solution et la développer** : chacun prenait la parole pour
+  donner ses idées et **voir leurs effets sur les autres parties du programme Ariane 6**.
+- L'image qu'il y associe : **la salle de contrôle des moteurs lors des tirs Ariane 6**, tous les
+  experts face à leur console, intervenant en groupe jusqu'à la mise à feu.
+
+**Ce que ça donne, et la limite à tenir soi-même.** Le point commun avec le mob est exact : un seul
+problème, tous les cerveaux dessus en même temps, chacun voit immédiatement l'effet de son idée sur
+les autres parties, et une seule sortie commune. C'est précisément ce que le mob vend (pas d'attente
+de revue, pas de transfert de contexte, décision de conception prise à plusieurs en direct). La
+différence, à nommer avant qu'Albiez ne la nomme : en mob, **le clavier tourne** et le pilote est un
+exécutant des idées du groupe ; en salle de contrôle, chacun reste à sa console dans son domaine et il
+y a un directeur de tir. L'analogie porte sur le travail collectif en temps réel sur un état partagé,
+pas sur la rotation des rôles.
+
+**Formulation possible (non validée)** :
+
+> Du mob programming, je n'en ai pas fait. Ce que j'ai conduit qui s'en rapproche, c'est chez
+> ArianeGroup : tous les experts dans la même pièce sur un problème, chacun dit son idée et on voit tout
+> de suite ce qu'elle fait aux autres parties du programme, et on repart avec une solution commune. Ça
+> m'a rappelé la salle de contrôle des moteurs au tir : tous face à leur console, et on intervient en
+> groupe jusqu'à la mise à feu. Ce qui manque par rapport au mob, c'est le clavier qui tourne ; ce qui
+> est pareil, c'est qu'on décide à plusieurs sur un état que tout le monde voit.
+
+**Pourquoi c'est une bonne carte** : Albiez cherche « comment accompagner une équipe », pas « as-tu
+fait du mob ». Une expérience collective conduite sur un programme de lanceur, racontée avec sa limite
+nommée, vaut mieux qu'un mob déclaré. Et la salle de contrôle est une image que personne d'autre
+n'apportera dans cet entretien.
+
+**Précaution** : ne pas laisser l'image prendre toute la place. Deux phrases sur la salle de contrôle,
+puis revenir à la question posée (comment on installe ça dans une squad : le dojo, le pair, la revue).
