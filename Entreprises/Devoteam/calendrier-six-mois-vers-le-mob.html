@@ -1,0 +1,557 @@
+<title>Six mois vers le mob</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400&family=Source+Sans+3:ital,wght@0,400;0,500;0,600;1,400&family=JetBrains+Mono:wght@400;500&display=swap">
+
+<style>
+:root{
+  --papier:#F1F3F5;
+  --surface:#FBFCFD;
+  --surface-2:#E7EBEF;
+  --encre:#161D26;
+  --texte:#27323E;
+  --doux:#64717F;
+  --trait:#D3D9DF;
+  --trait-fort:#AEB8C2;
+  --accent:#3451B2;
+  --accent-doux:#E3E8F8;
+  --alerte:#B4651A;
+  --alerte-doux:#F6E9DA;
+  --m1:#D5DCF3; --m2:#B7C3EA; --m3:#93A6DE; --m4:#6B83CC; --m5:#4862B8; --m6:#2B409A;
+  --ombre:0 1px 2px rgba(22,29,38,.05),0 10px 28px -16px rgba(22,29,38,.18);
+  --lisible:72ch;
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    --papier:#0F141B; --surface:#171E27; --surface-2:#1F2832;
+    --encre:#EEF1F4; --texte:#D0D7DE; --doux:#8A96A3;
+    --trait:#2B3541; --trait-fort:#3E4A58;
+    --accent:#8FA4EF; --accent-doux:#1B2440;
+    --alerte:#E0955A; --alerte-doux:#2E2117;
+    --m1:#24304F; --m2:#2D3D68; --m3:#3A4E86; --m4:#4B63A8; --m5:#6681C9; --m6:#8FA4EF;
+    --ombre:0 1px 2px rgba(0,0,0,.4),0 12px 30px -16px rgba(0,0,0,.7);
+  }
+}
+:root[data-theme="dark"]{
+  --papier:#0F141B; --surface:#171E27; --surface-2:#1F2832;
+  --encre:#EEF1F4; --texte:#D0D7DE; --doux:#8A96A3;
+  --trait:#2B3541; --trait-fort:#3E4A58;
+  --accent:#8FA4EF; --accent-doux:#1B2440;
+  --alerte:#E0955A; --alerte-doux:#2E2117;
+  --m1:#24304F; --m2:#2D3D68; --m3:#3A4E86; --m4:#4B63A8; --m5:#6681C9; --m6:#8FA4EF;
+  --ombre:0 1px 2px rgba(0,0,0,.4),0 12px 30px -16px rgba(0,0,0,.7);
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--papier);color:var(--texte);font-family:"Source Sans 3","Segoe UI",system-ui,sans-serif;font-size:1.04rem;line-height:1.62;-webkit-font-smoothing:antialiased}
+.page{max-width:1180px;margin:0 auto;padding:0 clamp(1rem,4vw,3rem) 6rem}
+a{color:var(--accent);text-decoration:underline;text-underline-offset:2px;text-decoration-thickness:1px}
+a:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:2px}
+p{margin:0;max-width:var(--lisible)}
+strong{font-weight:600;color:var(--encre)}
+.mono{font-family:"JetBrains Mono",ui-monospace,monospace}
+
+/* en-tete */
+header{padding:clamp(3rem,7vw,5rem) 0 clamp(1.6rem,3vw,2.4rem);border-bottom:1px solid var(--trait);display:flex;flex-direction:column;gap:1.3rem}
+.sur{font-family:"JetBrains Mono",monospace;font-size:.72rem;letter-spacing:.16em;text-transform:uppercase;color:var(--doux);margin:0}
+h1{font-family:"Fraunces",Georgia,serif;font-weight:500;font-size:clamp(2.4rem,6vw,4rem);line-height:1.02;letter-spacing:-.015em;color:var(--encre);margin:0;max-width:14ch;text-wrap:balance}
+.chapeau{font-family:"Fraunces",Georgia,serif;font-size:clamp(1.1rem,2vw,1.3rem);line-height:1.5;max-width:60ch;margin:0}
+.meta{display:flex;flex-wrap:wrap;gap:.4rem 1.6rem;font-family:"JetBrains Mono",monospace;font-size:.74rem;letter-spacing:.05em;color:var(--doux)}
+
+/* piliers */
+.piliers{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1px;background:var(--trait);border:1px solid var(--trait);border-radius:4px;overflow:hidden;margin-top:2.2rem}
+.pilier{background:var(--surface);padding:1.1rem 1.2rem;display:flex;flex-direction:column;gap:.3rem}
+.pilier b{font-family:"Fraunces",Georgia,serif;font-weight:500;font-size:1.4rem;color:var(--encre);line-height:1.1}
+.pilier i{font-family:"JetBrains Mono",monospace;font-style:normal;font-size:.7rem;letter-spacing:.1em;text-transform:uppercase;color:var(--accent)}
+.pilier span{font-size:.92rem;line-height:1.5;color:var(--texte)}
+
+/* ruban maturite */
+.ruban{margin-top:2.6rem;display:flex;flex-direction:column;gap:.6rem}
+.ruban .barre{display:grid;grid-template-columns:repeat(6,1fr);gap:3px;border-radius:4px;overflow:hidden}
+.ruban .barre a{display:flex;flex-direction:column;gap:.15rem;padding:.75rem .8rem;text-decoration:none;color:var(--encre);min-height:5.2rem;transition:filter .15s}
+.ruban .barre a:hover{filter:brightness(1.06)}
+.ruban .barre a.m4,.ruban .barre a.m5,.ruban .barre a.m6{color:#fff}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .ruban .barre a{color:var(--encre)} :root:not([data-theme="light"]) .ruban .barre a.m6{color:#0F141B}}
+:root[data-theme="dark"] .ruban .barre a{color:var(--encre)}
+:root[data-theme="dark"] .ruban .barre a.m6{color:#0F141B}
+.m1{background:var(--m1)}.m2{background:var(--m2)}.m3{background:var(--m3)}.m4{background:var(--m4)}.m5{background:var(--m5)}.m6{background:var(--m6)}
+.ruban .barre a b{font-family:"JetBrains Mono",monospace;font-size:.7rem;letter-spacing:.12em;text-transform:uppercase;font-weight:500;opacity:.85}
+.ruban .barre a span{font-family:"Fraunces",Georgia,serif;font-size:1.02rem;line-height:1.2;font-weight:500}
+.ruban .legende{display:flex;justify-content:space-between;font-family:"JetBrains Mono",monospace;font-size:.7rem;letter-spacing:.08em;text-transform:uppercase;color:var(--doux)}
+@media (max-width:760px){.ruban .barre{grid-template-columns:repeat(3,1fr)}}
+
+/* sections */
+main{display:flex;flex-direction:column;gap:clamp(2.6rem,5vw,4rem);padding-top:clamp(2.4rem,5vw,3.4rem)}
+h2{font-family:"Fraunces",Georgia,serif;font-weight:500;font-size:clamp(1.6rem,3.2vw,2.2rem);line-height:1.12;letter-spacing:-.01em;color:var(--encre);margin:0;text-wrap:balance}
+h3{font-family:"Source Sans 3",sans-serif;font-weight:600;font-size:1rem;color:var(--encre);margin:0;letter-spacing:.005em}
+.intro{display:flex;flex-direction:column;gap:1rem}
+.intro p{max-width:var(--lisible)}
+
+/* mois */
+.mois{border:1px solid var(--trait);border-radius:5px;background:var(--surface);box-shadow:var(--ombre);overflow:hidden;scroll-margin-top:1rem}
+.mois header{padding:1.3rem 1.4rem 1.1rem;border-bottom:1px solid var(--trait);gap:.5rem;display:grid;grid-template-columns:auto 1fr;column-gap:1.2rem;align-items:start}
+.mois header .num{font-family:"Fraunces",Georgia,serif;font-size:2.6rem;font-weight:500;line-height:1;color:var(--encre);grid-row:1/span 2;padding:.25rem .6rem;border-radius:4px;align-self:center}
+.mois header h2{font-size:clamp(1.35rem,2.4vw,1.7rem)}
+.mois header .objectif{font-size:.98rem;color:var(--texte);max-width:70ch}
+.corps{display:grid;grid-template-columns:1fr;gap:0}
+@media (min-width:900px){.corps{grid-template-columns:minmax(0,1.15fr) minmax(0,1fr)}}
+.bloc{padding:1.2rem 1.4rem;display:flex;flex-direction:column;gap:.75rem;border-top:1px solid var(--trait)}
+@media (min-width:900px){.bloc:nth-child(odd){border-right:1px solid var(--trait)}.bloc:nth-child(-n+2){border-top:none}}
+.bloc ul{margin:0;padding-left:1.1rem;display:flex;flex-direction:column;gap:.45rem;font-size:.96rem}
+.bloc li::marker{color:var(--trait-fort)}
+.eti{font-family:"JetBrains Mono",monospace;font-size:.68rem;letter-spacing:.12em;text-transform:uppercase;color:var(--doux);margin:0}
+
+/* journee type */
+.journee{display:flex;flex-direction:column;gap:0;border:1px solid var(--trait);border-radius:4px;overflow:hidden;font-size:.92rem}
+.journee div{display:grid;grid-template-columns:5.6rem 1fr;gap:.8rem;padding:.5rem .8rem;border-top:1px solid var(--trait);background:var(--surface)}
+.journee div:first-child{border-top:none}
+.journee .h{font-family:"JetBrains Mono",monospace;font-size:.78rem;color:var(--doux);font-variant-numeric:tabular-nums;padding-top:.15rem}
+.journee .mob{background:var(--accent-doux)}
+.journee .mob .h{color:var(--accent)}
+.journee em{font-style:normal;color:var(--doux)}
+
+/* signaux */
+.signaux{display:flex;flex-direction:column;gap:.5rem}
+.signaux p{font-size:.95rem;padding-left:1.1rem;position:relative}
+.signaux p::before{content:"";position:absolute;left:0;top:.62em;width:.5rem;height:.5rem;border-radius:50%;background:var(--accent)}
+.risque{background:var(--alerte-doux);border-left:3px solid var(--alerte);padding:.85rem 1rem;border-radius:0 3px 3px 0;font-size:.93rem;line-height:1.55}
+.risque b{color:var(--alerte);font-family:"JetBrains Mono",monospace;font-size:.68rem;letter-spacing:.12em;text-transform:uppercase;display:block;margin-bottom:.25rem;font-weight:500}
+
+/* comparaison */
+.compare{display:grid;grid-template-columns:1fr;gap:1rem}
+@media (min-width:900px){.compare{grid-template-columns:1fr 1fr}}
+.compare > div{display:flex;flex-direction:column;gap:.6rem}
+
+/* encadres */
+.encadre{background:var(--accent-doux);border-left:3px solid var(--accent);padding:1rem 1.2rem;border-radius:0 3px 3px 0;display:flex;flex-direction:column;gap:.5rem}
+.encadre .eti{color:var(--accent)}
+.encadre p{font-size:.96rem}
+blockquote{margin:0;padding-left:1.1rem;border-left:2px solid var(--trait-fort);font-family:"Fraunces",Georgia,serif;font-style:italic;font-size:1.1rem;line-height:1.5;color:var(--encre);max-width:56ch}
+
+/* tableau */
+.scroll{overflow-x:auto;border:1px solid var(--trait);border-radius:4px;background:var(--surface)}
+table{border-collapse:collapse;width:100%;min-width:720px;font-size:.9rem}
+th,td{padding:.65rem .85rem;text-align:left;vertical-align:top;border-bottom:1px solid var(--trait)}
+th{font-family:"JetBrains Mono",monospace;font-size:.68rem;letter-spacing:.1em;text-transform:uppercase;color:var(--doux);font-weight:400;background:var(--surface-2);white-space:nowrap}
+tbody tr:last-child td{border-bottom:none}
+td.nb{font-family:"JetBrains Mono",monospace;font-size:.82rem;font-variant-numeric:tabular-nums;white-space:nowrap}
+
+.sources{font-size:.88rem;line-height:1.55}
+.sources ol{margin:0;padding-left:1.2rem;display:flex;flex-direction:column;gap:.4rem;color:var(--doux)}
+footer{margin-top:3.5rem;padding-top:1.2rem;border-top:1px solid var(--trait);font-family:"JetBrains Mono",monospace;font-size:.72rem;letter-spacing:.05em;color:var(--doux)}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+
+<div class="page">
+
+<header>
+  <p class="sur">Calendrier type, six mois, une squad neuve</p>
+  <h1>Six mois vers le mob</h1>
+  <p class="chapeau">Comment une squad qui ne se connaît pas arrive à travailler ensemble dans la bienveillance, l'attention et le respect, la règle de Woody Zuill. Mois par mois : ce qui change, la journée type, le rôle du lead, et les signes observables qui autorisent à passer au mois suivant.</p>
+  <div class="meta"><span>Squad de 5 à 8, un lead, un PO</span><span>Base : Zuill, GOTO 2017</span><span>22 août 2026</span></div>
+</header>
+
+<section class="piliers" aria-label="Les trois piliers">
+  <div class="pilier"><i>Pilier 1</i><b>Bienveillance</b><span>Kindness. On part du principe que l'autre fait de son mieux avec ce qu'il sait. Une erreur est une information, jamais une faute.</span></div>
+  <div class="pilier"><i>Pilier 2</i><b>Attention</b><span>Consideration. On écoute avant de répondre, on laisse finir, on regarde l'effet de son idée sur le travail des autres avant de la pousser.</span></div>
+  <div class="pilier"><i>Pilier 3</i><b>Respect</b><span>Respect. Personne ne parle pour quelqu'un, personne n'est évalué pendant la séance, et le clavier n'appartient à personne.</span></div>
+</section>
+
+<div class="ruban" aria-label="Ligne de maturité">
+  <div class="barre">
+    <a class="m1" href="#m1"><b>Mois 1</b><span>Fonder les règles</span></a>
+    <a class="m2" href="#m2"><b>Mois 2</b><span>Installer le rythme</span></a>
+    <a class="m3" href="#m3"><b>Mois 3</b><span>Élargir au vrai travail</span></a>
+    <a class="m4" href="#m4"><b>Mois 4</b><span>Tenir sous pression</span></a>
+    <a class="m5" href="#m5"><b>Mois 5</b><span>L'équipe s'anime seule</span></a>
+    <a class="m6" href="#m6"><b>Mois 6</b><span>Mesurer, décider</span></a>
+  </div>
+  <div class="legende"><span>Le lead conduit</span><span>Le lead est un membre</span></div>
+</div>
+
+<main>
+
+<section class="intro">
+  <h2>Ce que dit Zuill, et ce qu'on en retient pour une squad sous contrainte</h2>
+  <p>Le mob programming de Woody Zuill (Hunter Industries, rapporté à Agile 2014, puis la conférence GOTO 2017 en lien ci-dessous) n'a pas été conçu : il est arrivé un après-midi où l'équipe, en reprenant un projet dormant, s'est mise à coder à plusieurs devant un écran, et comme ça marchait, elle a continué. Tout le reste en découle. Un seul problème, toute l'équipe dessus, un clavier qui tourne (pilote) et le groupe qui décide (navigateurs). Une idée ne va du cerveau de quelqu'un à la machine qu'en passant par les mains de quelqu'un d'autre. Une rétrospective courte après chaque séance, avec une seule question : qu'est-ce qui a bien marché, et comment on en fait plus (« turn up the good »). Et une règle qui précède toutes les autres, parce que sans elle rien de ce qui suit ne tient : <strong>chacun traite les autres avec bienveillance, attention et respect</strong>.</p>
+  <p>Une squad de programme industriel n'est pas Hunter Industries. Elle a un PO, une pression de livraison, un plan de charge, et des gens qui n'ont pas choisi d'être ensemble. Ce calendrier en tient compte : on commence petit, on protège un créneau court plutôt qu'on ne promet la journée entière, on mobbe sur du vrai travail dès que les règles tiennent, et on mesure avec des signes observables sur le dépôt et dans les revues. Six mois est une rampe réaliste pour qu'une équipe décide elle-même de ce qu'elle garde ; ce qu'elle garde dépend d'elle.</p>
+  <div class="encadre">
+    <p class="eti">Le principe qui ordonne tout le calendrier</p>
+    <p>La règle de séance d'abord, le dispositif ensuite. Personne ne mobbe bien dans une salle où il est dangereux de dire « je ne sais pas ». Le premier mois ne sert qu'à rendre cette phrase gratuite.</p>
+  </div>
+</section>
+
+<!-- ===== MOIS 1 ===== -->
+<section class="mois" id="m1">
+  <header>
+    <div class="num m1">1</div>
+    <h2>Fonder les règles</h2>
+    <p class="objectif">Objectif : que chacun ait piloté une fois, que chacun ait dit « je ne sais pas » une fois sans conséquence, et que l'équipe ait écrit ses propres règles de séance.</p>
+  </header>
+  <div class="corps">
+    <div class="bloc">
+      <p class="eti">Ce qui se met en place</p>
+      <ul>
+        <li><strong>L'accord de travail</strong>, écrit par l'équipe en première séance, une page, affiché. Il contient au minimum les trois piliers et ce qu'ils veulent dire ici (on laisse finir, on ne parle pas pour quelqu'un, aucune évaluation en séance).</li>
+        <li><strong>Un mob d'une heure par jour</strong>, à heure fixe, sur un kata la première semaine (BowlingGame, FizzBuzz : on apprend les rôles sur un sujet qui ne fait peur à personne), puis sur un petit sujet réel et borné dès la deuxième.</li>
+        <li><strong>Rotation au minuteur, dix minutes</strong>. Le pilote n'a pas d'idée, il tape ce que les navigateurs décident ; quand il veut proposer, il passe le clavier.</li>
+        <li><strong>Rétro de dix minutes</strong> après chaque mob, une seule question : qu'est-ce qui a bien marché, comment on en fait plus. Une action, une seule, notée.</li>
+        <li><strong>Pair reviewing</strong> sur les exigences et les tickets : un pilote qui conduit la relecture, un navigateur qui corrige en séance. Même rôles, autre objet, et ça marche tout de suite.</li>
+      </ul>
+    </div>
+    <div class="bloc">
+      <p class="eti">Journée type, mois 1</p>
+      <div class="journee">
+        <div><span class="h">09:00</span><span>Point debout de dix minutes : qui fait quoi, qui est bloqué. Pas de statut, des demandes.</span></div>
+        <div><span class="h">09:15</span><span>Travail individuel ou en binôme sur les tickets en cours.</span></div>
+        <div class="mob"><span class="h">11:00</span><span>Mob d'une heure, minuteur à dix minutes, le lead tient le temps et pilote en dernier. <em>Sujet : kata en semaine 1, puis un ticket simple de bout en bout.</em></span></div>
+        <div><span class="h">12:00</span><span>Rétro de dix minutes, debout, une action notée.</span></div>
+        <div><span class="h">14:00</span><span>Revue de code en binôme (pair reviewing) sur les modifications du matin.</span></div>
+        <div><span class="h">15:00</span><span>Travail individuel. Le lead est disponible, ne tourne pas dans le dos des gens.</span></div>
+        <div><span class="h">17:15</span><span>Clôture : ce qui a avancé sur le tampon de l'itération, en une phrase chacun.</span></div>
+      </div>
+    </div>
+    <div class="bloc">
+      <p class="eti">Rôle du lead ce mois-ci</p>
+      <ul>
+        <li>Il pilote les premières séances pour montrer que le pilote est un exécutant, et il passe le clavier vite.</li>
+        <li>Il dit « je ne sais pas » le premier, à voix haute, et il va chercher devant tout le monde. C'est le geste qui rend la phrase gratuite pour les autres.</li>
+        <li>Il ne corrige jamais une personne en séance ; il corrige le code, et il le fait en posant une question.</li>
+        <li>Il a négocié le créneau d'une heure avec le PO avant le premier jour, présenté comme de la réduction de risque (bus factor, défauts), et il a promis de tracer si on le sacrifie.</li>
+      </ul>
+    </div>
+    <div class="bloc">
+      <p class="eti">Signes qu'on peut passer au mois 2</p>
+      <div class="signaux">
+        <p>Chaque membre a piloté au moins trois fois et navigué sur le code de quelqu'un d'autre.</p>
+        <p>Au moins une rétro a produit une action que l'équipe a réellement appliquée la séance suivante.</p>
+        <p>Quelqu'un d'autre que le lead a dit « je ne sais pas » en séance, et la séance a continué sans que ça se voie.</p>
+      </div>
+      <div class="risque"><b>Risque du mois</b>Le lead navigue en premier et en permanence, et le mob devient une démonstration. Parade : règle explicite, le lead parle en dernier, et le minuteur tourne aussi pour la parole.</div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== MOIS 2 ===== -->
+<section class="mois" id="m2">
+  <header>
+    <div class="num m2">2</div>
+    <h2>Installer le rythme</h2>
+    <p class="objectif">Objectif : le mob porte du vrai travail, un récit de bout en bout chaque semaine, et l'apprentissage entre dans la revue de code plutôt que dans des formations à côté.</p>
+  </header>
+  <div class="corps">
+    <div class="bloc">
+      <p class="eti">Ce qui change</p>
+      <ul>
+        <li><strong>Deux heures de mob par jour</strong> (une le matin, une l'après-midi, ou un bloc de deux heures selon le choix de l'équipe), sur <strong>un récit réel</strong> pris dans le haut du backlog.</li>
+        <li><strong>Le dojo hebdomadaire</strong>, une heure, sur un <strong>kata maison</strong> : la classe du dépôt qui a fait mal cette semaine, réduite à un extrait autonome, jouée en randori sur une branche jetable. La séance finit sur un billet de retour (« où retrouve-t-on ce cas chez nous »), qui devient un ticket.</li>
+        <li><strong>La revue formative</strong> : le geste travaillé au dojo entre dans la grille de revue pour un mois, avec une date de sortie annoncée. Les commentaires de revue portent une étiquette (question, suggestion, enseignement), pour que personne ne confonde une remarque et un reproche.</li>
+        <li><strong>Rotation à huit minutes</strong>. Le minuteur est tenu par le dernier pilote, plus par le lead.</li>
+      </ul>
+    </div>
+    <div class="bloc">
+      <p class="eti">Journée type, mois 2</p>
+      <div class="journee">
+        <div><span class="h">09:00</span><span>Point debout, dix minutes.</span></div>
+        <div class="mob"><span class="h">09:15</span><span>Mob d'une heure sur le récit de la semaine, minuteur à huit minutes.</span></div>
+        <div><span class="h">10:30</span><span>Travail individuel ou en binôme.</span></div>
+        <div><span class="h">13:30</span><span>Revue de code avec étiquettes, le geste du mois dans la grille.</span></div>
+        <div class="mob"><span class="h">14:30</span><span>Mob d'une heure, suite du récit. Rétro de dix minutes à la fin.</span></div>
+        <div><span class="h">15:45</span><span>Travail individuel. <em>Le jeudi à cette heure : dojo d'une heure sur le kata maison, tous présents, y compris quand l'itération serre.</em></span></div>
+        <div><span class="h">17:15</span><span>Clôture en une phrase chacun.</span></div>
+      </div>
+    </div>
+    <div class="bloc">
+      <p class="eti">Rôle du lead ce mois-ci</p>
+      <ul>
+        <li>Il cesse de naviguer en premier : il laisse un silence de cinq secondes avant de parler, et la plupart du temps quelqu'un d'autre parle.</li>
+        <li>Il défend le créneau devant le PO quand le premier sujet urgent arrive, et il a sa phrase prête : ce créneau, c'est ce qui fait que le mois prochain deux personnes savent toucher ce composant au lieu d'une.</li>
+        <li>Il anime le premier dojo, puis il cherche déjà qui animera le troisième.</li>
+        <li>Il décompte le temps d'accompagnement dans le plan de charge, au lieu de le laisser sur le temps libre de chacun. C'est la contrepartie qui fait tenir la transmission quand l'itération serre.</li>
+      </ul>
+    </div>
+    <div class="bloc">
+      <p class="eti">Signes qu'on peut passer au mois 3</p>
+      <div class="signaux">
+        <p>Un geste travaillé au dojo est apparu dans une revue de code sans que personne ne l'ait demandé.</p>
+        <p>Quelqu'un d'autre que le lead a proposé le kata de la semaine suivante.</p>
+        <p>Un récit a été livré entièrement en mob, et sa revue a pris moins de temps que les autres (le mob est déjà une revue).</p>
+      </div>
+      <div class="risque"><b>Risque du mois</b>Le dojo saute à la première urgence, puis à la deuxième, et il est mort en trois semaines. Parade : il est dans le calendrier de l'équipe comme une réunion client, et s'il saute, c'est tracé comme une dette datée, pas oublié.</div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== MOIS 3 ===== -->
+<section class="mois" id="m3">
+  <header>
+    <div class="num m3">3</div>
+    <h2>Élargir au vrai travail</h2>
+    <p class="objectif">Objectif : le mob prend le chemin critique, l'équipe pilote un seul indicateur partagé, et le PO ou le testeur entrent dans la pièce quand le sujet le demande.</p>
+  </header>
+  <div class="corps">
+    <div class="bloc">
+      <p class="eti">Ce qui change</p>
+      <ul>
+        <li><strong>Une demi-journée de mob trois fois par semaine</strong>, sur les sujets du chemin critique, ceux où une seule personne sait aujourd'hui.</li>
+        <li><strong>Le tampon visible.</strong> La planification est en chaîne critique : les marges individuelles sont sorties des estimations et regroupées en un tampon unique en fin de chaîne. L'équipe ne pilote pas des dates de tâches, elle lit un seul chiffre, la consommation du tampon rapportée à l'avancement, affichée au mur et mise à jour au point debout.</li>
+        <li><strong>L'équipe entière</strong> (« whole team ») : le PO vient en mob quand on découvre une règle métier, le testeur quand on écrit les cas d'acceptation. Ils ne regardent pas, ils naviguent.</li>
+        <li><strong>Rotation à six ou sept minutes</strong>, l'équipe choisit. Rétro hebdomadaire de trente minutes en plus des rétros de séance.</li>
+      </ul>
+    </div>
+    <div class="bloc">
+      <p class="eti">Journée type, mois 3 (un jour de mob long)</p>
+      <div class="journee">
+        <div><span class="h">09:00</span><span>Point debout devant le tampon : un chiffre, ce qui le fait bouger, qui a besoin de qui.</span></div>
+        <div class="mob"><span class="h">09:15</span><span>Mob de trois heures sur un sujet du chemin critique, pause de dix minutes chaque heure. PO présent la première heure pour la règle métier. <em>Minuteur à six minutes.</em></span></div>
+        <div><span class="h">12:15</span><span>Rétro de séance, quinze minutes, une action.</span></div>
+        <div><span class="h">14:00</span><span>Travail individuel ou en binôme ; les sujets que le mob a ouverts sont repris par ceux qui veulent les finir.</span></div>
+        <div><span class="h">16:00</span><span>Revue de code, étiquetée. Le geste du mois a changé.</span></div>
+        <div><span class="h">17:15</span><span>Clôture : mise à jour du tampon.</span></div>
+      </div>
+    </div>
+    <div class="bloc">
+      <p class="eti">Rôle du lead ce mois-ci</p>
+      <ul>
+        <li>Il lit le tampon, pas les tâches. Quand le tampon se consomme plus vite que le chemin n'avance, il agit sur le périmètre, jamais sur la pression.</li>
+        <li>Il choisit les sujets de mob par le bus factor : là où une seule personne sait, on mobbe.</li>
+        <li>Il va chercher le PO et le testeur pour les faire entrer dans la pièce, et il les traite comme des navigateurs, pas comme des spectateurs.</li>
+        <li>Il commence à manquer des séances de mob, volontairement, pour voir si elles tiennent sans lui.</li>
+      </ul>
+    </div>
+    <div class="bloc">
+      <p class="eti">Signes qu'on peut passer au mois 4</p>
+      <div class="signaux">
+        <p>L'équipe a demandé d'elle-même à mobber un sujet qu'elle trouvait dur.</p>
+        <p>Sur les composants clés, au moins deux personnes ont livré une modification depuis le début (bus factor supérieur à un, mesuré sur le dépôt, pas déclaré).</p>
+        <p>Une séance de mob s'est tenue normalement sans le lead.</p>
+      </div>
+      <div class="risque"><b>Risque du mois</b>Le PO vient une fois, trouve ça lent, ne revient pas. Parade : l'inviter sur une question précise qu'il est le seul à pouvoir trancher, et lui montrer ce qu'on a évité de construire à tort grâce à sa réponse.</div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== MOIS 4 ===== -->
+<section class="mois" id="m4">
+  <header>
+    <div class="num m4">4</div>
+    <h2>Tenir sous pression</h2>
+    <p class="objectif">Objectif : une itération chargée arrive, et les trois piliers tiennent. C'est le mois qui dit si les règles étaient des règles ou des bonnes intentions.</p>
+  </header>
+  <div class="corps">
+    <div class="bloc">
+      <p class="eti">Ce qui change</p>
+      <ul>
+        <li><strong>La règle de pression</strong>, écrite à l'avance, quand tout va bien : on ne sacrifie pas la séance, on réduit le périmètre. Si le périmètre ne bouge pas, on dit ce qu'on ne garantit plus, par écrit, avec une date, le jour où on l'accepte, pas après.</li>
+        <li><strong>Le mob de pompier</strong> : sur un incident, toute l'équipe dans la pièce pendant une heure maximum, puis on sort avec une personne qui tient le sujet et une qui la relaie.</li>
+        <li><strong>L'apprentissage croisé des zones que personne n'ose toucher</strong> : une demi-journée de mob par semaine va délibérément dans le code évité, et on y laisse des tests de caractérisation.</li>
+        <li><strong>La rétro hebdomadaire garde sa question</strong> (« turn up the good »), et en ajoute une : où est-ce qu'un des trois piliers a craqué cette semaine, et qu'est-ce qu'on change.</li>
+      </ul>
+    </div>
+    <div class="bloc">
+      <p class="eti">Journée type, mois 4 (un jour chargé)</p>
+      <div class="journee">
+        <div><span class="h">09:00</span><span>Point debout devant le tampon : il est rouge. On décide du périmètre, pas des heures supplémentaires.</span></div>
+        <div class="mob"><span class="h">09:15</span><span>Mob de deux heures sur le sujet qui bloque le chemin critique. Rotation courte, cinq minutes, pour que personne ne s'épuise au clavier.</span></div>
+        <div><span class="h">11:30</span><span>Rétro éclair de cinq minutes : un pilier a-t-il craqué ce matin ? Si oui, on le nomme et on continue.</span></div>
+        <div><span class="h">13:30</span><span>Travail en binômes sur les récits restants ; pas de solo sur le chemin critique.</span></div>
+        <div><span class="h">16:00</span><span>Revue de code, toujours étiquetée ; c'est précisément sous pression que les étiquettes servent.</span></div>
+        <div><span class="h">17:15</span><span>Clôture : ce qu'on ne garantit plus est écrit, daté, envoyé au PO.</span></div>
+      </div>
+    </div>
+    <div class="bloc">
+      <p class="eti">Rôle du lead ce mois-ci</p>
+      <ul>
+        <li>Il prend la pression sur lui devant l'extérieur et il ne la redistribue pas dans la pièce. Le tampon est le seul endroit où la pression a le droit de se voir.</li>
+        <li>Il dit oui au PO et il dit tout de suite ce que oui ne couvre plus. Jamais non, jamais un oui sans contrepartie.</li>
+        <li>Il protège le dojo et les séances comme il protégerait un test de recette : c'est de la réduction de risque, pas du confort.</li>
+        <li>Il surveille un signe précis : quelqu'un qui se tait en séance depuis deux jours. Il va le voir, en dehors de la pièce.</li>
+      </ul>
+    </div>
+    <div class="bloc">
+      <p class="eti">Signes qu'on peut passer au mois 5</p>
+      <div class="signaux">
+        <p>L'itération chargée est passée sans qu'une rétro ne signale un pilier cassé, ou bien elle l'a signalé et l'équipe a changé quelque chose.</p>
+        <p>Le post-mortem de l'incident du mois n'a contenu aucun nom et a produit un test.</p>
+        <p>Le tampon a fini l'itération consommé à hauteur de l'avancement, pas au-delà.</p>
+      </div>
+      <div class="risque"><b>Risque du mois</b>Quelqu'un craque et le dit à quelqu'un d'autre, pas en séance. Parade : le lead a des entretiens individuels courts chaque semaine depuis le mois 1, pas seulement quand ça va mal.</div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== MOIS 5 ===== -->
+<section class="mois" id="m5">
+  <header>
+    <div class="num m5">5</div>
+    <h2>L'équipe s'anime seule</h2>
+    <p class="objectif">Objectif : le lead est un membre parmi d'autres dans la pièce, l'animation tourne, et un nouvel arrivant pilote dès son premier jour.</p>
+  </header>
+  <div class="corps">
+    <div class="bloc">
+      <p class="eti">Ce qui change</p>
+      <ul>
+        <li><strong>L'animation tourne</strong> : l'animateur du mob et celui du dojo changent chaque semaine, par tirage ou par volontariat, lead compris mais pas plus souvent qu'un autre.</li>
+        <li><strong>Le mob à la demande</strong> : l'équipe décide chaque matin, devant le tampon, ce qui se fait en mob, en binôme ou seul. Le solo est un choix de l'équipe, pas un retour en arrière.</li>
+        <li><strong>L'accueil en mob</strong> : un nouvel arrivant rejoint le mob le premier matin, pilote dans l'heure, et n'a pas de période où il regarde. C'est l'un des effets que Zuill rapportait : pas de temps mort d'intégration.</li>
+        <li><strong>Le mentor hors équipe</strong> pour le nouvel arrivant : quelqu'un qui n'est ni le lead ni un membre de la squad, à qui poser les questions qu'on n'ose pas poser en séance.</li>
+      </ul>
+    </div>
+    <div class="bloc">
+      <p class="eti">Journée type, mois 5</p>
+      <div class="journee">
+        <div><span class="h">09:00</span><span>Point debout devant le tampon, animé par la personne de la semaine. L'équipe décide : ce sujet en mob, celui-là en binôme, celui-ci seul.</span></div>
+        <div class="mob"><span class="h">09:15</span><span>Mob sur le sujet choisi, durée décidée le matin (deux à trois heures). Le nouvel arrivant pilote en second.</span></div>
+        <div><span class="h">12:00</span><span>Rétro de séance, animée par le pilote de la dernière rotation.</span></div>
+        <div><span class="h">14:00</span><span>Binômes et solos selon la décision du matin. Le lead est sur un ticket comme les autres.</span></div>
+        <div><span class="h">16:00</span><span>Revue étiquetée ; le geste du mois a été choisi par l'équipe au dojo.</span></div>
+        <div><span class="h">17:15</span><span>Clôture, tampon.</span></div>
+      </div>
+    </div>
+    <div class="bloc">
+      <p class="eti">Rôle du lead ce mois-ci</p>
+      <ul>
+        <li>Il pilote, navigue, se tait, comme un membre. Il ne tient plus le minuteur ni la rétro.</li>
+        <li>Il s'occupe de ce que l'équipe ne voit pas : le plan de charge, la négociation du tampon avec le programme, et la contrepartie de ceux qui enseignent, visible dans leur évaluation.</li>
+        <li>Il observe qui prend la parole et qui ne la prend plus, et il rééquilibre en privé.</li>
+      </ul>
+    </div>
+    <div class="bloc">
+      <p class="eti">Signes qu'on peut passer au mois 6</p>
+      <div class="signaux">
+        <p>Une semaine entière s'est tenue avec un animateur qui n'était pas le lead, sans que la qualité des séances change.</p>
+        <p>Le nouvel arrivant a livré une modification en production dans sa première semaine, en mob.</p>
+        <p>L'équipe a décidé de ne pas mobber un sujet, et a eu raison.</p>
+      </div>
+      <div class="risque"><b>Risque du mois</b>La rotation de l'animation produit des séances molles, et quelqu'un propose de revenir au lead animateur. Parade : c'est le moment d'un dojo sur l'animation elle-même, pas d'un retour en arrière.</div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== MOIS 6 ===== -->
+<section class="mois" id="m6">
+  <header>
+    <div class="num m6">6</div>
+    <h2>Mesurer, décider</h2>
+    <p class="objectif">Objectif : l'équipe regarde six mois de traces, dit ce qu'elle garde, réécrit son accord de travail, et présente le résultat au programme comme une réduction de risque, pas comme une méthode.</p>
+  </header>
+  <div class="corps">
+    <div class="bloc">
+      <p class="eti">Ce qui change</p>
+      <ul>
+        <li><strong>La rétro de six mois</strong>, une demi-journée, sur des traces et pas sur des souvenirs : le dépôt, les revues, le tampon, les tickets de dette datée.</li>
+        <li><strong>L'accord de travail réécrit</strong> par l'équipe, qui décide du format pour les six mois suivants : combien de mob, quand, sur quoi. Chez Zuill, c'est l'équipe qui décide ; ici aussi.</li>
+        <li><strong>La présentation au programme</strong>, en une page : bus factor avant et après, temps de revue, incidents et ce qu'on en a fait, tampon par itération. Aucun mot de méthode dans cette page.</li>
+      </ul>
+      <p class="eti" style="margin-top:.6rem">Les seules mesures honnêtes</p>
+      <div class="scroll"><table>
+        <thead><tr><th>Mesure</th><th>Comment on la lit</th><th>Ce qu'elle ne dit pas</th></tr></thead>
+        <tbody>
+          <tr><td><b>Pratiques apparues en revue sans demande</b></td><td>Compter dans les revues des trois derniers mois les gestes du dojo qu'on n'a pas eu à réclamer.</td><td>Si l'équipe applique ou si elle a compris. Pour ça, demander pourquoi en rétro.</td></tr>
+          <tr><td><b>Bus factor par composant</b></td><td>Sur le dépôt, pour chaque composant clé : combien de personnes ont livré dedans. Un, c'est rouge.</td><td>La qualité de ce qu'elles ont livré.</td></tr>
+          <tr><td><b>Temps de revue par modification</b></td><td>Avant et après : une modification issue d'un mob devrait se relire plus vite, elle a déjà été relue en séance.</td><td>Si les relecteurs lisent encore, ou s'ils font confiance.</td></tr>
+          <tr><td><b>Consommation du tampon</b></td><td>Par itération, le pourcentage de tampon consommé contre le pourcentage de chaîne réalisée.</td><td>Pourquoi il a été consommé. Le chiffre déclenche la question, il n'y répond pas.</td></tr>
+          <tr><td><b>Qui propose le kata suivant</b></td><td>Si ce n'est jamais le lead, l'apprentissage est devenu celui de l'équipe.</td><td>Rien de plus ; c'est un signe, pas un indicateur.</td></tr>
+        </tbody>
+      </table></div>
+    </div>
+    <div class="bloc">
+      <p class="eti">Journée type, mois 6 (le jour de la rétro)</p>
+      <div class="journee">
+        <div><span class="h">09:00</span><span>Point debout, tampon.</span></div>
+        <div class="mob"><span class="h">09:15</span><span>Rétro de six mois, trois heures, animée par deux membres, pas par le lead. Traces projetées, pas de slides. Trois questions : qu'est-ce qu'on garde, qu'est-ce qu'on arrête, qu'est-ce qu'on n'a jamais essayé.</span></div>
+        <div><span class="h">12:15</span><span>Réécriture de l'accord de travail, une page, par l'équipe.</span></div>
+        <div><span class="h">14:00</span><span>Mob ordinaire sur le sujet du jour, au format que l'équipe vient de choisir.</span></div>
+        <div><span class="h">16:30</span><span>Le lead rédige la page pour le programme à partir de ce que l'équipe a décidé, et la lui relit avant de l'envoyer.</span></div>
+      </div>
+    </div>
+    <div class="bloc">
+      <p class="eti">Rôle du lead ce mois-ci</p>
+      <ul>
+        <li>Il n'anime pas la rétro. Il y est comme membre, et il y apporte les traces que les autres n'ont pas (plan de charge, arbitrages de périmètre, dettes datées et ce qu'elles sont devenues).</li>
+        <li>Il traduit la décision de l'équipe dans le langage du programme : risque, délai, dépendance à une personne. Il ne vend pas le mob, il montre le bus factor.</li>
+        <li>Il accepte la décision de l'équipe, y compris si elle réduit le mob : ce qui est décidé par l'équipe tient, ce qui est imposé par le lead tient jusqu'à son départ.</li>
+      </ul>
+    </div>
+    <div class="bloc">
+      <p class="eti">Ce qui dit que les six mois ont servi</p>
+      <div class="signaux">
+        <p>L'équipe demande à continuer, avec un format qu'elle a choisi et qui n'est pas celui du mois 1.</p>
+        <p>Aucun composant clé n'a un bus factor de un.</p>
+        <p>La page au programme ne contient aucun mot de méthode et a quand même convaincu.</p>
+      </div>
+      <div class="risque"><b>Risque du mois</b>Le programme lit « mob » et entend « six personnes sur un clavier, trois fois plus cher ». Parade : ne jamais présenter le temps de mob, présenter ce qu'il a évité (incidents, dépendance, revues qui traînent), chiffré sur les traces.</div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== comparaison ===== -->
+<section class="intro">
+  <h2>Le même jour, au mois 1 et au mois 6</h2>
+  <p>Ce qui a changé ne se voit pas dans les horaires, qui sont presque les mêmes. Ça se voit dans qui tient le minuteur, qui parle en premier, et où va la pression.</p>
+  <div class="compare">
+    <div>
+      <h3>Mois 1</h3>
+      <div class="journee">
+        <div><span class="h">09:00</span><span>Le lead anime le point debout.</span></div>
+        <div class="mob"><span class="h">11:00</span><span>Le lead tient le minuteur, pilote en dernier, parle souvent en premier malgré lui.</span></div>
+        <div><span class="h">12:00</span><span>Rétro animée par le lead, une action qu'il note.</span></div>
+        <div><span class="h">14:00</span><span>Pair reviewing, le lead navigue dans la moitié des binômes.</span></div>
+        <div><span class="h">17:15</span><span>Clôture : le lead lit le tampon à voix haute.</span></div>
+      </div>
+    </div>
+    <div>
+      <h3>Mois 6</h3>
+      <div class="journee">
+        <div><span class="h">09:00</span><span>L'animateur de la semaine tient le point ; l'équipe décide du format du jour.</span></div>
+        <div class="mob"><span class="h">09:15</span><span>Le dernier pilote tient le minuteur ; le lead pilote quand c'est son tour et se tait le reste du temps.</span></div>
+        <div><span class="h">12:00</span><span>Rétro animée par n'importe qui ; l'action est prise par celui qui l'a proposée.</span></div>
+        <div><span class="h">14:00</span><span>Binômes et solos décidés le matin ; le lead est sur un ticket.</span></div>
+        <div><span class="h">17:15</span><span>Clôture : quelqu'un met le tampon à jour ; le lead n'est pas forcément dans la pièce.</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== principes ===== -->
+<section class="intro">
+  <h2>Les règles de Zuill qui ne se négocient pas, et celles qu'on adapte</h2>
+  <div class="scroll"><table>
+    <thead><tr><th>Règle</th><th>Chez Zuill</th><th>Dans ce calendrier</th></tr></thead>
+    <tbody>
+      <tr><td><b>Bienveillance, attention, respect</b></td><td>Précède tout ; sans elle le reste ne tient pas.</td><td>Identique. Mois 1 entier consacré à la rendre concrète et gratuite.</td></tr>
+      <tr><td><b>Pilote et navigateurs</b></td><td>Le pilote n'a pas d'idée ; une idée passe par les mains de quelqu'un d'autre.</td><td>Identique, rotation de dix minutes au début, plus courte ensuite, au choix de l'équipe.</td></tr>
+      <tr><td><b>Rétro après chaque séance</b></td><td>« Turn up the good » : qu'est-ce qui a marché, comment en faire plus.</td><td>Identique, dix minutes, une action. Plus une rétro hebdomadaire à partir du mois 3 et une question sur les piliers à partir du mois 4.</td></tr>
+      <tr><td><b>Toute la journée en mob</b></td><td>L'équipe de Hunter mobbait la journée entière.</td><td>Adapté : une heure, puis deux, puis des demi-journées, puis à la demande. La squad a un PO et un plan de charge, et un créneau court qui tient vaut mieux qu'une journée promise qui saute.</td></tr>
+      <tr><td><b>L'équipe décide</b></td><td>Le format n'est pas imposé, il est découvert et ajusté par l'équipe.</td><td>Identique ; c'est l'objet du mois 6, et la raison pour laquelle le lead s'efface à partir du mois 5.</td></tr>
+      <tr><td><b>Travail réel, pas exercice</b></td><td>Le mob portait du travail de production dès le premier après-midi.</td><td>Adapté : katas la première semaine pour apprendre les rôles sans enjeu, puis du vrai travail dès la deuxième.</td></tr>
+    </tbody>
+  </table></div>
+  <blockquote>Pour qu'une idée aille de votre tête à l'ordinateur, elle doit passer par les mains de quelqu'un d'autre. (Llewellyn Falco, règle du pair en style fort, reprise par Zuill)</blockquote>
+</section>
+
+<!-- ===== limites ===== -->
+<section class="intro">
+  <h2>Ce que ce calendrier ne garantit pas</h2>
+  <p>Il ne garantit pas que l'équipe aimera le mob : certaines équipes, après six mois, en gardent deux heures par semaine et c'est une réussite. Il ne tient pas si le plan de charge ne décompte pas le temps d'accompagnement, parce que la transmission ne survit pas à un trimestre tendu quand elle coûte à celui qui transmet. Il ne remplace pas le jugement du lead sur les personnes : un silence de deux jours en séance est un signal que le calendrier ne voit pas. Et il est écrit pour une squad de cinq à huit, avec un PO joignable ; à douze, c'est deux mobs, pas un plus gros.</p>
+  <div class="encadre">
+    <p class="eti">La phrase à garder</p>
+    <p>Les horaires du mois 6 ressemblent à ceux du mois 1. Ce qui a changé, c'est que plus personne n'a besoin du lead pour que la séance se tienne, et que dire « je ne sais pas » ne coûte rien à personne.</p>
+  </div>
+</section>
+
+<section class="intro sources">
+  <h2>Sources</h2>
+  <ol>
+    <li>Woody Zuill, <a href="https://youtu.be/SHOVVnRB4h0">Mob Programming: A Whole Team Approach</a>, GOTO 2017 (la conférence indiquée par François).</li>
+    <li>Woody Zuill, <a href="https://www.agilealliance.org/wp-content/uploads/2017/01/Mob-Programming-My-first-team.pdf">Mob Programming, My first team</a>, rapport d'expérience Agile 2014 (Hunter Industries) ; Chris Lucian, <a href="https://www.agilealliance.org/wp-content/uploads/2017/02/GrowingTheMob.pdf">Growing the Mob</a>.</li>
+    <li>Agile Alliance, <a href="https://agilealliance.org/glossary/mob-programming/">Mob Programming</a>, glossaire (kindness, consideration, respect ; driver et navigator ; rétrospectives fréquentes).</li>
+    <li>Pour les dispositifs d'apprentissage repris ici (dojo et kata maison, revue formative à point daté, mentor hors équipe, temps borné et collectif, contrepartie pour ceux qui enseignent) : rapport <em>Le fossé de la deuxième marche</em>, 20 août 2026, et le dossier de préparation CortAIx.</li>
+    <li>Chaîne critique et pilotage par le tampon : Eliyahu Goldratt, <em>Critical Chain</em>, 1997.</li>
+  </ol>
+</section>
+
+</main>
+
+<footer>Calendrier type établi le 22 août 2026 pour une squad de programme industriel. Les horaires sont des exemples ; les signes de passage sont la partie à prendre au sérieux.</footer>
+
+</div>
