@@ -1168,3 +1168,41 @@ vocabulaire.
 
 **Limite** : on n'a pas la grille, vraisemblablement écrite par Albiez. Inférence à partir du rapport
 de Michel et des profils publics.
+
+## Pair et mob : le « pair reviewing » des exigences sur la GADIRS (dit par François le 22/08)
+
+**Fait donné par François, à ne pas déformer** : sur la GADIRS, il a pratiqué le **pair reviewing**
+des exigences, en binôme pilote et copilote. Le **pilote (driver) conduisait la revue des exigences**,
+le **copilote (navigateur) suivait la revue et était prêt à modifier les exigences** au fil de l'eau.
+C'était possible parce que **le niveau atomique de gestion de configuration était l'exigence, pas le
+document entier** (une exigence = un objet versionné dans DOORS, rattaché à sa vérification via
+Synergy, cf. la chaîne d'outillage plus haut) : on peut donc corriger une exigence pendant la revue
+sans rouvrir tout le PRD.
+
+**Pourquoi ça compte** : « pair et mob » est l'un des 11 sujets de Michel, rangé jusqu'ici dans « à
+réviser via les récits », sans récit propre. En voilà un, vécu, antérieur à la découverte du craft,
+et sur un objet que les deux interlocuteurs ne s'attendent pas à entendre : les exigences, pas le code.
+Il dit aussi quelque chose de précis sur la conception d'un processus : la granularité de la
+configuration décide de ce qu'on peut faire à deux en séance.
+
+**Comment le dire** : le nommer comme François le nomme, **pair reviewing**, pas pair programming.
+Les rôles sont les mêmes (pilote, navigateur), l'objet est différent. À sortir quand Albiez ou Hartland
+parlent de pair, de revue, ou de bus factor (Hartland range le pair et la revue dans ses dispositifs
+contre les silos, avec ses variantes Strong-Style, Ping-Pong, Evil Twin, Silent ; ne pas les citer,
+les reconnaître s'il les nomme).
+
+**Formulation possible (non validée)** :
+
+> Du pair, j'en ai fait avant de savoir que ça s'appelait comme ça, mais sur des exigences. Sur la
+> GADIRS on relisait en binôme : un pilote qui conduit la revue, un navigateur qui suit et qui corrige
+> l'exigence en séance. C'était possible parce que notre unité de configuration était l'exigence, pas le
+> document. La granularité décide de ce qu'on peut faire à deux.
+
+**Raccord à l'axe 1** : c'est de la transmission (le navigateur apprend la revue en la suivant) et
+du contrôle croisé en même temps, ce que la readability de Google fait sur le code. Et le critère de
+Wenger (le temps des expérimentés passé avec les nouveaux vaut mieux qu'une formation longue) s'y
+applique tel quel.
+
+**Ne pas surjouer** : ce n'est ni du TDD ni du mob programming sur du code. Si on demande « et sur le
+code ? », répondre par les katas joués depuis le 20/08 et le dispositif de descente dans le vrai code,
+sans prétendre à une pratique installée.
