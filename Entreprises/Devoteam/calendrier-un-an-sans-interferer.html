@@ -1,0 +1,225 @@
+<title>Un an sans interférer</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,500;0,7..72,600;1,7..72,400&family=Public+Sans:ital,wght@0,400;0,500;0,600;1,400&family=IBM+Plex+Mono:wght@400;500&display=swap">
+
+<style>
+:root{
+  --papier:#FAFAF7;
+  --surface:#FFFFFF;
+  --surface-2:#F0F0EA;
+  --encre:#1A1A1A;
+  --texte:#2E2E2B;
+  --doux:#6E6E66;
+  --trait:#DCDCD4;
+  --trait-fort:#B9B9AE;
+  --accent:#6B2D5C;
+  --accent-doux:#F2E6EE;
+  --retire:#9A3B3B;
+  --retire-doux:#F6E7E7;
+  --lisible:68ch;
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    --papier:#141412; --surface:#1C1C19; --surface-2:#242421;
+    --encre:#F1F1EC; --texte:#D6D6CF; --doux:#97978D;
+    --trait:#34342F; --trait-fort:#4A4A43;
+    --accent:#D79BC5; --accent-doux:#2E1F2A;
+    --retire:#E08A8A; --retire-doux:#2F1E1E;
+  }
+}
+:root[data-theme="dark"]{
+  --papier:#141412; --surface:#1C1C19; --surface-2:#242421;
+  --encre:#F1F1EC; --texte:#D6D6CF; --doux:#97978D;
+  --trait:#34342F; --trait-fort:#4A4A43;
+  --accent:#D79BC5; --accent-doux:#2E1F2A;
+  --retire:#E08A8A; --retire-doux:#2F1E1E;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--papier);color:var(--texte);font-family:"Public Sans","Segoe UI",system-ui,sans-serif;font-size:1.05rem;line-height:1.7;-webkit-font-smoothing:antialiased}
+.page{max-width:820px;margin:0 auto;padding:0 clamp(1rem,4vw,2.4rem) 6rem}
+a{color:var(--accent);text-decoration:underline;text-underline-offset:2px;text-decoration-thickness:1px}
+a:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:2px}
+p{margin:0;max-width:var(--lisible)}
+strong{font-weight:600;color:var(--encre)}
+.t{font-family:"IBM Plex Mono",ui-monospace,monospace;font-size:.78rem;color:var(--doux);white-space:nowrap}
+.t a{color:var(--doux);text-decoration-color:var(--trait-fort)}
+
+header{padding:clamp(3.2rem,8vw,6rem) 0 clamp(1.8rem,3vw,2.6rem);display:flex;flex-direction:column;gap:1.4rem;border-bottom:1px solid var(--trait)}
+.sur{font-family:"IBM Plex Mono",monospace;font-size:.72rem;letter-spacing:.16em;text-transform:uppercase;color:var(--doux);margin:0}
+h1{font-family:"Literata",Georgia,serif;font-weight:500;font-size:clamp(2.5rem,6.5vw,4.2rem);line-height:1.02;letter-spacing:-.015em;color:var(--encre);margin:0;max-width:13ch;text-wrap:balance}
+.chapeau{font-family:"Literata",Georgia,serif;font-size:clamp(1.12rem,2vw,1.32rem);line-height:1.5;max-width:56ch;margin:0}
+.meta{display:flex;flex-wrap:wrap;gap:.4rem 1.6rem;font-family:"IBM Plex Mono",monospace;font-size:.74rem;letter-spacing:.05em;color:var(--doux)}
+
+main{display:flex;flex-direction:column;gap:clamp(2.8rem,6vw,4.4rem);padding-top:clamp(2.4rem,5vw,3.4rem)}
+section{display:flex;flex-direction:column;gap:1.05rem}
+h2{font-family:"Literata",Georgia,serif;font-weight:500;font-size:clamp(1.6rem,3.2vw,2.15rem);line-height:1.15;letter-spacing:-.01em;color:var(--encre);margin:0 0 .3rem;text-wrap:balance;max-width:24ch}
+h3{font-family:"Public Sans",sans-serif;font-weight:600;font-size:1rem;color:var(--encre);margin:.6rem 0 -.3rem}
+
+blockquote{margin:.4rem 0;padding:0 0 0 1.2rem;border-left:2px solid var(--accent);font-family:"Literata",Georgia,serif;font-style:italic;font-size:1.18rem;line-height:1.5;color:var(--encre);max-width:52ch}
+blockquote .t{display:block;margin-top:.35rem;font-style:normal}
+
+.lignes{background:var(--surface);border:1px solid var(--trait);border-radius:4px;padding:1.4rem 1.6rem;display:flex;flex-direction:column;gap:.9rem}
+.lignes .sur{color:var(--accent)}
+.lignes ol{margin:0;padding-left:1.2rem;display:flex;flex-direction:column;gap:.7rem;font-size:1.02rem}
+.lignes li::marker{font-family:"IBM Plex Mono",monospace;font-size:.85em;color:var(--doux)}
+
+.scroll{overflow-x:auto;border:1px solid var(--trait);border-radius:4px;background:var(--surface)}
+table{border-collapse:collapse;width:100%;min-width:640px;font-size:.92rem}
+th,td{padding:.7rem .9rem;text-align:left;vertical-align:top;border-bottom:1px solid var(--trait)}
+th{font-family:"IBM Plex Mono",monospace;font-size:.68rem;letter-spacing:.1em;text-transform:uppercase;color:var(--doux);font-weight:400;background:var(--surface-2);white-space:nowrap}
+tbody tr:last-child td{border-bottom:none}
+td.retire{color:var(--retire)}
+td.garde{color:var(--encre)}
+
+.jour{border:1px solid var(--trait);border-radius:4px;overflow:hidden;font-size:.95rem;background:var(--surface)}
+.jour div{display:grid;grid-template-columns:8rem 1fr;gap:.9rem;padding:.6rem .9rem;border-top:1px solid var(--trait)}
+.jour div:first-child{border-top:none}
+.jour .q{font-family:"IBM Plex Mono",monospace;font-size:.76rem;color:var(--doux);padding-top:.2rem}
+
+.encadre{background:var(--accent-doux);border-left:3px solid var(--accent);padding:1rem 1.2rem;border-radius:0 3px 3px 0;display:flex;flex-direction:column;gap:.5rem}
+.encadre .sur{color:var(--accent)}
+.encadre p{font-size:.98rem}
+.honnete{background:var(--retire-doux);border-left:3px solid var(--retire);padding:1rem 1.2rem;border-radius:0 3px 3px 0;display:flex;flex-direction:column;gap:.5rem}
+.honnete .sur{color:var(--retire)}
+.honnete p{font-size:.98rem}
+
+ul.simple{margin:0;padding-left:1.15rem;display:flex;flex-direction:column;gap:.5rem;max-width:var(--lisible)}
+ul.simple li::marker{color:var(--trait-fort)}
+
+.sources{font-size:.9rem;line-height:1.55}
+.sources ol{margin:0;padding-left:1.2rem;display:flex;flex-direction:column;gap:.4rem;color:var(--doux)}
+footer{margin-top:3.5rem;padding-top:1.2rem;border-top:1px solid var(--trait);font-family:"IBM Plex Mono",monospace;font-size:.72rem;letter-spacing:.05em;color:var(--doux)}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+
+<div class="page">
+
+<header>
+  <p class="sur">Le mob comme Zuill l'a vécu, et non comme on l'administre</p>
+  <h1>Un an sans interférer</h1>
+  <p class="chapeau">Le premier calendrier (« Six mois vers le mob ») est un plan de transition pour une entreprise qui veut contrôler le risque. Celui-ci prend l'autre parti, celui de la conférence : le mob programming se résume à se réunir, accepter de ne pas savoir, coder ensemble sur le même ordinateur, et amplifier chaque jour ce qui a marché. Personne ne le conduit. Le lead promet une chose, et une seule : ne pas interférer.</p>
+  <div class="meta"><span>Woody Zuill, GOTO 2017</span><span>Compagnon de « Six mois vers le mob »</span><span>22 août 2026</span></div>
+</header>
+
+<main>
+
+<section>
+  <h2>Ce que le premier calendrier ajoutait, et qui disparaît ici</h2>
+  <p>La relecture de la conférence montre que le premier calendrier était plus prescriptif que la méthode d'origine. Il n'était pas faux, il était d'une autre nature : un plan pour forcer l'adoption là où un manager doit rendre des comptes. Voici ce qu'on retire, et par quoi la conférence le remplace.</p>
+  <div class="scroll"><table>
+    <thead><tr><th>Dans « Six mois vers le mob »</th><th>Chez Zuill</th><th>Ici</th></tr></thead>
+    <tbody>
+      <tr><td class="retire">Six mois planifiés, journées types imposées, rotation à 10, 8, 6 minutes</td><td>Aucune règle stricte, quelques lignes directrices <span class="t"><a href="https://www.youtube.com/watch?v=SHOVVnRB4h0&t=278">04:38</a></span> ; l'équipe travaille ainsi parce qu'elle l'a décidé <span class="t"><a href="https://www.youtube.com/watch?v=SHOVVnRB4h0&t=1069">17:49</a></span> et elle décide comment elle fait son travail <span class="t"><a href="https://www.youtube.com/watch?v=SHOVVnRB4h0&t=1922">32:02</a></span></td><td class="garde">Pas de calendrier. Des lignes directrices, et l'équipe qui choisit ses durées, ses fréquences, son minuteur, dès le premier jour</td></tr>
+      <tr><td class="retire">Les trois piliers imposés au mois 1 comme règle qui précède tout</td><td>Ils sont venus après des mois, quand l'équipe a commencé à s'agacer <span class="t"><a href="https://www.youtube.com/watch?v=SHOVVnRB4h0&t=2503">41:43</a></span>, par un atelier de post-its : comment voulez-vous être traité par vos collègues ? <span class="t"><a href="https://www.youtube.com/watch?v=SHOVVnRB4h0&t=2552">42:32</a></span></td><td class="garde">L'atelier des post-its, le jour où la friction arrive. Les mots sont ceux de l'équipe</td></tr>
+      <tr><td class="retire">Le lead chef d'orchestre, qui tient le minuteur, anime, protège, lit un tampon, et s'efface au mois 5</td><td>Le « manager inutile » au fond de la salle <span class="t"><a href="https://www.youtube.com/watch?v=SHOVVnRB4h0&t=221">03:41</a></span>, qui a promis à son propre manager de ne pas interférer pendant un an <span class="t"><a href="https://www.youtube.com/watch?v=SHOVVnRB4h0&t=1101">18:21</a></span></td><td class="garde">Le lead observe dès le premier jour. Il enlève les obstacles et tient la porte. Il ne décide pas</td></tr>
+      <tr><td class="retire">Une rétro de dix minutes après chaque séance, plus une hebdomadaire, plus une question sur les piliers</td><td>Cinq minutes en fin de journée, une seule question : qu'est-ce qui s'est bien passé aujourd'hui, pour l'amplifier <span class="t"><a href="https://www.youtube.com/watch?v=SHOVVnRB4h0&t=2121">35:21</a></span></td><td class="garde">Le seul rituel du dispositif. Cinq minutes, une question, chaque soir</td></tr>
+      <tr><td class="retire">Le tampon de chaîne critique affiché au mur, la dette datée, le pilotage par un indicateur</td><td>Un flux d'une seule pièce ; la productivité vient de ce que personne n'attend de réponse <span class="t"><a href="https://www.youtube.com/watch?v=SHOVVnRB4h0&t=1016">16:56</a></span></td><td class="garde">Aucun indicateur de projet dans la pièce. Si le programme en veut un, le lead le tient dehors</td></tr>
+      <tr><td class="retire">Revues de code étiquetées, pair reviewing planifié, grille à point daté</td><td>Tout le monde est au même endroit en même temps, développeurs, testeurs, product owner ; la revue et la validation se font en temps réel <span class="t"><a href="https://www.youtube.com/watch?v=SHOVVnRB4h0&t=216">03:36</a></span></td><td class="garde">Le mob est la revue. Il n'y a rien à relire après</td></tr>
+      <tr><td class="retire">Des plages horaires pour le solo et des plages pour le mob</td><td>N'importe qui peut se lever et aller travailler seul quand il le souhaite, c'est du volontariat spontané <span class="t"><a href="https://www.youtube.com/watch?v=SHOVVnRB4h0&t=833">13:53</a></span></td><td class="garde">Pas de séparation. On se lève, on revient. Personne ne le note</td></tr>
+    </tbody>
+  </table></div>
+</section>
+
+<section>
+  <h2>Comment ça commence</h2>
+  <p>Pas par une décision. Chez Hunter Industries, l'équipe reprenait un projet dormant, s'est retrouvée à relire du code à plusieurs devant un écran pour se souvenir où elle en était, et comme ça marchait, elle a continué l'après-midi entier. Le lendemain, elle a recommencé. Le dispositif n'a jamais été plus compliqué que ça : une équipe qui a aimé un après-midi et qui a voulu le refaire.</p>
+  <p>Ici aussi, donc : un après-midi, un vrai sujet, un écran, et la question posée à la fin de la journée. S'ils veulent recommencer demain, c'est commencé. S'ils ne veulent pas, le lead n'insiste pas, et il a appris quelque chose.</p>
+  <div class="lignes">
+    <p class="sur">Les lignes directrices, pas des règles</p>
+    <ol>
+      <li><strong>Les mêmes personnes, sur la même chose, en même temps, au même endroit, sur le même ordinateur.</strong> C'est la définition entière.</li>
+      <li><strong>Un pilote, des navigateurs.</strong> Le pilote tape ce que les navigateurs décident ; une idée ne va de la tête de quelqu'un à la machine qu'en passant par les mains de quelqu'un d'autre.</li>
+      <li><strong>Un minuteur, dont l'équipe choisit la durée</strong>, et qu'elle change quand elle veut. Ce qui compte est que le clavier tourne, pas le chiffre.</li>
+      <li><strong>Toute l'équipe dans la pièce</strong>, y compris ceux qui testent et celui qui porte le produit, pour que personne n'attende jamais une réponse.</li>
+      <li><strong>On se lève quand on veut.</strong> Travailler seul un moment, aller chercher quelque chose, revenir. Sans demander.</li>
+      <li><strong>Cinq minutes le soir</strong> : qu'est-ce qui s'est bien passé aujourd'hui, et comment on en fait plus demain.</li>
+    </ol>
+  </div>
+</section>
+
+<section>
+  <h2>Le lead, au fond de la salle</h2>
+  <p>Zuill se décrit comme un manager inutile qui reste au fond de la pièce. La formule est une plaisanterie, la posture ne l'est pas : il a promis à son propre manager de ne pas interférer pendant un an, pour laisser l'équipe trouver comment bien travailler. C'est la seule décision du lead dans tout ce document, et c'est la plus difficile.</p>
+  <p>Ce qu'il fait, puisqu'il ne décide pas :</p>
+  <ul class="simple">
+    <li>Il <strong>enlève les obstacles</strong> : une salle, un grand écran, un clavier qui ne traîne pas de câble, un accès qui manque, une réunion qui tombe au milieu. Il s'en occupe sans qu'on le lui demande deux fois.</li>
+    <li>Il <strong>tient la porte</strong> : ce qui vient de l'extérieur (un chiffre à produire, une demande du programme, une inquiétude sur « six personnes sur un clavier ») s'arrête à lui. S'il faut un indicateur, il le tient dehors, pas sur le mur de la pièce.</li>
+    <li>Il <strong>répond quand on l'interroge</strong>, et seulement là. S'il a une idée pendant le mob, il a deux options : la garder, ou la faire passer par les mains du pilote comme n'importe quel navigateur, sans plus de poids qu'un autre.</li>
+    <li>Il <strong>est là</strong>. Au fond, mais dans la pièce. Il voit qui parle et qui ne parle plus, et il s'en occupe en dehors, pas en séance.</li>
+  </ul>
+  <div class="encadre">
+    <p class="sur">Ce qu'il ne fait plus, par rapport au premier calendrier</p>
+    <p>Il ne tient pas le minuteur, n'anime pas la rétro, ne choisit pas les sujets, ne lit pas de tampon dans la pièce, n'écrit pas l'accord de travail, ne pilote pas les premières séances pour montrer l'exemple, et ne suit aucun script d'effacement : il est effacé dès le premier jour. La seule chose qu'il garde du premier calendrier est la négociation avec l'extérieur, parce que Zuill l'a faite aussi, une fois, avant de se taire.</p>
+  </div>
+</section>
+
+<section>
+  <h2>L'équipe décide, et c'est toute la méthode</h2>
+  <p>Le point sur lequel Zuill insiste le plus n'est pas le clavier qui tourne, c'est que l'équipe travaille ainsi parce qu'elle l'a choisi, et qu'elle a la liberté de décider comment elle fait son travail. Ça s'entend sur tout ce qu'un plan voudrait fixer :</p>
+  <ul class="simple">
+    <li><strong>Quand on mobbe, combien de temps, sur quoi</strong> : l'équipe le décide au fil de la journée, pas au calendrier. Chez Hunter c'était la journée entière ; une autre équipe trouvera autre chose, et ce sera juste parce que c'est le sien.</li>
+    <li><strong>La durée de rotation</strong> : un chiffre qu'elle essaie, qu'elle change, qu'elle réessaie.</li>
+    <li><strong>Qui se lève</strong> : celui qui veut, quand il veut. Se lever fait partie du mob.</li>
+    <li><strong>Ce qui change demain</strong> : ce qui sort des cinq minutes du soir, et rien d'autre. Pas d'action notée par le lead, pas de liste. Si c'était bien, on le refait en plus grand.</li>
+  </ul>
+  <blockquote>Ce qui est décidé par l'équipe tient. Ce qui est imposé par le lead tient jusqu'à son départ.<span class="t">Conséquence directe de 17:49 et 32:02 ; la phrase est à nous, pas à Zuill.</span></blockquote>
+</section>
+
+<section>
+  <h2>Les trois mots viennent après, et ils viennent d'eux</h2>
+  <p>Bienveillance, attention, respect n'étaient pas une règle de départ. Ils sont arrivés après plusieurs mois, parce que les gens commençaient à s'agacer les uns les autres : l'intensité du mob fait remonter les frictions plus vite que le travail séparé. L'équipe a fait un atelier de post-its autour d'une question simple, comment voulez-vous être traité par vos collègues, et ces trois mots en sont sortis. Ils ont de la valeur parce qu'ils ont été écrits par ceux qui devaient les tenir.</p>
+  <p>Ici, donc : le lead n'affiche rien au mois 1. Il attend le jour où ça frotte, et ce jour-là il propose l'atelier. Une heure, des post-its, la question de Zuill, et l'équipe regroupe elle-même ses réponses. Si elle arrive à trois mots, ce sont les siens. Si elle arrive à cinq, ce sont les siens aussi.</p>
+  <div class="encadre">
+    <p class="sur">Pourquoi l'ordre compte</p>
+    <p>Une valeur affichée le premier jour est une consigne du lead ; la même valeur écrite par l'équipe après une friction est un engagement. Le texte est identique, l'effet ne l'est pas. C'est le même mécanisme que pour tout le reste : l'équipe tient ce qu'elle a décidé.</p>
+  </div>
+</section>
+
+<section>
+  <h2>Une journée, à titre d'illustration</h2>
+  <p>Une journée comme elle peut se passer quand ça marche, pour qu'on sache la reconnaître. Rien à reproduire, surtout pas les horaires.</p>
+  <div class="jour">
+    <div><span class="q">Le matin</span><span>Les gens arrivent, s'installent devant le grand écran. Quelqu'un rappelle où on en était hier soir, quelqu'un prend le clavier, le minuteur part. Pas de point debout : tout le monde sait, parce que tout le monde y était.</span></div>
+    <div><span class="q">Dans la journée</span><span>Le clavier tourne. Quand une question métier arrive, celui qui porte le produit est dans la pièce et répond ; quand un cas de test manque, celui qui teste le dit, et on l'écrit tout de suite. Quelqu'un se lève pour aller vérifier un point seul, revient vingt minutes plus tard avec la réponse. Personne n'a attendu personne.</span></div>
+    <div><span class="q">Quand ça frotte</span><span>Quelqu'un coupe la parole, quelqu'un se tait depuis une heure. Le lead, au fond, le voit. Il ne dit rien en séance. S'il le revoit demain, il proposera l'atelier des post-its.</span></div>
+    <div><span class="q">Le soir</span><span>Cinq minutes. Qu'est-ce qui s'est bien passé aujourd'hui ? Une chose, deux choses. Comment on en fait plus demain ? On s'en va.</span></div>
+    <div><span class="q">Le lead</span><span>Il a passé la journée dans la pièce, a réglé un problème de salle de réunion qui allait tomber sur le mob, a répondu au programme sur un chiffre qu'il tient dans son carnet, et n'a pris aucune décision sur le travail.</span></div>
+  </div>
+</section>
+
+<section>
+  <h2>Ce qu'on observe probablement avec le temps</h2>
+  <p>Pas des étapes à franchir, des choses qui arrivent à peu près dans cet ordre quand on laisse faire, et qui disent que ça prend.</p>
+  <ul class="simple">
+    <li><strong>Les premiers jours</strong> : c'est fatigant, le soir on est vidé, et quelqu'un se demande à voix haute si on n'est pas cinq fois plus lents. La réponse honnête est qu'on ne sait pas encore ; la seule chose qu'on sait, c'est si on a envie de recommencer demain.</li>
+    <li><strong>Les premières semaines</strong> : les rotations se raccourcissent toutes seules, parce que c'est plus confortable. Le minuteur devient un détail. Quelqu'un se lève sans s'excuser.</li>
+    <li><strong>Au bout de quelques mois</strong> : la friction arrive, et c'est le signe que c'est sérieux, pas que ça rate. C'est le moment des post-its.</li>
+    <li><strong>Plus tard</strong> : un nouvel arrivant pilote le premier jour, et personne n'a organisé son accueil, parce qu'il n'y avait rien à organiser. Le bus factor a disparu comme sujet : tout le monde a touché à tout.</li>
+    <li><strong>Au bout d'un an</strong> : le lead n'est pas intervenu. C'est lui qui peut le dire, pas l'équipe, qui ne s'en est pas aperçue.</li>
+  </ul>
+</section>
+
+<section>
+  <h2>Ce que cette version ne règle pas</h2>
+  <div class="honnete">
+    <p class="sur">À dire avant de choisir entre les deux calendriers</p>
+    <p>Zuill avait un manager qui a accepté un an sans interférer. Dans une squad de programme industriel, cette année se négocie, et c'est la seule chose que le lead a vraiment à faire avant le premier après-midi. Si le programme exige un indicateur, un tampon, une grille de revue, ils existent ; ils vivent dehors, dans le carnet du lead, et c'est là que le premier calendrier reste utile : il est écrit pour l'extérieur. Celui-ci est écrit pour la pièce.</p>
+    <p>Et il ne garantit rien de plus que le premier : une équipe peut faire un après-midi, ne pas aimer, et avoir raison. La méthode de Zuill a cette honnêteté, on la garde.</p>
+  </div>
+</section>
+
+<section class="sources">
+  <h2>Sources et repères</h2>
+  <ol>
+    <li>Woody Zuill, <a href="https://youtu.be/SHOVVnRB4h0">Mob Programming: A Whole Team Approach</a>, GOTO 2017. Les repères horaires de ce document sont ceux relevés dans la conférence et transmis par François : 03:36, 03:41, 04:38, 13:53, 16:56, 17:49, 18:21, 32:02, 35:21, 38:03, 41:43, 42:32.</li>
+    <li>Woody Zuill, <a href="https://www.agilealliance.org/wp-content/uploads/2017/01/Mob-Programming-My-first-team.pdf">Mob Programming, My first team</a>, Agile 2014 ; Agile Alliance, <a href="https://agilealliance.org/glossary/mob-programming/">Mob Programming</a>.</li>
+    <li>Le premier calendrier, plus prescriptif, écrit pour l'extérieur : « Six mois vers le mob », 22 août 2026.</li>
+  </ol>
+</section>
+
+</main>
+
+<footer>Compagnon de « Six mois vers le mob », même jour. Les deux se lisent ensemble : l'un pour le programme, l'autre pour la pièce.</footer>
+
+</div>
