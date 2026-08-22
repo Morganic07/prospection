@@ -995,14 +995,36 @@ récite le craft ne peut pas faire ça.
 Cela règle aussi le piège du multiplicande (section suivante) : ce que l'IA multiplie chez lui n'est
 pas une pratique installée, c'est un apprentissage en cours à rythme mesurable.
 
-### La formulation (proposition Raichu du 21/08, NON validée par François)
+### La formulation (v2 du 22/08, retenue : François a demandé l'amélioration, pas dicté ses mots)
 
-> Je ne viens pas du craft, je l'ai découvert en lisant cette fiche de poste début août. Je m'y suis
-> mis tout de suite et je peux vous dire où j'en suis : manifeste signé le 17, principes objet, SOLID
-> et patterns du Gang of Four travaillés, deux katas joués. Ce n'est pas une pratique installée, c'est
-> un apprentissage de dix jours et je ne vais pas le faire passer pour autre chose. Ce qui m'a accroché
-> n'est pas le mouvement, c'est une question que je n'arrive pas à trancher : ces principes, comment
-> s'appliquent-ils à du code que je n'écris pas à la main ? C'est ce que je viens chercher ici.
+> J'ai découvert le craft en lisant cette fiche de poste, début août. Ce qui m'a retenu, c'est qu'il
+> mettait des mots sur des années de logiciel certifié : en DO-178, la conception et les tests
+> n'étaient pas un choix d'équipe, c'était une exigence, avec une autorité en face. Le craft, c'est la
+> même discipline, choisie. Alors je m'y suis mis : principes objet, SOLID, Gang of Four, deux katas,
+> et j'ai signé le manifeste. Dix jours de travail, pas une pratique installée, je ne vais pas le
+> présenter autrement. Et j'arrive avec une question que je ne sais pas trancher. Je produis du
+> logiciel avec des agents qui travaillent chacun sur un récit isolé, avec le seul contexte qu'on
+> leur a donné. Un agent qui ne voit pas le dépôt entier ne peut pas améliorer ce qu'il ne voit pas.
+> Comment on tient un design émergent dans ces conditions ?
+
+Environ quarante-cinq secondes à l'oral. Ce que la v2 corrige par rapport à la v1 du 21/08 :
+
+- **Elle n'ouvre plus sur « je ne viens pas du craft ».** La découverte est dite comme un fait, pas
+  comme un manque.
+- **Le pont anti-opportunisme est au milieu, pas en chute** : le craft a mis des mots sur ce que la
+  certification imposait de l'extérieur. Il ne prétend pas « je savais déjà », il dit « je l'ai fait
+  sous contrainte, je découvre qu'on peut le choisir ». **« La même discipline, choisie » répond mot
+  pour mot à la phrase de mise en défaut d'Olivier** (« pour qu'il y ait du design il faut qu'il y
+  ait du choix »). C'est le pivot de la réponse.
+- **Le manifeste est cité en dernier de la liste, pas en premier.** Signer est le geste le plus
+  facile ; en tête de liste il ressemble à une case cochée.
+- **La question finale est concrète**, tirée de la méthode agentique (l'agent qui ne voit pas le
+  dépôt), au lieu du « code que je n'écris pas à la main », plus vague.
+- **Elle finit sur la question, sans « c'est ce que je viens chercher ici »** : cette chute sert déjà
+  à la réponse sur les forums, deux fois dans le même entretien ça s'entend.
+
+Si François veut le nombre d'années plutôt que « des années » : MMR logiciel puis produit 1999-2007,
+GADIRS 2009-2012, soit treize ans dans le logiciel certifié. Ne pas dire quinze.
 
 **Le seul risque est l'opportunisme** (« il s'y met parce que le poste l'exige »), et il s'entend à
 cent mètres. Ce qui le tue est la chute sur la question d'applicabilité, qui montre que le sujet a
