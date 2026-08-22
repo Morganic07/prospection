@@ -961,3 +961,119 @@ l'appartenance au mouvement tombe, répondre par les piliers plutôt que par l'�
    Comments et à « Use pull requests as teaching tools ».
 3. **« Qu'est-ce que tu as choisi d'adopter, et qu'est-ce que tu as écarté ? »** Sortie naturelle de
    « Reading the Radar ». Préparer un choix assumé de chaque côté, avec la raison.
+
+## Le craft est un objectif en cours, pas un point blanc (François, 21/08). Corrige le positionnement du 17/08
+
+**Ce que François a dit** : le craftsmanship est un objectif pour lui **depuis qu'il en a fait la
+découverte en découvrant la mission**. Il s'est informé, et il a commencé à se poser la question de
+son applicabilité à sa méthode agentique de production de logiciel.
+
+C'est plus fort que la formulation arrêtée le 17/08 (« je ne suis pas craft »), qui le **sous-vend**.
+Les deux ne se contredisent pas, mais l'ordre change : on ne commence plus par ce qu'il n'est pas.
+
+### La chronologie, datée et vérifiable dans le cerveau
+
+| Date | Trace |
+|---|---|
+| 2026-08-05 | Fiche de poste CortAIx reçue d'Aurore. Découverte du sujet craft |
+| 2026-08-12 | Formation `craft-olivier` créée sur les 6 sujets inconnus de la liste Michel, cours OOP donné |
+| 2026-08-17 | **Signature du Manifeste du Software Craftsmanship** |
+| 2026-08-18 | Quiz OOP validé (70 %), domaine réorganisé en 15 leçons, cours SOLID et Gang of Four donnés |
+| 2026-08-20 | Quiz SOLID entamé, leçon M4.L3 « Dojos et katas » ajoutée, katas BowlingGame et FizzBuzz joués |
+
+Dix-sept jours entre la découverte et l'entretien, dont dix de travail effectif. Ce n'est pas un
+intérêt déclaré, c'est un dispositif avec des traces datées et des scores.
+
+### Pourquoi c'est la meilleure carte du dossier devant CES deux-là
+
+Ils évaluent une **stratégie d'apprentissage**. François peut la **démontrer en direct sur lui-même**
+au lieu de la raconter sur des équipes d'il y a quinze ans. Il est littéralement dans la vallée du
+schéma de Hartland, sur le sujet même de l'entretien, et il peut dire où il en est, ce qui a été dur
+(héritage contre composition inversé deux fois, corrigé) et ce qui n'est pas acquis. Un candidat qui
+récite le craft ne peut pas faire ça.
+
+Cela règle aussi le piège du multiplicande (section suivante) : ce que l'IA multiplie chez lui n'est
+pas une pratique installée, c'est un apprentissage en cours à rythme mesurable.
+
+### La formulation (proposition Raichu du 21/08, NON validée par François)
+
+> Je ne viens pas du craft, je l'ai découvert en lisant cette fiche de poste début août. Je m'y suis
+> mis tout de suite et je peux vous dire où j'en suis : manifeste signé le 17, principes objet, SOLID
+> et patterns du Gang of Four travaillés, deux katas joués. Ce n'est pas une pratique installée, c'est
+> un apprentissage de dix jours et je ne vais pas le faire passer pour autre chose. Ce qui m'a accroché
+> n'est pas le mouvement, c'est une question que je n'arrive pas à trancher : ces principes, comment
+> s'appliquent-ils à du code que je n'écris pas à la main ? C'est ce que je viens chercher ici.
+
+**Le seul risque est l'opportunisme** (« il s'y met parce que le poste l'exige »), et il s'entend à
+cent mètres. Ce qui le tue est la chute sur la question d'applicabilité, qui montre que le sujet a
+débordé la candidature. Elle doit donc rester la chute, jamais un ornement ajouté après coup.
+
+**Décompte volontairement écarté de la formulation** : « une leçon validée sur quinze » est exact mais
+se sous-vend, et le détail interne n'apporte rien à l'oral.
+
+## Le piège du multiplicande : ce que la phrase de Hartland fait à François (21/08)
+
+Objection soulevée par François lui-même : « AI multiplies the one you already have » lui est
+défavorable, puisqu'il n'a pas de pratique quotidienne d'un langage, seulement des notions. Elle est
+juste, et elle est **retournable en question de mise en défaut** : « très bien, et qu'est-ce qu'elle
+multiplie chez vous ? »
+
+**Le point de lecture à rétablir, il est textuel** : la phrase est « AI does not add a capability to
+**your team** ». Le sujet est l'équipe. Ses quatre axes le confirment, trois sur quatre sont des
+propriétés du dépôt et de l'organisation (capacité de revue, qualité du contexte et de la
+documentation, présence de tests), un seul est individuel (l'expérience). Le multiplicande dont il
+parle n'est pas la vélocité d'un développeur.
+
+**Mais ne pas esquiver au niveau individuel.** Réponse qui ne se dérobe pas :
+
+> Je la prends au niveau où il l'écrit, celui de l'équipe. Et sur mes propres mains, elle est sévère
+> avec moi : je n'écris pas du Java ni du Go tous les jours, j'en ai des notions. Ce que je pratique
+> quotidiennement, c'est la conduite d'agents sur du vrai code. Ce qu'elle multiplie chez moi, c'est
+> ma capacité à refuser un diff, parce que je viens d'un monde où on ne discutait pas la couverture,
+> on la prouvait.
+
+**Attention à la dose d'aveux.** C'est la même mécanique que DDD et que les forums. La troisième fois
+dans le même entretien, ça fait beaucoup. Choisir lequel sort en premier, et que ce soit le craft
+découvert, parce qu'il est le plus structurant et qu'il ouvre sur la question d'applicabilité.
+
+**À poser soi-même plutôt qu'à subir** : « quelle part de code attends-tu du lead sur cette squad ? »
+Si Hartland cherche quelqu'un qui code tous les jours, l'écart est réel et aucune formulation ne le
+comble. Mieux vaut le savoir en séance que l'apprendre après.
+
+## La méthode agentique de François : ce qu'on en dit, et ce qu'on n'en dit pas (21/08)
+
+**🔴 Consigne de François : ne JAMAIS nommer l'outil à l'oral** (c'est BMAD). On décrit le mécanisme,
+jamais le produit. Nommer un outil déplace la conversation sur l'outil et invite au jugement de
+l'outil ; décrire une organisation du travail garde la conversation sur la conception.
+
+### La description, en trois phrases
+
+> J'utilise depuis plusieurs mois une méthode agentique pour produire du logiciel. Le travail est
+> découpé en rôles tenus par des agents distincts, et le seul canal entre eux, ce sont des documents
+> versionnés dans le dépôt : un cadrage, une architecture, puis des récits utilisateur qui embarquent
+> chacun le contexte dont l'agent a besoin pour le développer isolément, sans relire le projet entier.
+
+Elle tombe dans son vocabulaire à lui : c'est du **context engineering**, le concept qu'il identifie
+comme la consolidation de 2025 dans « Reading the Radar ». Il n'aura pas à traduire.
+
+### Les trois questions d'applicabilité, par ordre de rendement
+
+1. **🌟 Celle à poser. Le design émergent contre le contexte partiel.** Ce découpage rend
+   l'architecture amont : elle est décidée dans un document avant la première ligne. Or le craft tient
+   que la conception émerge du code par refactorings successifs. Et un agent qui exécute un récit
+   isolé ne voit que le contexte injecté : **il ne peut pas améliorer ce qu'il ne voit pas, et il
+   duplique ce qu'il ne connaît pas**. Formulation : « comment tenir un design émergent quand celui
+   qui écrit n'a jamais le contexte complet ? » Vraie, non résolue, au croisement de ses deux sujets,
+   et elle met François en position de pair.
+2. **En réserve, pour l'axe 3 (tests).** Si l'agent écrit le test et le code dans le même mouvement,
+   le test ne prouve plus rien : il constate ce que le code fait, il ne dit pas ce qu'il devrait
+   faire. François a du **vécu documenté** dessus (cinq façons dont une suite verte ment, observées
+   sur ses propres projets). C'est sa meilleure munition contemporaine sur l'axe test, là où la GADIRS
+   a quinze ans.
+3. **Faible, à ne sortir que s'il ouvre.** Si une part des lecteurs du code sont des agents, les
+   critères de lisibilité changent-ils ? Il a **déjà une réponse publiée** (la documentation devient un
+   « substrate »), donc la question lui offrirait un terrain qu'il maîtrise. Peu de rendement.
+
+**La dose.** La mission a été recadrée en pur software le 10/08 et François a acté que l'IA ne serait
+pas son quotidien. Cette question se pose **une fois**, au moment où la conversation va sur la
+conception ou sur l'apprentissage, jamais comme thèse centrale.
