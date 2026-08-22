@@ -1243,3 +1243,21 @@ n'apportera dans cet entretien.
 
 **Précaution** : ne pas laisser l'image prendre toute la place. Deux phrases sur la salle de contrôle,
 puis revenir à la question posée (comment on installe ça dans une squad : le dojo, le pair, la revue).
+
+### Les trois piliers du mob (dit par François le 22/08)
+
+**Dit par François** : pour que le mob programming fonctionne, il faut que chacun considère les
+autres avec **bienveillance, attention et respect**, les trois piliers.
+
+**À savoir pour l'attribuer** : c'est, mot pour mot, la règle de Woody Zuill, l'inventeur du mob
+programming chez Hunter Industries : « treat each other with kindness, consideration, and respect ».
+Bienveillance, attention (consideration, au sens d'égards), respect. Devant Albiez ou Hartland, qui la
+connaissent, la dire en la rattachant à Zuill est une marque de culture ; la dire sans le nommer peut
+passer pour une reformulation maison. Une demi-phrase suffit : « la règle de Zuill, bienveillance,
+attention, respect ».
+
+**Raccord** : ces trois piliers sont la version « règle de séance » de la sécurité psychologique
+(Edmondson, projet Aristote) déjà présente dans le dossier, et ils expliquent pourquoi la salle de
+contrôle des moteurs fonctionne : personne n'y prend la parole contre quelqu'un, chacun intervient dans
+son domaine et est écouté. C'est le pont naturel entre l'expérience ArianeGroup et la question « comment
+on installe ça dans une squad » : la règle de séance d'abord, le dispositif ensuite.
