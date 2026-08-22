@@ -1136,3 +1136,35 @@ lecture.
 
 **À ne pas faire** : dérouler la théorie des contraintes. Nommer Goldratt une fois, donner l'indicateur,
 revenir au vécu.
+
+## Pondération de la mission, lecture Raichu du 22/08 (question de François)
+
+Question de François : la pondération porte-t-elle davantage sur la gestion de projet et d'équipe,
+avec le craft comme prérequis rédhibitoire ?
+
+**Oui sur le poids, non sur « rédhibitoire » au sens d'une pratique craft installée.** Ce qui est
+exigé, c'est le langage et le jugement du craft, pas la vélocité dans un langage.
+
+- Michel (11/08) : un lead à qui déléguer, « bien câblé », qui tient la pression ; poste en
+  souffrance, départs, **candidats au bon profil technique non retenus**. Le filtre est la tenue et
+  l'encadrement.
+- Les trois axes d'Olivier : deux de pilotage humain, un de tests qui porte le seul critère bloquant
+  explicite (couverture à trois détentes). « L'entretien se jouera sur les nomenclatures ». Le craft
+  est **ce avec quoi on évalue**, pas **ce qu'on évalue**.
+- Ce qu'il cherche à voir : décider et défendre, accompagner vers une architecture inconnue, dire en
+  quoi une pratique est bonne et mauvaise. Trois compétences de lead, aucune au clavier.
+
+**Rédhibitoire pour de vrai** : le bluff, une solution sans ses options écartées, une nomenclature
+fausse. Pas l'absence de pratique quotidienne.
+
+**Deux nuances** : Hartland fait monter le poids du craft (Head of Discipline, enseigne, pilote
+l'adoption des agents, juge le fond), mais dans le registre conception et collaboration, qui est le
+registre lead. Et la part de code attendue du lead reste l'inconnue qui peut tout renverser : à leur
+demander en séance.
+
+**Conséquence** : jouer le lead qui a pris le craft comme langage, pas le craftsman. Chaîne critique,
+readability, vérification contre validation, déviation devant l'EASA : du lead dit dans leur
+vocabulaire.
+
+**Limite** : on n'a pas la grille, vraisemblablement écrite par Albiez. Inférence à partir du rapport
+de Michel et des profils publics.
