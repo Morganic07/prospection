@@ -1463,3 +1463,43 @@ avant d'en connaître le nom canonique » dit la même chose ; GADIRS et MMR por
 branche jetable, pair reviewing, vérification contre validation) ; ArianeGroup « encadrement d'une
 équipe de dix ingénieurs » porte l'expérience collective ; « arbitrage qualité / délai, nommer la dette
 qu'on accepte » porte la chaîne critique sans la nommer ; Go absent des langages, position arrêtée.
+
+## Simulation en direct avec Raichu, premier échange (23/08, interrompue pour /clear)
+
+Raichu jouait Hartland et Albiez, François répondait lui-même. Un seul échange joué avant la pause.
+
+**Question de Hartland** : concrètement, que faites-vous avec des agents, sur le dernier dépôt.
+
+**Réponse de François (telle quelle, à retravailler)** : « Au quotidien, j'utilise BMAD, une suite
+d'agents qui jouent les rôles d'une équipe agile complète : design, code, test, review, sécurité. Ça m'a
+permis de tenir une cadence sur des chantiers qui demandaient normalement quatre personnes. Mais j'ai
+appris la leçon sur le dernier dépôt, stream-interview. Les agents ont généré du code qui passait les
+tests. Le problème, c'est qu'ils testaient ce qu'eux avaient codé, une boucle fermée. Quand j'ai lancé
+le code en réel, des cas que personne n'avait pensé à couvrir ont explosé. Donc maintenant je fais
+différemment. J'ai créé un module TEA dans BMAD justement pour ça : avant que l'agent code, il dessine
+les risques en fonction de l'impact. Après, la couverture n'est plus un score, c'est une traçabilité
+exigence vers test vers code. C'est lourd en apparence, mais ça ramène la discipline du certifié,
+automatisée. »
+
+**Ce qui est bien** : le récit stream-interview est vrai, daté, avec une leçon payée (la boucle fermée :
+l'agent teste ce qu'il a codé) ; « la discipline du certifié, automatisée » est la bonne chute, elle
+relie les deux mondes.
+
+**Deux points à corriger, relevés pour le verdict** :
+1. **L'outil a été nommé deux fois (BMAD)**, contre la consigne arrêtée le 22/08 : décrire le mécanisme,
+   jamais le produit. Dire : « une méthode agentique où des agents distincts tiennent les rôles d'une
+   équipe, et où le seul canal entre eux, ce sont des documents versionnés ».
+2. « Une cadence qui demandait normalement quatre personnes » : un chiffre de productivité, invérifiable,
+   qui appelle « et qu'est-ce que ça a multiplié, la dette ou la discipline ». Le remplacer par le fait
+   (un dépôt, 167 tests, livré seul) et laisser l'examinateur conclure.
+
+**Relance de Hartland posée, sans réponse encore** : où la boucle s'ouvre dans votre module ? La
+traçabilité exigence vers test vers code, d'accord ; qui écrit l'exigence ? Si c'est encore un agent,
+vous avez ajouté un étage à la même boucle. Et sur stream-interview, le cas qui a explosé en réel,
+lequel, et qui aurait dû l'écrire ?
+
+**À préparer avant de reprendre** : la réponse à cette relance. Piste honnête : l'exigence vient du
+cadrage écrit par François (la boucle s'ouvre là), les cas qui ont explosé sur stream-interview sont
+documentés dans `projets/stream-interview/knowledge.md` (ponctuation absente, jargon déformé,
+fragmentation venue de son propre commit), et celui qui aurait dû les écrire, c'est lui, au cadrage :
+c'est exactement ce que le module de risques fait maintenant avant le code.
