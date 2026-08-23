@@ -1316,3 +1316,37 @@ JUnit, c'est qu'il pense Java ; répondre que le principe est le même (un lance
 fixtures) et que le vocabulaire des doubles (fake, stub, mock, spy) ne dépend pas de l'outil. Les 699
 fonctions de test du backend parsing-copilot sont le chiffre à avoir en tête : c'est le dépôt où les
 « cinq façons dont une suite verte ment » ont été observées.
+
+## TDD : la réponse lisible (23/08, après relecture de la simulation par François)
+
+La réponse simulée était trop compressée (« le cycle strict rouge-vert-refactor, je le remets en
+route… »). Décodée, puis réécrite pour l'oral.
+
+**Ce que chaque élément veut dire**
+- Rouge-vert-refactor : le cycle TDD. Un test qui échoue, le minimum de code pour qu'il passe, puis
+  nettoyage sans changer le comportement. Par petits pas.
+- « Je le mets en place » (jamais « je le remets en route ») : pratique de quelques semaines, sur des
+  katas puis sur le code de François.
+- Le bien : un **signal de conception immédiat**. Écrire le test avant le code oblige à décider comment
+  le code sera appelé ; si le test est pénible à écrire, le découpage est mauvais, et on le sait tout de
+  suite. Le filet de régression vient en second.
+- Le mal, quatre cas : **l'exploratoire** (on ne sait pas encore quoi tester), **la performance** (un
+  test unitaire ne pilote pas une optimisation), **le legacy sans tests** (d'abord des tests de
+  caractérisation qui figent le comportement actuel, bizarreries comprises, c'est le radioaltimètre ;
+  le TDD vient après), et **le dommage de conception nommé par DHH** (David Heinemeier Hansson, 2014,
+  « TDD is dead » et « test-induced design damage » : à vouloir tout tester unitairement, on fragmente
+  et on mocke partout, l'architecture en souffre ; Uncle Bob et Kent Beck ont répondu). Connaître ce
+  débat est le test anti-zélote d'Albiez.
+- La question retournée : en DO-178 DAL A, **celui qui vérifie n'est pas celui qui développe** ; en TDD
+  le développeur écrit ses propres tests. Vraie tension entre les deux mondes, bonne question à poser.
+
+**Formulation pour l'oral, une trentaine de secondes**
+
+> Le TDD, je le mets en place, depuis quelques semaines, sur des katas puis sur mon code. Ce qu'il
+> m'apporte, c'est un signal de conception immédiat : si le test est pénible à écrire, c'est le
+> découpage qui est mauvais, et je le vois avant d'avoir écrit le code. Là où il marche mal : quand
+> j'explore et que je ne sais pas encore ce que je veux, sur la performance, et sur du legacy sans
+> tests, où il faut d'abord caractériser ce que le code fait avant de toucher. Et il y a le débat de
+> DHH sur le dommage de conception : à vouloir tout tester unitairement, on mocke partout et
+> l'architecture en souffre. Je viens d'un monde où celui qui vérifie n'est pas celui qui développe ;
+> comment vous articulez ça avec le TDD ?
