@@ -1350,3 +1350,11 @@ route… »). Décodée, puis réécrite pour l'oral.
 > DHH sur le dommage de conception : à vouloir tout tester unitairement, on mocke partout et
 > l'architecture en souffre. Je viens d'un monde où celui qui vérifie n'est pas celui qui développe ;
 > comment vous articulez ça avec le TDD ?
+
+**DHH, pour mémoire** : David Heinemeier Hansson, créateur de Ruby on Rails et cofondateur de
+Basecamp. En avril 2014 (RailsConf, puis le billet « TDD is dead. Long live testing ») il a forgé
+« test-induced design damage » : à vouloir tout tester isolément et vite, on fragmente le code et on
+mocke partout, et l'architecture en souffre. Réponses : Kent Beck et Martin Fowler dans les discussions
+« Is TDD Dead? » (mai-juin 2014), Uncle Bob dans « Test Induced Design Damage? » et « When TDD doesn't
+work ». Pas de vainqueur, c'est ce qui en fait le test anti-zélote. À l'oral, « le débat lancé par DHH,
+le créateur de Rails » suffit.
