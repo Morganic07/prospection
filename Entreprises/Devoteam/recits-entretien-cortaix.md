@@ -1424,3 +1424,14 @@ naissance.
 instruments, l'agent amplifie la dette ; avec, il amplifie la discipline. Et c'est le positionnement
 arrêté le 17/08 (« je veux un code IA maintenable par les équipes »), cette fois avec les instruments
 nommés.
+
+## Deux précisions de François avant la seconde simulation (23/08)
+
+- **Sur le code en JavaScript (ou tout langage qu'il n'écrit pas au quotidien)** : « si je dois faire du
+  code JS, je n'en serai pas capable aussi bien qu'un expert, ni aussi efficacement qu'avec une IA qui
+  assiste au codage ; en revanche je connais les principes : design patterns, SOLID, etc. ». À dire tel
+  quel si la question vient, sans s'excuser : la limite est nommée, et ce qu'il apporte est nommé dans
+  la même phrase. C'est la réponse à « et si on vous demande d'écrire du JS demain ».
+- **Le score de mutation** est **en cours de calcul** sur iTrust (23/08, module bmad-mutation, mutmut).
+  Tant que le chiffre n'est pas là, dire « la mesure tourne, j'aurai le chiffre lundi », jamais « la
+  seule mesure » sans chiffre.
