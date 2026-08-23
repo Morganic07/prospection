@@ -1358,3 +1358,69 @@ mocke partout, et l'architecture en souffre. Réponses : Kent Beck et Martin Fow
 « Is TDD Dead? » (mai-juin 2014), Uncle Bob dans « Test Induced Design Damage? » et « When TDD doesn't
 work ». Pas de vainqueur, c'est ce qui en fait le test anti-zélote. À l'oral, « le débat lancé par DHH,
 le créateur de Rails » suffit.
+
+## « Depuis deux ans je ne code pas moi-même » : le fait, sa formulation, et la question de confiance qui suit (dit par François le 23/08)
+
+**Fait donné par François** : depuis deux ans, il ne code pas lui-même, il utilise l'IA générative
+pour coder. Il anticipe la question qui en découle : quelle confiance a-t-il dans le code généré
+comme étant du clean code.
+
+### Le verbe change tout
+
+Dit comme un aveu (« je ne code pas moi-même »), c'est un lead sans mains, et le jury de la simulation
+a compté sept aveux de ce genre en une heure. Dit comme une pratique (« depuis deux ans je produis du
+code avec des agents, tous les jours »), c'est exactement ce que Hartland pilote chez Thales, et c'est
+une réponse rare. Le fait est le même, le verbe fait la différence. **À loger dans la réponse à la
+première question de Hartland** (« qu'est-ce que tu fais concrètement avec des agents ») ou dans la
+question sur la part de code, jamais en chute d'un autre récit.
+
+**Formulation (non validée)** :
+
+> Depuis deux ans je produis du code avec des agents, au quotidien, et je ne tape presque plus rien moi-
+> même. Ça déplace mon métier : je passe moins de temps à écrire qu'à spécifier, relire et refuser.
+
+### La question qui suit, et la réponse : la confiance ne se donne pas, elle se mesure
+
+La question viendra, d'Albiez ou de Hartland : « et ce code, vous savez que c'est du clean code ? ».
+Réponse en trois temps, avec ce que François fait déjà et ce qu'il n'a pas encore.
+
+1. **Je ne lui fais pas confiance, je le vérifie.** C'est le régime DO-178 transposé : on ne discutait
+   pas la qualité, on la prouvait. Le craft me donne les instruments de la preuve, c'est pour ça que je
+   m'y suis mis.
+2. **Les instruments, ceux qui tournent déjà** :
+   - des **tests qui disent quelque chose** : caractérisation avant tout refactoring sur de l'existant,
+     et la chasse aux suites vertes qui mentent (cinq façons observées sur parsing-copilot : le double
+     qui reproduit l'appelant cassé, le faux pris pour une mesure, le test amarré à la prod, le
+     `getattr` à défaut vide, le `try/except` qui avale un `NameError` ; `pyflakes` en test comme parade) ;
+   - des **tests d'architecture** qui rendent les frontières exécutables (le domaine n'importe rien
+     d'externe), parce qu'un agent qui ne voit pas le dépôt entier franchit une frontière sans le savoir ;
+   - une **mesure de santé du code** (complexité, couplage, duplication, le Code Health de Tornhill via
+     un serveur MCP que j'ai monté, toubib), parce que le code généré déjoue les métriques classiques :
+     bien nommé, bien formaté, linters au vert, et dupliqué ;
+   - la **relecture du diff**, ligne à ligne, avec le droit de refuser, et les décisions tracées en ADR.
+   Le signal que je regarde en premier : **la duplication**. Un agent ne duplique pas parce qu'il code
+   mal, il duplique parce qu'il est amnésique.
+3. **Ce que je ne sais pas juger seul, et qui est la raison d'avoir une équipe** : l'idiome. Dans un
+   langage que je n'écris pas tous les jours, je sais dire si le code est testable, découplé, tracé ; je
+   sais moins dire s'il est écrit comme un Java ou un Go natif. C'est là que la revue par l'équipe, la
+   readability, n'est pas un luxe : c'est ce qui complète ce que mes instruments ne voient pas.
+
+**Ce qu'il manque encore, à dire si on pousse** : le score de mutation, seule mesure qui démasque un
+test généré tautologique, n'a pas encore tourné sur iTrust (cf. verdict de la simulation : le mesurer
+ce week-end ou le rétrograder en « prochaine mesure »). Et la métrique que personne ne pose : quelle
+part du code fusionné a été lue par un humain. Un code que personne n'a lu est du legacy le jour de sa
+naissance.
+
+**Formulation d'oral pour la question de confiance (non validée), une quarantaine de secondes** :
+
+> Je ne lui fais pas confiance, je le vérifie, et c'est exactement pour ça que le craft m'intéresse :
+> il me donne les instruments. Des tests qui disent quelque chose, en commençant par caractériser
+> l'existant avant de toucher ; des tests d'architecture, parce qu'un agent qui ne voit pas tout le
+> dépôt franchit une frontière sans le savoir ; une mesure de santé du code, parce que le code généré
+> est bien nommé, bien formaté, et dupliqué ; et la relecture du diff avec le droit de refuser. Ce que je
+> ne juge pas bien seul, c'est l'idiome du langage, et c'est pour ça qu'il me faut une équipe qui relit.
+
+**Raccord** : c'est la thèse de Hartland vécue avant d'être lue, « a multiplier has a sign ». Sans ces
+instruments, l'agent amplifie la dette ; avec, il amplifie la discipline. Et c'est le positionnement
+arrêté le 17/08 (« je veux un code IA maintenable par les équipes »), cette fois avec les instruments
+nommés.
