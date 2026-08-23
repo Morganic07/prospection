@@ -1267,7 +1267,8 @@ on installe ça dans une squad » : la règle de séance d'abord, le dispositif 
 **Fait donné par François**, en relisant la réponse simulée à la question d'Albiez « un monolithe en
 couches, ils passent en hexagonal, que fais-tu la première semaine » : **on avait ça sur la GADIRS**.
 Pour s'approprier un code, **on le faisait tourner en y faisant des modifications sur une branche
-jetable**, et **on levait des PR qui venaient alimenter le backlog**.
+jetable**, et **on levait des CR (Change Requests, vocabulaire Synergy) qui venaient alimenter le
+backlog**.
 
 **Pourquoi ça change la réponse** : le jury de la simulation avait relevé que le dispositif d'axe 1
 (branche jetable, séance qui finit sur un ticket) était dit au ton du vécu alors qu'il n'avait tourné
@@ -1277,19 +1278,18 @@ GADIRS**, et elle est antérieure à tout le reste. La correction prioritaire nu
 Même geste, deux fois, à quinze ans d'écart : c'est exactement le genre de continuité qu'Albiez
 cherche.
 
-**⚠️ Une ambiguïté à lever avant lundi : « PR ».** Sur la GADIRS (2009-2012, Synergy et DOORS), le
-sigle PR désigne très probablement le **Problem Report** du vocabulaire DO-178 et Synergy (la fiche
-d'anomalie ou de demande d'évolution), pas une pull request, qui n'existait pas dans cet outillage.
-Devant Albiez et Hartland, « on levait des PR » sera entendu comme des pull requests. Si c'étaient des
-Problem Reports, le dire en toutes lettres (« des fiches de problème, des PR au sens DO-178, qui
-alimentaient le backlog »), sinon la relance arrive sur un outil qu'on n'avait pas. Et c'est une
-nomenclature de plus que François peut apporter : le PR aéronautique est l'ancêtre tracé du ticket.
+**Le mot juste, tranché par François le 23/08 : CR, Change Request.** Le vocabulaire de la GADIRS
+était celui de Synergy : ce qu'on levait depuis la branche jetable, c'étaient des **CR (Change
+Requests)**, qui alimentaient le backlog. Dire CR, jamais PR : devant Albiez et Hartland, PR sera
+entendu comme pull request, qui n'existait pas dans cet outillage, et la relance arriverait sur un
+outil qu'on n'avait pas. Et c'est une nomenclature de plus à apporter : le Change Request tracé de
+Synergy est l'ancêtre du ticket, avec un numéro, un état et un rattachement à l'exigence.
 
 **Formulation possible (non validée)** :
 
 > Ce réflexe, je l'ai depuis la GADIRS. Pour s'approprier un code qu'on ne connaissait pas, on le faisait
-> tourner en le modifiant sur une branche jetable, et tout ce qu'on découvrait partait en fiches de
-> problème qui alimentaient le backlog. La branche mourait, les fiches restaient. Je l'ai refait cette
+> tourner en le modifiant sur une branche jetable, et tout ce qu'on découvrait partait en Change
+> Requests dans Synergy, qui alimentaient le backlog. La branche mourait, les CR restaient. Je l'ai refait cette
 > année avec des agents sur iTrust, même principe : la séance ne finit pas sur du code, elle finit sur
 > un ticket.
 
