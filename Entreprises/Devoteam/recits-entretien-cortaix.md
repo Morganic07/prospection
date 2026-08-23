@@ -1261,3 +1261,38 @@ attention, respect ».
 contrôle des moteurs fonctionne : personne n'y prend la parole contre quelqu'un, chacun intervient dans
 son domaine et est écouté. C'est le pont naturel entre l'expérience ArianeGroup et la question « comment
 on installe ça dans une squad » : la règle de séance d'abord, le dispositif ensuite.
+
+## La branche jetable pour s'approprier un code : vécu sur la GADIRS (dit par François le 23/08)
+
+**Fait donné par François**, en relisant la réponse simulée à la question d'Albiez « un monolithe en
+couches, ils passent en hexagonal, que fais-tu la première semaine » : **on avait ça sur la GADIRS**.
+Pour s'approprier un code, **on le faisait tourner en y faisant des modifications sur une branche
+jetable**, et **on levait des PR qui venaient alimenter le backlog**.
+
+**Pourquoi ça change la réponse** : le jury de la simulation avait relevé que le dispositif d'axe 1
+(branche jetable, séance qui finit sur un ticket) était dit au ton du vécu alors qu'il n'avait tourné
+qu'avec des agents sur iTrust. Ce n'est plus vrai : **la version avec une équipe humaine existe, sur la
+GADIRS**, et elle est antérieure à tout le reste. La correction prioritaire numéro 3 du verdict
+(« requalifier l'axe 1 ») devient : « avec une équipe sur la GADIRS, puis avec des agents sur iTrust ».
+Même geste, deux fois, à quinze ans d'écart : c'est exactement le genre de continuité qu'Albiez
+cherche.
+
+**⚠️ Une ambiguïté à lever avant lundi : « PR ».** Sur la GADIRS (2009-2012, Synergy et DOORS), le
+sigle PR désigne très probablement le **Problem Report** du vocabulaire DO-178 et Synergy (la fiche
+d'anomalie ou de demande d'évolution), pas une pull request, qui n'existait pas dans cet outillage.
+Devant Albiez et Hartland, « on levait des PR » sera entendu comme des pull requests. Si c'étaient des
+Problem Reports, le dire en toutes lettres (« des fiches de problème, des PR au sens DO-178, qui
+alimentaient le backlog »), sinon la relance arrive sur un outil qu'on n'avait pas. Et c'est une
+nomenclature de plus que François peut apporter : le PR aéronautique est l'ancêtre tracé du ticket.
+
+**Formulation possible (non validée)** :
+
+> Ce réflexe, je l'ai depuis la GADIRS. Pour s'approprier un code qu'on ne connaissait pas, on le faisait
+> tourner en le modifiant sur une branche jetable, et tout ce qu'on découvrait partait en fiches de
+> problème qui alimentaient le backlog. La branche mourait, les fiches restaient. Je l'ai refait cette
+> année avec des agents sur iTrust, même principe : la séance ne finit pas sur du code, elle finit sur
+> un ticket.
+
+**Raccord** : c'est le dispositif 1 et 2 du plan de descente des katas dans le vrai code (le kata maison
+sur branche jetable, le billet de retour), déjà dans ce dossier, mais désormais adossé à un précédent
+d'équipe. Et la GADIRS reste le récit maître qui couvre les trois axes.
