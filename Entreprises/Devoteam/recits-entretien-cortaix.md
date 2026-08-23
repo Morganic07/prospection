@@ -1296,3 +1296,23 @@ nomenclature de plus que François peut apporter : le PR aéronautique est l'anc
 **Raccord** : c'est le dispositif 1 et 2 du plan de descente des katas dans le vrai code (le kata maison
 sur branche jetable, le billet de retour), déjà dans ce dossier, mais désormais adossé à un précédent
 d'équipe. Et la GADIRS reste le récit maître qui couvre les trois axes.
+
+## Avec quoi François teste, projet par projet (vérifié dans les dépôts le 23/08)
+
+Question de François : « dans mes projets, notamment parsing, qu'est-ce qui est utilisé pour les tests
+unitaires ? JUnit ? ». Non : JUnit est l'outil du monde Java, et aucun de ses projets n'est en Java.
+Relevé dans les dépôts :
+
+| Projet | Langage | Outil de test | Volume |
+|---|---|---|---|
+| parsing-copilot, backend | Python (FastAPI) | **pytest**, avec pytest-asyncio, httpx pour le client de test, coverage ; `pytest.ini` et `requirements-test.txt` | 55 fichiers, 699 fonctions de test |
+| parsing-copilot, frontend | React (JSX) | **Vitest** (`vitest run`), Testing Library (react, user-event, jest-dom), jsdom, couverture v8 ; Playwright présent pour le bout en bout | 3 fichiers |
+| stream-interview | Python | pytest | 167 tests au 21/08 |
+| code-health-maison (toubib) | Python | pytest | |
+| katas BowlingGame et FizzBuzz | JavaScript | le lanceur du `package.json` (voir ci-dessus) | |
+
+**À l'oral** : dire « pytest côté Python, Vitest avec Testing Library côté React ». Si quelqu'un dit
+JUnit, c'est qu'il pense Java ; répondre que le principe est le même (un lanceur, des assertions, des
+fixtures) et que le vocabulaire des doubles (fake, stub, mock, spy) ne dépend pas de l'outil. Les 699
+fonctions de test du backend parsing-copilot sont le chiffre à avoir en tête : c'est le dépôt où les
+« cinq façons dont une suite verte ment » ont été observées.
