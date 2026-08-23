@@ -1435,3 +1435,31 @@ nommés.
 - **Le score de mutation** est **en cours de calcul** sur iTrust (23/08, module bmad-mutation, mutmut).
   Tant que le chiffre n'est pas là, dire « la mesure tourne, j'aurai le chiffre lundi », jamais « la
   seule mesure » sans chiffre.
+
+## Cohérence entre l'oral préparé et le dossier de compétences envoyé le 17/08 (vérifié le 23/08)
+
+Vérifié sur `dossier-competences-DEV-20260817.md` et le texte du pptx envoyé
+(`dossier_competences_François_Pina_DEV.pptx`). Trois points à tenir, le reste est cohérent.
+
+1. **« code à plein temps depuis deux ans »** (slide 1 du pptx, accroche du dossier) contre
+   « depuis deux ans je ne code pas moi-même ». Pris au mot, c'est une contradiction. Elle disparaît si
+   l'oral garde le verbe du dossier : **« je code à plein temps depuis deux ans, avec des agents : je ne
+   tape presque plus le code moi-même, je le spécifie, je le relis et je le refuse »**. Ne jamais dire
+   « je ne code pas » tout court. Rappel : le mode de production du code (généré) a été volontairement
+   laissé hors du dossier le 17/08 ; l'oral le dit, le dossier ne le contredit pas.
+2. **« accompagnement d'équipes de développement »** (slides 1 et 2) contre les notes du 17/08 (« je
+   forme, je n'ai pas installé de pratiques dans une équipe », publics non développeurs). Tension déjà
+   connue, formule d'oral déjà arrêtée : « je forme des publics techniques et métier à l'IA générative ;
+   les équipes de développement que j'ai encadrées, c'était chez Thales, Safran et ArianeGroup (dix
+   ingénieurs) ». Les récits ajoutés les 22 et 23/08 (pair reviewing GADIRS, expérience collective
+   ArianeGroup) donnent enfin de la matière à cette ligne.
+3. **Langages : Python (FastAPI), TypeScript (Next.js, React), C, Node.js** listés. Cohérent avec « en
+   JS je ne vaux pas un expert ni une IA qui assiste, mais je connais les principes » à condition de ne
+   jamais revendiquer l'expertise : le dossier dit ce qu'il utilise, pas ce qu'il maîtrise seul.
+
+**Cohérent sans réserve** : le craft et le TDD ne sont pas dans le dossier (décision du 17/08, faute de
+pratique démontrable), ce qui colle avec « découvert début août » ; la couche d'abstraction LLM « faite
+avant d'en connaître le nom canonique » dit la même chose ; GADIRS et MMR portent les récits (CR sur
+branche jetable, pair reviewing, vérification contre validation) ; ArianeGroup « encadrement d'une
+équipe de dix ingénieurs » porte l'expérience collective ; « arbitrage qualité / délai, nommer la dette
+qu'on accepte » porte la chaîne critique sans la nommer ; Go absent des langages, position arrêtée.
