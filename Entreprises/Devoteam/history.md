@@ -1,5 +1,11 @@
 # Devoteam AI Apps — Historique
 
+## 2026-08-24 15:00 — Stratégie de test du framework agentique, et quatre idiomes JavaScript
+Deux demandes de François juste avant et pendant l'entretien.
+- **Stratégie de test** (axe 3), formulée en cinq temps : les risques avant le code, la traçabilité exigence-test-code plutôt qu'un score, deux régimes selon que le composant est déterministe ou probabiliste, le tri des survivants de mutation sur le diff comme critère de sortie, et la boucle fermée nommée avant qu'on la trouve (l'agent teste ce qu'il a codé ; ce qui l'ouvre, c'est l'exigence écrite par l'humain au cadrage). Détail dans `recits-entretien-cortaix.md`.
+- **Quatre idiomes JavaScript** publiés en artifact (https://claude.ai/code/artifact/0ae7fb63-4d44-4d85-b011-9d5877073960) : le `this` perdu, `forEach` avec `async`, la fermeture qui capture la mauvaise variable, la mutation silencieuse. Aucun n'est un défaut de conception et le linter n'en attrape qu'un sur quatre : c'est ce qui justifie la frontière de l'idiome.
+
+
 ## 2026-08-24 14:45 — Brief de dernière minute avant l'entretien : quatre informations qui déplacent tout
 Point de François avec Michel Kettenhoven et Pierre Beauval juste avant l'entretien de 15h.
 - **Olivier Albiez sera seul**, Cédric Hartland ne vient pas. Les raccords à son blog et l'InnerSource tombent ; le raccord mutation / MC/DC monte au premier rang (Albiez vient du Model-Based Testing chez Smartesting).

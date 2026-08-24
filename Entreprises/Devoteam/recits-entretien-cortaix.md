@@ -1611,3 +1611,36 @@ driver personnel est le travail d'Olivier, à montrer par le vécu et surtout pa
 Preuves : pratiques déployées en multi-entités chez Safran jusqu'à MTU Brême, formation des équipes et
 des fournisseurs à la DO-178, ISAE-SUPAERO repris en 2012, et le cycle complet rejoué en trois semaines
 sur le craft. Limite à nommer soi-même : seul aujourd'hui, le partage en interne n'a plus d'interne.
+
+## La stratégie de test dans le framework agentique, formulée le 24/08 (axe 3)
+
+Question de François avant l'entretien : quelle stratégie de test je choisis, sur mon framework. La
+réponse, dans l'ordre où elle se raconte, et **jamais en ouvrant par « je ne pilote pas par un
+pourcentage »**, que la GADIRS contredirait aussitôt.
+
+1. **Les risques avant le code.** Avant qu'un agent écrive, il dessine les risques en fonction de
+   l'impact. C'est ça qui décide où va la preuve, pas un pourcentage à atteindre.
+2. **La traçabilité, pas le score.** Exigence, test, code : ce qui n'est pas couvert est soit un test
+   manquant, soit une exigence manquante. Le raisonnement de la certification, automatisé. Le chiffre
+   est une conséquence.
+3. **Deux régimes**, parce qu'on ne vérifie pas de la même façon un composant déterministe et un
+   composant probabiliste : tests classiques d'un côté, évaluation continue sur jeu de référence de
+   l'autre.
+4. **Le critère de sortie est le tri des survivants de mutation sur le diff**, pas un seuil. Chaque
+   survivant réel est tué par un test ou justifié en une ligne prouvée.
+5. **La faiblesse nommée avant qu'on la trouve** : l'agent teste ce qu'il a codé, c'est une boucle
+   fermée. Ce qui l'ouvre, c'est que l'exigence vient de François, au cadrage. C'est le seul endroit
+   où un humain écrit ce que le système doit faire, et c'est précisément ce qui a manqué sur
+   stream-interview.
+
+Sur Matt Pocock : son `/tdd` va dans le même sens, mais François ne l'a pas testé. Dire « je lis ce
+qu'il publie », jamais « je m'en sers ».
+
+## Quatre idiomes JavaScript, en artifact (24/08)
+
+https://claude.ai/code/artifact/0ae7fb63-4d44-4d85-b011-9d5877073960 : le `this` perdu dans un
+callback, `forEach` avec `async` qui n'attend rien, la fermeture qui capture la mauvaise variable
+(`var` contre `let`), et la mutation d'un objet passé en paramètre. Pour chacun, le code qui casse,
+celui qui tient, et pourquoi la lecture ne suffit pas. **Le point commun, qui est la réponse** : aucun
+n'est un défaut de conception, et le linter n'en attrape qu'un sur quatre de façon fiable. C'est ce qui
+justifie « ce code est relu aussi par quelqu'un qui l'écrit tous les jours, pas seulement par moi ».
