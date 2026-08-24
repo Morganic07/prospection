@@ -35,6 +35,8 @@ Envoyé à **Aurore Bourçois**, avec **Pierre Beauval et Michel Kettenhoven en 
 
 Le mail dit trois choses et s'arrête là : le contact est bien passé mais Olivier cherche quelqu'un pour coder (squad de deux ou trois, le lead code lui-même et il est évalué là-dessus) ; le management et la tenue sous pression, eux, ont été positifs ; Olivier situe François sur un rôle proche du sien. Il se termine par « je laisse Pierre compléter ou corriger au besoin », Pierre ayant assisté à l'entretien.
 
+**Transféré à Maxence Mamy dans la foulée**, Aurore étant en congés jusqu'au **31/08** et Maxence assurant le suivi pendant son absence. Le mot d'accompagnement nomme l'objet et rouvre sur la suite (« je reste partant pour d'autres sujets d'ici son retour le 31 ») plutôt que de rester purement informatif. À noter, ce n'est pas contradictoire avec le retrait de Maxence de la copie initiale : informer celui qui tient le dossier pendant une semaine n'est pas la même chose qu'escalader spontanément au DG de l'entité.
+
 **Ce qui a été délibérément laissé hors du mail : l'absence d'assistance IA chez Olivier.** Arbitrage de François, et il est juste : Yuna et Maxence l'ont recruté comme architecte IA, et une phrase où son atout principal devient un handicap n'a rien à faire dans un mail collectif. La raison donnée (l'effectif de la squad) est vraie et se suffit.
 
 ### Piste ouverte le même jour : Thales Élancourt
