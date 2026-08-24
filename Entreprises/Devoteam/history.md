@@ -1,6 +1,8 @@
 # Devoteam AI Apps — Historique
 
-## 2026-08-24 (après-midi) — ENTRETIEN OLIVIER ALBIEZ (Thales CortAIx) : Olivier ferme la porte, avec ménagement, sur un critère qui n'était pas au dossier
+## 2026-08-24 15:00-16:00 — ENTRETIEN OLIVIER ALBIEZ (Thales CortAIx) : Olivier ferme la porte, avec ménagement, sur un critère qui n'était pas au dossier
+
+Une heure pile, de 15h00 à 16h00, le format annoncé.
 
 **Ce n'est pas un retrait de François.** C'est Olivier qui a conclu, et il l'a fait en offrant une sortie honorable : François a plutôt le profil d'un rôle comme le sien, la balance du poste penche d'abord vers le développement, le titulaire est évalué là-dessus, et **il préfère ne pas faire passer François « à la lessiveuse » pour l'amener au niveau d'un codeur senior.** François a confirmé la lecture en disant qu'il serait un développeur moyen dans ces conditions et que ce n'est pas ce qu'Olivier cherche. Accord des deux côtés, sans malaise.
 
@@ -26,7 +28,6 @@ Ce cadrage n'était pas faux sur le fond : Olivier cherche bien un relais et un 
 Pierre Beauval **était présent dans l'entretien** (le brief de 14h45 annonçait « Olivier sera seul » ; Cédric Hartland, lui, ne venait effectivement pas). Il a donc entendu la même chose que François, en direct. Il n'y a rien à lui apprendre, seulement à en tirer la conclusion avec lui.
 
 ### À compléter (dit par François de vive voix, à préciser à froid)
-- Heure exacte et durée.
 - Les trois axes annoncés (stratégie d'apprentissage, écosystèmes pressurisants, stratégies de test) ont-ils été abordés, et avec quel verdict sur chacun ?
 - Olivier a-t-il ouvert quelque chose sur un rôle « à la Olivier », chez Thales ou ailleurs ?
 
