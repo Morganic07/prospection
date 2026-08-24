@@ -46,7 +46,7 @@
 > Pocock par exemple. Ce qui me manque, c'est la communauté. C'est ce que je rejoins avec Devoteam.
 >
 > **Ce que je viens faire chez vous, c'est la rencontre des trois.** La discipline de preuve.
-> L'arbitrage sous pression. Et deux ans d'agents au quotidien. Le mot craft, je l'ai pris il y a trois
+> L'arbitrage sous pression, avec le calendrier à mon nom. Et deux ans d'agents au quotidien. Le mot craft, je l'ai pris il y a trois
 > semaines, en lisant votre fiche. Il met des mots sur ces années-là. En DO-178, la discipline était
 > une exigence. Le craft, c'est la même discipline, choisie.
 
@@ -220,3 +220,114 @@ Si on creuse le score de mutation, servir :
 > mutation vérifie qu'ils s'en aperçoivent. Un mutant ne meurt que si un test échoue pour de vrai.
 
 C'est le raisonnement de la certification retrouvé : la couverture comme révélateur, pas comme objectif.
+
+## 11. Deux informations du 24/08, avant l'entretien
+
+**Olivier Albiez sera seul**, Cédric Hartland n'est pas là. Tombent : les raccords à son blog (l'IA
+multiplicateur, les Conventional Comments, la spirale d'apprentissage) et l'InnerSource. Monte : le
+raccord mutation / MC/DC, qui devient la meilleure carte du dossier, Albiez venant du Model-Based
+Testing chez Smartesting. La communauté garde son sens (signataire des manifestes, sensible à
+SoCraTes) ; Matt Pocock, beaucoup moins.
+
+**La squad est déjà constituée et grossira avec le temps.** Les deux simulations tournaient sur
+l'hypothèse inverse : le bloc recrutement (« cinq ou six, pas huit », le candidat qu'on fait relire
+plutôt que coder) n'est plus la question du jour, il sert quand la squad grossira. La vraie question
+devient **arriver comme tech lead dans une équipe qui existe, sur du code qu'on ne connaît pas** :
+le premier geste n'est pas de recruter, c'est de gagner le droit de dire non sur un diff. Les deux
+munitions taillées pour ça sont déjà au dossier : la **branche jetable et les Change Requests** de la
+GADIRS, et le **senior qui refuse**. La question type d'Albiez « ils doivent changer d'architecture et
+ils ne la connaissent pas, que fais-tu ? » passe en tête de liste.
+
+## 12. Pourquoi les tech leads précédents sont partis (24/08, avant l'entretien)
+
+**La pression du PO et le contexte dans son ensemble. Ils cherchent un profil paratonnerre.**
+
+C'est l'information la plus importante du dossier, et elle tombe exactement sur la munition la plus
+forte : « la pression s'arrêtait à ma porte » n'est plus une jolie phrase du bloc Thales, c'est la
+réponse au besoin. La poser dans le pitch, sans ralentir, et se taire après.
+
+**Ne jamais prononcer le mot paratonnerre**, ni « je serai votre bouclier ». C'est leur mot, en
+interne. Le reprendre revient à dire au recruteur ce qu'il cherche, l'erreur déjà relevée en
+simulation (« parce que vous ne cherchez pas des mains »). On le montre, on ne l'annonce pas.
+
+**Si Olivier demande pourquoi François tiendrait là où les autres sont partis**, ne pas se vendre
+comme quelqu'un qui encaisse mieux :
+
+> Je ne vais pas vous dire que j'encaisse mieux. Ceux qui encaissent seuls finissent par partir, c'est
+> ce qui s'est passé. Ce que je fais, c'est que la pression n'arrive pas sur les personnes. Elle arrive
+> sur quelque chose de visible : un écart affiché, un tampon qu'on consomme. Sur le MMR c'était un
+> tableau blanc, estimation le matin, réalisé le soir, tout le monde le voyait. Le PO ne discute plus
+> avec mon ressenti, il discute avec un chiffre. Et quand il faut dire non, je le dis dans son bureau,
+> pas devant l'équipe : j'ai dit non à Airbus devant le patron des programmes.
+
+Image à garder pour soi, pas pour lui : un paratonnerre sans prise de terre brûle la maison. Le
+dispositif (tableau blanc, tampon de chaîne critique, dette datée) est la prise de terre.
+
+## 13. Il cherche une personne, pas un expert technique (24/08, dernière info avant l'oral)
+
+L'expertise technique est déjà dans ses équipes. Le pitch ne change pas ; la façon de le dire change.
+Et on ne réécrit rien à une heure de l'entretien, un texte refait se dit mal.
+
+**Appuyer, en ralentissant et en laissant un silence après** : « je refusais d'être un manager qui ne
+comprend plus son équipe », « la pression s'arrêtait à ma porte », « j'ai dit non, devant le patron des
+programmes », le tableau blanc et l'écart visible par tous, les dix ingénieurs, la communauté qui
+manque.
+
+**Survoler, sauf question** : la stack du SaaS, le détail du serving, l'hexagonale. Ce sont des preuves
+de légitimité, pas le sujet. Le risque du jour est de sur-jouer la technique et de passer pour
+quelqu'un qui vient concurrencer ses experts.
+
+**La phrase de positionnement, si l'occasion vient** :
+
+> Je ne viens pas être le meilleur technicien de la pièce. Vous les avez déjà. Je viens faire en sorte
+> qu'ils se relisent, qu'ils se parlent, et que ça tienne quand le calendrier serre.
+
+Elle se raccorde à ce qui est déjà préparé : « le craftsman installé, je le recrute, pour l'idiome ».
+
+## 14. Pair et mob : il en est friand, et les met en place selon le besoin (24/08)
+
+Le « selon le besoin » est le vrai signal : **il n'est pas zélote, il veut le critère.** Ni « le mob
+tout le temps » ni « le mob jamais ».
+
+**Le vécu à servir** : le **pair reviewing des exigences** sur la GADIRS (pilote qui conduit la revue,
+navigateur qui corrige l'exigence en séance, possible parce que l'unité de configuration était
+l'exigence dans DOORS et non le document). Le nommer ainsi, jamais « pair programming ». Puis
+l'expérience collective d'ArianeGroup, avec la limite nommée par soi-même : ce n'était pas du mob, le
+clavier ne tournait pas.
+
+**Vocabulaire** : dans un mob il n'y a pas de « relecteur », il y a un navigateur et un clavier qui
+tourne. Les trois piliers (bienveillance, attention, respect) sont ceux de Woody Zuill, à lui
+attribuer.
+
+**Le critère** : le mob quand la connaissance est dans une seule tête ou qu'on démarre une
+architecture que personne ne connaît, parce qu'on paie une fois ce qu'on paierait dix fois en
+reprises. Le pair quand un geste précis doit passer d'une personne à une autre. Ni l'un ni l'autre
+quand le travail est parallélisable et le périmètre isolé. Le prix, dit sans se cacher : supprimer la
+séance rend une demi-journée, pas une semaine.
+
+## 15. Les drivers d'apprentissage de François, avec ses mots (24/08)
+
+**Dit par lui** : l'apprentissage permanent. Découvrir de nouvelles pratiques, les mettre en place, et
+partager ses retours en interne. Trois temps, et le troisième est celui que la plupart des candidats
+n'ont pas.
+
+**Le raccord le plus fort du dossier** : « standardiser les pratiques de développement entre équipes »
+est littéralement l'un des trois axes de la mission d'Olivier chez CortAIx (source : sa fiche
+LinkedIn). Le driver personnel de François est le travail d'Olivier. Ne pas le lui dire ainsi, ce
+serait lui apprendre son métier ; le montrer par le vécu.
+
+**Les preuves, dans l'ordre où elles portent** : déploiement de pratiques multi-entités chez Safran,
+jusqu'à MTU à Brême ; formation des équipes à la DO-178, fournisseurs compris, parce que la rigueur
+devait être tenue au quotidien par ceux qui codaient et non contrôlée en fin de cycle ; l'ISAE-SUPAERO
+repris en 2012 en pleine période de management ; et le cycle complet rejoué en trois semaines sur le
+craft (découvert le 5 août, formation, SOLID, Gang of Four, deux katas, manifeste signé le 17, mesure
+de mutation lancée le soir même de la question qui l'a provoquée).
+
+**La limite à nommer soi-même** : aujourd'hui, seul, le partage en interne n'a plus d'interne. C'est
+exactement ce qui manque, et ça rejoint la phrase du pitch sur la communauté. C'est là que la
+conviction d'Olivier (bloquer une demi-journée par semaine, l'analogie du pompier) reçoit le
+prolongement plus fort : **l'aéronautique a institutionnalisé l'entraînement hors production**, un
+pilote fait des heures de simulateur sur des pannes qu'il ne verra jamais, et c'est réglementaire
+précisément parce que ce temps sauterait sinon à la première tension de planning. Le vrai sujet n'est
+pas d'instaurer le créneau, c'est de le défendre quand le PO débarque : réduction de risque, et si on
+le sacrifie, une dette datée.

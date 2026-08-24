@@ -1560,3 +1560,54 @@ fais du logiciel depuis 1999. Pas en ligne droite. Il y a eu des détours, les a
 Trois temps quand même, et les trois me servent pour ce poste. » Rectifier son propre chiffre à la
 baisse fait gagner du crédit devant Albiez ; laisser découvrir le trou en creusant le CV en fait
 perdre. **Point ouvert : la période exacte des achats.**
+
+## Le brief de dernière minute du 24/08 (Michel et Pierre, avant l'entretien de 15h)
+
+Quatre informations qui déplacent l'entretien, et qui n'étaient dans aucune des deux simulations.
+
+**Olivier Albiez sera seul, Cédric Hartland ne vient pas.** Tombent : les raccords à son blog (l'IA
+multiplicateur, les Conventional Comments, la spirale d'apprentissage) et l'InnerSource. Monte : le
+raccord mutation / MC/DC, qui devient la meilleure carte du dossier puisque Albiez vient du
+Model-Based Testing chez Smartesting. La communauté garde son sens (signataire des manifestes,
+sensible à SoCraTes) ; Matt Pocock beaucoup moins.
+
+**La squad est déjà constituée**, elle grossira avec le temps. Les deux simulations tournaient sur
+l'hypothèse inverse : le bloc recrutement n'est plus la question du jour, il sert plus tard. La vraie
+question devient arriver comme tech lead dans une équipe qui existe, sur du code qu'on ne connaît pas :
+le premier geste n'est pas de recruter, c'est de gagner le droit de dire non sur un diff. Munitions
+déjà au dossier : la branche jetable et les CR de la GADIRS, et le senior qui refuse.
+
+**Les tech leads précédents sont partis à cause de la pression du PO et du contexte dans son ensemble.
+Ils cherchent un profil paratonnerre.** C'est l'information la plus importante, et elle tombe sur la
+munition la plus forte : « la pression s'arrêtait à ma porte » n'est plus une jolie phrase du bloc
+Thales, c'est la réponse au besoin. **Ne jamais prononcer le mot paratonnerre** ni « je serai votre
+bouclier » : c'est leur mot en interne, le reprendre revient à dire au recruteur ce qu'il cherche.
+Réponse préparée si on demande pourquoi il tiendrait là où les autres sont partis : ne pas se vendre
+comme quelqu'un qui encaisse mieux, mais dire que ceux qui encaissent seuls finissent par partir, et
+que le dispositif fait que la pression arrive sur quelque chose de visible (un écart affiché, un
+tampon) et non sur les personnes. Image pour soi seulement : un paratonnerre sans prise de terre brûle
+la maison.
+
+**Il cherche une personne, l'expertise technique est déjà dans ses équipes.** Le pitch ne change pas,
+la façon de le dire change : appuyer sur les gestes humains (le refus de devenir un manager qui ne
+comprend plus son équipe, la pression arrêtée à sa porte, le non devant le patron des programmes, le
+tableau blanc, les dix ingénieurs, la communauté qui manque), survoler la stack et l'hexagonale, qui
+sont des preuves de légitimité et pas le sujet. Risque du jour : sur-jouer la technique et passer pour
+quelqu'un qui vient concurrencer ses experts. Phrase de positionnement si l'occasion vient : « Je ne
+viens pas être le meilleur technicien de la pièce. Vous les avez déjà. Je viens faire en sorte qu'ils
+se relisent, qu'ils se parlent, et que ça tienne quand le calendrier serre. »
+
+**Il est friand de pair et de mob, et les met en place selon le besoin.** Le « selon le besoin » est
+le signal : il n'est pas zélote, il veut le critère. Vécu à servir : le pair reviewing des exigences
+sur la GADIRS, et l'expérience collective d'ArianeGroup avec sa limite nommée par soi-même (le clavier
+ne tournait pas). Vocabulaire : dans un mob il n'y a pas de relecteur, il y a un navigateur et un
+clavier qui tourne ; les trois piliers sont ceux de Woody Zuill.
+
+**Les drivers d'apprentissage de François, avec ses mots** (dit le 24/08) : l'apprentissage permanent,
+découvrir de nouvelles pratiques, les mettre en place, et partager ses retours en interne. Le troisième
+temps est celui que la plupart des candidats n'ont pas, et « standardiser les pratiques de
+développement entre équipes » est littéralement l'un des trois axes de la mission d'Olivier : son
+driver personnel est le travail d'Olivier, à montrer par le vécu et surtout pas à énoncer ainsi.
+Preuves : pratiques déployées en multi-entités chez Safran jusqu'à MTU Brême, formation des équipes et
+des fournisseurs à la DO-178, ISAE-SUPAERO repris en 2012, et le cycle complet rejoué en trois semaines
+sur le craft. Limite à nommer soi-même : seul aujourd'hui, le partage en interne n'a plus d'interne.

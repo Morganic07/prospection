@@ -1,5 +1,15 @@
 # Devoteam AI Apps — Historique
 
+## 2026-08-24 14:45 — Brief de dernière minute avant l'entretien : quatre informations qui déplacent tout
+Point de François avec Michel Kettenhoven et Pierre Beauval juste avant l'entretien de 15h.
+- **Olivier Albiez sera seul**, Cédric Hartland ne vient pas. Les raccords à son blog et l'InnerSource tombent ; le raccord mutation / MC/DC monte au premier rang (Albiez vient du Model-Based Testing chez Smartesting).
+- **La squad est déjà constituée** et grossira avec le temps. Le bloc recrutement des deux simulations n'est plus la question du jour ; la vraie question est d'arriver comme tech lead dans une équipe existante.
+- **Les tech leads précédents sont partis à cause de la pression du PO et du contexte.** Ils cherchent un profil paratonnerre. « La pression s'arrêtait à ma porte » devient la réponse au besoin. Ne jamais prononcer le mot paratonnerre.
+- **Il cherche une personne, l'expertise technique est déjà dans ses équipes.** Appuyer sur les gestes humains, survoler la stack.
+- Plus deux précisions : il est friand de pair et de mob, mis en place selon le besoin (il veut le critère, pas le zèle) ; et les drivers d'apprentissage de François, avec ses mots, recoupent littéralement un des trois axes de la mission d'Olivier (standardiser les pratiques entre équipes).
+Détail complet dans `recits-entretien-cortaix.md` et dans le pitch (`pitch-ouverture-20260824.md`, artifact https://claude.ai/code/artifact/a2662115-294e-4a47-96d3-737527a1d0fe).
+
+
 ## 2026-08-24 12:30 — Pitch d'ouverture écrit, réécrit en style parlé, publié en artifact
 Fichier `pitch-ouverture-20260824.md`, artifact https://claude.ai/code/artifact/a2662115-294e-4a47-96d3-737527a1d0fe. Première version orientée craft écartée par François : il voulait une présentation de parcours couvrant le dossier de compétences du 17/08, avec pour chaque étape ce qu'elle sert dans la mission. Version finale en trois temps (Thales 1999-2007, Safran et ArianeGroup 2007-2023, indépendant depuis 2024), 2 min 30, phrases courtes, style parlé.
 - **Matière nouvelle sortie en chemin**, consignée dans `recits-entretien-cortaix.md` : conditions de développement du MMR côté produit (NATS et Airbus au quotidien, tableaux blancs, colocalisation Airbus négociée puis refusée devant le patron des programmes SA), CTO à temps partagé sur briques open source et son raccord InnerSource, Matt Pocock lu mais skills non testés, raccord mutation / MC/DC trouvé par François, déroulé complet d'une story de refactoring.
