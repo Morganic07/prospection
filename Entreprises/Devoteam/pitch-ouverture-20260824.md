@@ -5,10 +5,18 @@
 > un tech lead software qui accompagne une squad (conception, stratégie de test, tenue sous pression,
 > montée en compétences). Version du 23/08 au soir, remplace le pitch « craft » du même jour.
 
-## 1. Le pitch, à dire tel quel (version parlée, environ 2 min 30)
+## 1. Le pitch, à dire tel quel (version parlée, environ 2 min 45)
 
-> Je fais du logiciel depuis 1999. Pas en ligne droite. Il y a eu des détours, les achats, du
-> management IT. Trois temps quand même, et les trois me servent pour ce poste.
+> **Ce qui me fait avancer, c'est d'en apprendre plus sur moi.** Et ça passe par les autres. Je me mets
+> en situation difficile, au bord de la falaise, parce que c'est là que je vois ce que je vaux. Et plus
+> je me connais, mieux je lis les gens avec qui je travaille.
+>
+> Un exemple de ce week-end. J'ai lancé une mesure de mutation sur mon propre code. Elle a attrapé mes
+> tests trop lâches, deux fois dans la même soirée. J'ai appris que je me relisais moins bien que je le
+> croyais.
+>
+> **Mon parcours, c'est trois fois cette histoire-là.** Je fais du logiciel depuis 1999, pas en ligne
+> droite : il y a eu des détours, les achats, du management IT.
 >
 > **Je commence chez Thales, en 99.** Huit ans de C embarqué critique. Le MMR, un récepteur d'aide à
 > l'atterrissage. DO-178B, niveau DAL A, le plus critique. J'ai défendu le dossier de certification
@@ -60,6 +68,13 @@ temps depuis 2024. **Point ouvert** : la période exacte des achats, à faire di
 **Chute alternative pour ce bloc**, si on veut finir plus haut : « La confiance, je ne la donne pas.
 Je la mesure. » Elle est plus forte, mais elle recouvre la réponse préparée à « ce code est-il du clean
 code ? ». Ne pas la dire deux fois : soit ici, soit là.
+
+**L'ouverture est un pari, tenu par une règle** (choix de François le 24/08) : ouvrir sur qui il est
+plutôt que sur son CV, parce qu'ils cherchent une personne. Trois phrases d'introspection au maximum,
+puis le fait concret. Albiez est ex-Smartesting, très concret ; passé vingt secondes sans preuve, il
+creuse dans le vide et ça bascule côté développement personnel. Ne pas filer l'image de la falaise : la
+poser et passer. Le pivot « mon parcours, c'est trois fois cette histoire-là » transforme le CV en
+démonstration au lieu d'une liste.
 
 **Règles de diction** (demandées par François le 24/08) : phrases courtes, une idée par phrase. Les
 points valent des respirations : les tenir, ne pas enchaîner. Ce qui a été coupé de la version longue
@@ -311,7 +326,14 @@ séance rend une demi-journée, pas une semaine.
 partager ses retours en interne. **Et les rapports interpersonnels : ce qui le fait avancer, ce sont
 les gens avec qui il travaille.**
 
-Ce dernier driver est le plus important le 24/08, vu ce qu'ils cherchent (une personne, pas un expert
+**Et le driver de fond, celui qui tient les autres (dit le 24/08)** : en apprendre plus sur lui-même.
+Devant un coach c'est la meilleure chose à dire, à une condition : l'ancrer sur ce qu'il a appris,
+sinon ça sonne développement personnel. Le cas prêt, et il est du week-end : « le rejeu de mutation a
+attrapé mes propres tests trop lâches, deux fois dans la même soirée. J'ai appris que je me relisais
+moins bien que je le croyais. » Quelqu'un qui apprend sur lui-même est quelqu'un de coachable, et
+c'est le métier d'Olivier.
+
+Le driver des rapports interpersonnels est le plus important le 24/08, vu ce qu'ils cherchent (une personne, pas un expert
 de plus). Il ne se déclare pas, il se prouve : le tableau blanc où l'écart était visible par tous, le
 non dit devant le patron des programmes pour que l'équipe ne le prenne pas, le senior pris à part
 l'après-midi et pas devant les autres, le pair reviewing où quelqu'un corrige en séance sous le regard
