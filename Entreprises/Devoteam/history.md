@@ -30,6 +30,9 @@ Pierre Beauval **était présent dans l'entretien** (le brief de 14h45 annonçai
 - Les trois axes annoncés (stratégie d'apprentissage, écosystèmes pressurisants, stratégies de test) ont-ils été abordés, et avec quel verdict sur chacun ?
 - Olivier a-t-il ouvert quelque chose sur un rôle « à la Olivier », chez Thales ou ailleurs ?
 
+### Piste ouverte le même jour : Thales Élancourt
+Pierre Beauval a évoqué un sujet chez **Thales Élancourt**. Rien de plus à ce stade, ni nature du besoin, ni échéance. À creuser avec lui, d'autant qu'il sort de l'entretien avec la même information que François sur ce qui ne colle pas et sur ce qui passe.
+
 ## 2026-08-24 15:00 — Stratégie de test du framework agentique, et quatre idiomes JavaScript
 Deux demandes de François juste avant et pendant l'entretien.
 - **Stratégie de test** (axe 3), formulée en cinq temps : les risques avant le code, la traçabilité exigence-test-code plutôt qu'un score, deux régimes selon que le composant est déterministe ou probabiliste, le tri des survivants de mutation sur le diff comme critère de sortie, et la boucle fermée nommée avant qu'on la trouve (l'agent teste ce qu'il a codé ; ce qui l'ouvre, c'est l'exigence écrite par l'humain au cadrage). Détail dans `recits-entretien-cortaix.md`.
