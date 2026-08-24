@@ -1503,3 +1503,60 @@ cadrage écrit par François (la boucle s'ouvre là), les cas qui ont explosé s
 documentés dans `projets/stream-interview/knowledge.md` (ponctuation absente, jargon déformé,
 fragmentation venue de son propre commit), et celui qui aurait dû les écrire, c'est lui, au cadrage :
 c'est exactement ce que le module de risques fait maintenant avant le code.
+
+## Matière nouvelle donnée par François les 23 et 24/08, en préparant le pitch d'ouverture
+
+Le pitch lui-même vit dans `pitch-ouverture-20260824.md` (et en artifact :
+https://claude.ai/code/artifact/a2662115-294e-4a47-96d3-737527a1d0fe). Ce qu'il a fait remonter de
+nouveau, et qui n'était nulle part avant :
+
+**Les conditions de développement du MMR côté produit (2005-2007), ses premières armes en management.**
+La renormalisation sol-bord était déjà au dossier ; ce qui manquait, c'est le reste. Pression
+quotidienne de **NATS** (National Air Traffic Services, le contrôle aérien britannique) et d'**Airbus**,
+François **garant du coût et du calendrier**. L'acte de management quotidien était la **méthode des
+tableaux blancs** : le reste à faire ne s'estimait pas correctement, donc estimation le matin, réalisé
+en fin de journée, l'écart visible par tous. C'est le germe de sa chaîne critique d'aujourd'hui (la
+pression va sur un écart affiché, pas sur les personnes). Et **Airbus a demandé la colocalisation de
+ses équipes** sur ses chaînes de montage et près de son bureau d'études : **négociée, puis refusée
+devant le patron des programmes SA** (Systèmes Aéroportés). Sa formule : « c'est dans le bureau des
+managers que je défendais l'équipe, pas devant elle ». C'est la meilleure munition de l'axe 2, et elle
+a la structure qu'Albiez attend (option écartée, critère, prix).
+
+**CTO à temps partagé, offre construite sur des briques open source** (CRM, BI, outils de réservation
+par IA, adaptés et configurés pour des entreprises). Le client achète l'assemblage et la maîtrise, pas
+du code propriétaire. Raccord possible avec « Discovering InnerSource » de Hartland (15/12/2025),
+**mais à ne pas surjouer** : c'est de l'assemblage de composants, pas des pratiques open source entre
+équipes internes. Dit par François : « je ne suis pas encore arrivé au point de pouvoir former des
+équipes sur du code partagé ». Ne JAMAIS dire « j'ai fait de l'InnerSource » devant l'auteur de
+l'article.
+
+**Publications lues : Matt Pocock** (pas Tom). Dépôt `mattpocock/skills`, le pack le plus installé pour
+Claude Code, plus Sand Castle et l'atelier « AI Coding for Real Engineers » (avril 2026). **François a
+lu ses posts, il n'a pas testé ses skills** : dire « je lis ce qu'il publie », jamais « j'utilise ses
+skills ».
+
+**Le raccord mutation / MC/DC, trouvé par François lui-même le 24/08.** Formulation courte retenue :
+« Même origine, le test par fautes : une condition bloquée à vrai, c'est déjà un mutant. La différence :
+le MC/DC vérifie que les tests exercent la logique, la mutation vérifie qu'ils s'en aperçoivent. Un
+mutant ne meurt que si un test échoue pour de vrai. » C'est la couverture comme révélateur, pas comme
+objectif, retrouvée hors certification.
+
+**Le déroulé d'une story de refactoring sur son propre code** (dicté le 23/08 au soir) : branche
+dédiée, test rouge d'abord, correctif minimal (un comportement douteux est documenté comme constat,
+jamais corrigé en douce), suite complète plus pyflakes, rejeu de mutation incrémental sur les seules
+lignes du diff avec tri des survivants comme critère de sortie, rapport de story, MR et fusion
+fast-forward après CI verte, consignation datée. À l'oral, dire « journal du projet », jamais
+« cerveau ».
+
+**L'ordre du bloc agents a été corrigé par François le 24/08**, sa remarque : le chiffre de mutation
+arrivait sans cause, l'histoire était décousue. L'ordre juste est le framework, puis la question
+(« est-ce que je fais confiance au code produit, et aux tests produits ? Non. Pas du tout. »), puis la
+limite (« je ne vais pas relire tout le code ni tous les tests »), puis la parade (le score de mutation
+dans le workflow), et le chiffre en dernier, comme preuve.
+
+**« Vingt-cinq ans de logiciel » est faux et ne doit pas ouvrir** (corrigé par François le 24/08) : le
+parcours n'est pas continu, il y a eu les achats et du management IT pur. L'ouverture retenue : « Je
+fais du logiciel depuis 1999. Pas en ligne droite. Il y a eu des détours, les achats, du management IT.
+Trois temps quand même, et les trois me servent pour ce poste. » Rectifier son propre chiffre à la
+baisse fait gagner du crédit devant Albiez ; laisser découvrir le trou en creusant le CV en fait
+perdre. **Point ouvert : la période exacte des achats.**

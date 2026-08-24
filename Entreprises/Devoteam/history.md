@@ -1,5 +1,13 @@
 # Devoteam AI Apps — Historique
 
+## 2026-08-24 12:30 — Pitch d'ouverture écrit, réécrit en style parlé, publié en artifact
+Fichier `pitch-ouverture-20260824.md`, artifact https://claude.ai/code/artifact/a2662115-294e-4a47-96d3-737527a1d0fe. Première version orientée craft écartée par François : il voulait une présentation de parcours couvrant le dossier de compétences du 17/08, avec pour chaque étape ce qu'elle sert dans la mission. Version finale en trois temps (Thales 1999-2007, Safran et ArianeGroup 2007-2023, indépendant depuis 2024), 2 min 30, phrases courtes, style parlé.
+- **Matière nouvelle sortie en chemin**, consignée dans `recits-entretien-cortaix.md` : conditions de développement du MMR côté produit (NATS et Airbus au quotidien, tableaux blancs, colocalisation Airbus négociée puis refusée devant le patron des programmes SA), CTO à temps partagé sur briques open source et son raccord InnerSource, Matt Pocock lu mais skills non testés, raccord mutation / MC/DC trouvé par François, déroulé complet d'une story de refactoring.
+- **Deux corrections de sa main** : le bloc agents était décousu, le chiffre de mutation arrivant sans cause (ordre juste : framework, question de confiance, limite, parade, chiffre) ; et « vingt-cinq ans de logiciel » est faux, le parcours n'étant pas continu (achats, management IT pur).
+- **Point ouvert** : la période exacte des achats.
+- Entretien à 15h, point de préparation avec Michel Kettenhoven et Pierre Beauval juste avant.
+
+
 ## 2026-08-07 12:10 — Réponse d'Aurore : 4 missions sur la table, dispo demandée pour lundi 15h (mission 2)
 Réponse d'Aurore (cc Yuna, Maxence) au retour de François du matin même (11h59) sur la fiche THALES CortAIx. Message resté non lu jusqu'au scan du 08/08 (routine quotidienne) : action à ne pas manquer avant lundi.
 - **Mission 1, THALES CortAIx** : Aurore transmet les éléments de François à Thales, envisage de monter le rendez-vous la semaine prochaine (semaine du 10/08). Elle demande si François a des contraintes de planning.
