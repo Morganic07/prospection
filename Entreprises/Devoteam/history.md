@@ -30,6 +30,13 @@ Pierre Beauval **était présent dans l'entretien** (le brief de 14h45 annonçai
 - Les trois axes annoncés (stratégie d'apprentissage, écosystèmes pressurisants, stratégies de test) ont-ils été abordés, et avec quel verdict sur chacun ?
 - Olivier a-t-il ouvert quelque chose sur un rôle « à la Olivier », chez Thales ou ailleurs ?
 
+### Mail de retour envoyé le soir même
+Envoyé à **Aurore Bourçois**, avec **Pierre Beauval et Michel Kettenhoven en copie**. Yuna Bellec et Maxence Mamy volontairement **retirés** de la copie, décision de François : un retour de qualification qui ne se conclut pas n'appelle pas l'arbitrage de la RH ni du DG de l'entité, et le leur envoyer non sollicité mettrait un projecteur inutile sur un non-événement un mois après son arrivée en CDI. Si Aurore juge utile de les informer, c'est son rôle.
+
+Le mail dit trois choses et s'arrête là : le contact est bien passé mais Olivier cherche quelqu'un pour coder (squad de deux ou trois, le lead code lui-même et il est évalué là-dessus) ; le management et la tenue sous pression, eux, ont été positifs ; Olivier situe François sur un rôle proche du sien. Il se termine par « je laisse Pierre compléter ou corriger au besoin », Pierre ayant assisté à l'entretien.
+
+**Ce qui a été délibérément laissé hors du mail : l'absence d'assistance IA chez Olivier.** Arbitrage de François, et il est juste : Yuna et Maxence l'ont recruté comme architecte IA, et une phrase où son atout principal devient un handicap n'a rien à faire dans un mail collectif. La raison donnée (l'effectif de la squad) est vraie et se suffit.
+
 ### Piste ouverte le même jour : Thales Élancourt
 Pierre Beauval a évoqué un sujet chez **Thales Élancourt**. Rien de plus à ce stade, ni nature du besoin, ni échéance. À creuser avec lui, d'autant qu'il sort de l'entretien avec la même information que François sur ce qui ne colle pas et sur ce qui passe.
 
