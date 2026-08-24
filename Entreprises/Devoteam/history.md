@@ -1,5 +1,38 @@
 # Devoteam AI Apps — Historique
 
+## 2026-08-24 (après-midi) — ENTRETIEN OLIVIER ALBIEZ (Thales CortAIx) : issue négative, actée en clair par les deux parties
+
+**Résultat : François s'est retiré pendant l'entretien.** Il a dit à Olivier qu'il serait « un développeur moyen » chez eux et que ce n'est pas ce qu'Olivier cherche. Olivier avait ouvert la porte lui-même. Aucune ambiguïté ne subsiste, il n'y a rien à relancer sur ce poste.
+
+### Ce qu'Olivier a dit, et qui contredit le brief interne
+- **Le poste est un développeur tech lead, jugé sur la qualité du code qu'il produit.** Les squads font deux ou trois développeurs : le lead est le troisième, il délivre au clavier. Question posée telle quelle : « est-ce que tu codes avec eux ? est-ce que tu sais faire, est-ce que tu sais produire ? »
+- **Olivier a écarté de lui-même le rôle d'accompagnement** : François a proposé « aller dans les équipes et les faire réfléchir », Olivier a répondu que ce n'est pas ça.
+- **La phrase qui tranche, mot pour mot ou presque** : « pour chercher quelqu'un pour me remplacer, tu serais parfait ; mais pour développer du code, il faut un développeur. »
+- **🔴 Le code est écrit entièrement à la main : aucune assistance IA, aucune génération.** Il cherche des acquis craftsmanship déjà installés, pas quelqu'un qui apprend.
+
+### 🔴 Le brief Devoteam était faux, et c'est le fait le plus coûteux de la journée
+Michel Kettenhoven avait décrit le 11/08 « accompagner l'équipe sur la méthodologie et la conception, PAS un développeur de plus », et Pierre Beauval a validé ce cadrage le 17/08. Le dossier de compétences a été refait sur cette lecture. **Olivier dit l'inverse, sur son propre besoin.** Deux hypothèses, non tranchées :
+- Michel et Pierre ont surinterprété (le lead d'Olivier porte la méthodologie EN PLUS de coder, pas À LA PLACE).
+- Le besoin a bougé entre le 11/08 et le 24/08.
+
+**Le brief de dernière minute, à 14h45 le jour même, allait encore dans le même sens** : « il cherche une personne, l'expertise technique est déjà dans ses équipes ». Olivier a dit exactement l'inverse une heure plus tard. Ce n'est donc pas une lecture qui s'est périmée en treize jours sans que personne ne s'en aperçoive : elle tenait encore soixante minutes avant l'entretien, dans la bouche de Michel et de Pierre.
+
+Dans les deux cas, la conséquence est la même : **Devoteam a positionné un candidat sur une lecture du besoin que le client ne partage pas.** À remonter à Michel et Pierre, et à Aurore, sans mise en cause. L'intérêt n'est pas de solder ce dossier, c'est que la prochaine qualification ne reparte pas du même malentendu.
+
+### Ce qui a réellement disqualifié François, et pourquoi c'est un bon résultat
+L'avantage de François est la vitesse tirée de l'assistance IA. Dans une équipe qui code à la main, cet avantage vaut zéro, et il ne reste que son code manuel, qui date. Le calcul est arithmétique, ce n'est pas une question de confiance en soi. **Se retirer coûte un poste que François ne voulait pas** (il ne veut plus être jugé sur la qualité du code qu'il produit à la main) et préserve la crédibilité pour la suite.
+
+### Ce qu'il faut garder de positif
+**Olivier lit François comme « celui qui remplacerait Olivier », pas comme « celui qui produit du code ».** Venant d'un coach craft professionnel qui n'avait aucune raison de flatter, c'est une donnée de positionnement, pas une politesse. Elle confirme la leçon WERIN : le récit à servir est celui du rôle, et le rôle de François n'est pas producteur de code.
+
+### 🔴 Pierre Beauval était dans l'entretien, contrairement au brief de 14h45
+Présents : **Olivier Albiez et Pierre Beauval**, personne d'autre (Cédric Hartland ne venait pas, ce point du brief était juste ; en revanche le brief annonçait « Olivier sera seul »). Conséquence directe sur le point précédent : **Pierre a entendu Olivier décrire son besoin, et donc contredire le cadrage que Pierre avait lui-même validé le 17/08.** Il n'y a rien à lui apprendre, il était là. Ce qui reste utile est de vérifier avec lui, à froid, laquelle des deux hypothèses est la bonne (surinterprétation du brief de Michel, ou besoin qui a bougé), parce que c'est ce qui détermine si la prochaine qualification Devoteam repart sur des bases saines.
+
+### À compléter (dit par François de vive voix, à préciser à froid)
+- Heure exacte et durée.
+- Les trois axes annoncés (stratégie d'apprentissage, écosystèmes pressurisants, stratégies de test) ont-ils été abordés, et avec quel verdict ?
+- Réponse d'Olivier après le retrait : a-t-il confirmé qu'un rôle « à la Olivier » existe ou existera, et a-t-il donné des pistes ailleurs ?
+
 ## 2026-08-24 15:00 — Stratégie de test du framework agentique, et quatre idiomes JavaScript
 Deux demandes de François juste avant et pendant l'entretien.
 - **Stratégie de test** (axe 3), formulée en cinq temps : les risques avant le code, la traçabilité exigence-test-code plutôt qu'un score, deux régimes selon que le composant est déterministe ou probabiliste, le tri des survivants de mutation sur le diff comme critère de sortie, et la boucle fermée nommée avant qu'on la trouve (l'agent teste ce qu'il a codé ; ce qui l'ouvre, c'est l'exigence écrite par l'humain au cadrage). Détail dans `recits-entretien-cortaix.md`.
