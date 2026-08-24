@@ -308,8 +308,15 @@ séance rend une demi-journée, pas une semaine.
 ## 15. Les drivers d'apprentissage de François, avec ses mots (24/08)
 
 **Dit par lui** : l'apprentissage permanent. Découvrir de nouvelles pratiques, les mettre en place, et
-partager ses retours en interne. Trois temps, et le troisième est celui que la plupart des candidats
-n'ont pas.
+partager ses retours en interne. **Et les rapports interpersonnels : ce qui le fait avancer, ce sont
+les gens avec qui il travaille.**
+
+Ce dernier driver est le plus important le 24/08, vu ce qu'ils cherchent (une personne, pas un expert
+de plus). Il ne se déclare pas, il se prouve : le tableau blanc où l'écart était visible par tous, le
+non dit devant le patron des programmes pour que l'équipe ne le prenne pas, le senior pris à part
+l'après-midi et pas devant les autres, le pair reviewing où quelqu'un corrige en séance sous le regard
+d'un autre. **Le dire avec un de ces gestes derrière, jamais seul** : « les rapports interpersonnels me
+font avancer » tout court sonne comme une ligne de CV.
 
 **Le raccord le plus fort du dossier** : « standardiser les pratiques de développement entre équipes »
 est littéralement l'un des trois axes de la mission d'Olivier chez CortAIx (source : sa fiche
