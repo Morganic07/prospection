@@ -1,37 +1,34 @@
 # Devoteam AI Apps — Historique
 
-## 2026-08-24 (après-midi) — ENTRETIEN OLIVIER ALBIEZ (Thales CortAIx) : issue négative, actée en clair par les deux parties
+## 2026-08-24 (après-midi) — ENTRETIEN OLIVIER ALBIEZ (Thales CortAIx) : Olivier ferme la porte, avec ménagement, sur un critère qui n'était pas au dossier
 
-**Résultat : François s'est retiré pendant l'entretien.** Il a dit à Olivier qu'il serait « un développeur moyen » chez eux et que ce n'est pas ce qu'Olivier cherche. Olivier avait ouvert la porte lui-même. Aucune ambiguïté ne subsiste, il n'y a rien à relancer sur ce poste.
+**Ce n'est pas un retrait de François.** C'est Olivier qui a conclu, et il l'a fait en offrant une sortie honorable : François a plutôt le profil d'un rôle comme le sien, la balance du poste penche d'abord vers le développement, le titulaire est évalué là-dessus, et **il préfère ne pas faire passer François « à la lessiveuse » pour l'amener au niveau d'un codeur senior.** François a confirmé la lecture en disant qu'il serait un développeur moyen dans ces conditions et que ce n'est pas ce qu'Olivier cherche. Accord des deux côtés, sans malaise.
 
-### Ce qu'Olivier a dit, et qui contredit le brief interne
-- **Le poste est un développeur tech lead, jugé sur la qualité du code qu'il produit.** Les squads font deux ou trois développeurs : le lead est le troisième, il délivre au clavier. Question posée telle quelle : « est-ce que tu codes avec eux ? est-ce que tu sais faire, est-ce que tu sais produire ? »
-- **Olivier a écarté de lui-même le rôle d'accompagnement** : François a proposé « aller dans les équipes et les faire réfléchir », Olivier a répondu que ce n'est pas ça.
-- **La phrase qui tranche, mot pour mot ou presque** : « pour chercher quelqu'un pour me remplacer, tu serais parfait ; mais pour développer du code, il faut un développeur. »
-- **🔴 Le code est écrit entièrement à la main : aucune assistance IA, aucune génération.** Il cherche des acquis craftsmanship déjà installés, pas quelqu'un qui apprend.
+### 🔴 La donnée qui manquait : la squad fait deux ou trois développeurs
+C'est ce chiffre qui explique tout le reste, et **personne ne l'avait avant l'entretien**. Dans une équipe de deux ou trois, le lead est le troisième clavier : le poste bascule mécaniquement du côté du développement, quel que soit le discours sur la méthodologie. Question posée telle quelle par Olivier : « est-ce que tu codes avec eux ? est-ce que tu sais faire, est-ce que tu sais produire ? »
 
-### 🔴 Le brief Devoteam était faux, et c'est le fait le plus coûteux de la journée
-Michel Kettenhoven avait décrit le 11/08 « accompagner l'équipe sur la méthodologie et la conception, PAS un développeur de plus », et Pierre Beauval a validé ce cadrage le 17/08. Le dossier de compétences a été refait sur cette lecture. **Olivier dit l'inverse, sur son propre besoin.** Deux hypothèses, non tranchées :
-- Michel et Pierre ont surinterprété (le lead d'Olivier porte la méthodologie EN PLUS de coder, pas À LA PLACE).
-- Le besoin a bougé entre le 11/08 et le 24/08.
+Deux conséquences en cascade, dites par Olivier :
+- **La balance du poste est d'abord dev, et l'évaluation porte sur le code produit.**
+- **Le code est écrit entièrement à la main, sans assistance ni génération IA**, avec des acquis craftsmanship déjà installés. C'est ce qui rend l'écart infranchissable à court terme : l'avantage de François est la vitesse tirée de l'IA, et il vaut zéro dans cette équipe.
 
-**Le brief de dernière minute, à 14h45 le jour même, allait encore dans le même sens** : « il cherche une personne, l'expertise technique est déjà dans ses équipes ». Olivier a dit exactement l'inverse une heure plus tard. Ce n'est donc pas une lecture qui s'est périmée en treize jours sans que personne ne s'en aperçoive : elle tenait encore soixante minutes avant l'entretien, dans la bouche de Michel et de Pierre.
+### ✅ Ce qui est passé, et qu'il ne faut pas perdre
+**Le management en environnement Thales était OK.** Ce n'est pas ce qui a bloqué. Venant d'un coach software craftsmanship qui travaille chez Thales depuis 2018, et sur un poste dont les précédents titulaires sont partis à cause de la pression, c'est une validation qui a de la valeur et qui se réutilise ailleurs.
 
-Dans les deux cas, la conséquence est la même : **Devoteam a positionné un candidat sur une lecture du besoin que le client ne partage pas.** À remonter à Michel et Pierre, et à Aurore, sans mise en cause. L'intérêt n'est pas de solder ce dossier, c'est que la prochaine qualification ne reparte pas du même malentendu.
+**Olivier situe François sur un rôle comme le sien**, coach et lead technique, pas producteur de code. Il n'avait aucune raison de flatter au moment où il fermait la porte.
 
-### Ce qui a réellement disqualifié François, et pourquoi c'est un bon résultat
-L'avantage de François est la vitesse tirée de l'assistance IA. Dans une équipe qui code à la main, cet avantage vaut zéro, et il ne reste que son code manuel, qui date. Le calcul est arithmétique, ce n'est pas une question de confiance en soi. **Se retirer coûte un poste que François ne voulait pas** (il ne veut plus être jugé sur la qualité du code qu'il produit à la main) et préserve la crédibilité pour la suite.
+### 🔴 Ce que le dossier Devoteam n'avait pas, et qui aurait tout changé
+Michel Kettenhoven (11/08) puis Pierre Beauval (17/08) ont cadré le poste comme « accompagner la squad sur la méthodologie et la conception, pas un développeur de plus », et le brief de dernière minute, à 14h45 le jour même, disait encore « il cherche une personne, l'expertise technique est déjà dans ses équipes ». Le dossier de compétences a été refait sur cette lecture.
 
-### Ce qu'il faut garder de positif
-**Olivier lit François comme « celui qui remplacerait Olivier », pas comme « celui qui produit du code ».** Venant d'un coach craft professionnel qui n'avait aucune raison de flatter, c'est une donnée de positionnement, pas une politesse. Elle confirme la leçon WERIN : le récit à servir est celui du rôle, et le rôle de François n'est pas producteur de code.
+Ce cadrage n'était pas faux sur le fond : Olivier cherche bien un relais et un paratonnerre. **Il était incomplet sur le seul point qui décidait, la taille de la squad.** Deux ou trois développeurs, c'est ce qui transforme « accompagner » en « produire avec eux ». Personne ne l'avait posé sur la table, ni Michel, ni Pierre, ni François.
 
-### 🔴 Pierre Beauval était dans l'entretien, contrairement au brief de 14h45
-Présents : **Olivier Albiez et Pierre Beauval**, personne d'autre (Cédric Hartland ne venait pas, ce point du brief était juste ; en revanche le brief annonçait « Olivier sera seul »). Conséquence directe sur le point précédent : **Pierre a entendu Olivier décrire son besoin, et donc contredire le cadrage que Pierre avait lui-même validé le 17/08.** Il n'y a rien à lui apprendre, il était là. Ce qui reste utile est de vérifier avec lui, à froid, laquelle des deux hypothèses est la bonne (surinterprétation du brief de Michel, ou besoin qui a bougé), parce que c'est ce qui détermine si la prochaine qualification Devoteam repart sur des bases saines.
+**C'est l'apport réutilisable de la journée** : pour la prochaine qualification, demander l'effectif de l'équipe avant de raisonner sur le rôle. Le titre du poste ne dit rien, l'effectif dit tout.
+
+Pierre Beauval **était présent dans l'entretien** (le brief de 14h45 annonçait « Olivier sera seul » ; Cédric Hartland, lui, ne venait effectivement pas). Il a donc entendu la même chose que François, en direct. Il n'y a rien à lui apprendre, seulement à en tirer la conclusion avec lui.
 
 ### À compléter (dit par François de vive voix, à préciser à froid)
 - Heure exacte et durée.
-- Les trois axes annoncés (stratégie d'apprentissage, écosystèmes pressurisants, stratégies de test) ont-ils été abordés, et avec quel verdict ?
-- Réponse d'Olivier après le retrait : a-t-il confirmé qu'un rôle « à la Olivier » existe ou existera, et a-t-il donné des pistes ailleurs ?
+- Les trois axes annoncés (stratégie d'apprentissage, écosystèmes pressurisants, stratégies de test) ont-ils été abordés, et avec quel verdict sur chacun ?
+- Olivier a-t-il ouvert quelque chose sur un rôle « à la Olivier », chez Thales ou ailleurs ?
 
 ## 2026-08-24 15:00 — Stratégie de test du framework agentique, et quatre idiomes JavaScript
 Deux demandes de François juste avant et pendant l'entretien.
