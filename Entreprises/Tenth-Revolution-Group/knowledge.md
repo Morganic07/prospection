@@ -35,7 +35,7 @@ Angle de positionnement : quasi identique à la mission Geopost (adoption outils
 
 ## Opportunité du 2026-08-31 : « Coach IA » à Suresnes
 
-Reprise de contact de Pierre Marchioni par message vocal, un mois après la fin de piste du 29/07. Il avait laissé la porte ouverte pour un client final hors chaîne de sous-traitance, il la rouvre.
+Reprise de contact de Pierre Marchioni **par téléphone**, un mois après la fin de piste du 29/07. Aucune trace écrite de cet échange. Il avait laissé la porte ouverte pour un client final hors chaîne de sous-traitance, il la rouvre.
 
 - **Informations disponibles : très peu.** Il annonce lui-même « quelques mots, quelques phrases » et attend d'en savoir plus du client.
 - **Lieu :** Suresnes (92). Il le situe spontanément par rapport à Saint-Germain-en-Laye, donc la contrainte géographique de François est connue de lui.

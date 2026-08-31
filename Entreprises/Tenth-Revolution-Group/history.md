@@ -18,7 +18,7 @@ Format : `YYYY-MM-DD HH:MM — [événement]`
 - Aucune action : pas de contre-proposition à faire par écrit (règle : pas de négociation frontale par mail).
 
 ## 2026-08-31 15:45 - REPRISE DE CONTACT : nouvelle mission "Coach IA" a Suresnes (92)
-Message vocal de Pierre Marchioni a Francois, un mois apres la fin de piste du 29/07. Il tient parole sur le "au plaisir d'echanger a nouveau pour un client final".
+**Appel telephonique** de Pierre Marchioni a Francois, un mois apres la fin de piste du 29/07. Aucune trace ecrite : ni mail, ni WhatsApp, ni message LinkedIn, donc aucune automatisation de veille ne l'aurait vu. Deuxieme opportunite d'affilee arrivee par telephone apres l'appel d'Astek du 25/08. Il tient parole sur le "au plaisir d'echanger a nouveau pour un client final".
 
 **Ce qu'il dit, mot pour mot ou presque :**
 - Il a **peu d'informations a date** : "quelques mots, quelques phrases", il attend d'en savoir plus du client.
