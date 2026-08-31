@@ -16,3 +16,31 @@ Format : `YYYY-MM-DD HH:MM — [événement]`
 - Mail de Pierre Marchioni (9h12, en réponse au point d'étape de François du 27/07) : la double sous-traitance plombe le montage, son TJM de vente à Capgemini est de 750 € max, « donc ce ne sera pas pertinent pour toi » (François visait 850 €/j facturés).
 - Ton cordial, porte ouverte : « au plaisir d'échanger à nouveau pour un client final ». Garder le contact pour des missions en direct, hors chaîne de sous-traitance.
 - Aucune action : pas de contre-proposition à faire par écrit (règle : pas de négociation frontale par mail).
+
+## 2026-08-31 15:45 - REPRISE DE CONTACT : nouvelle mission "Coach IA" a Suresnes (92)
+Message vocal de Pierre Marchioni a Francois, un mois apres la fin de piste du 29/07. Il tient parole sur le "au plaisir d'echanger a nouveau pour un client final".
+
+**Ce qu'il dit, mot pour mot ou presque :**
+- Il a **peu d'informations a date** : "quelques mots, quelques phrases", il attend d'en savoir plus du client.
+- Le besoin est ouvert "en second, histoire d'accelerer les sujets chez le client". Formulation ambigue, a clarifier : deuxieme profil sur une mission deja demarree, ou deuxieme cabinet sollicite.
+- Lieu : **Suresnes (92)**, qu'il situe lui-meme par rapport a Saint-Germain-en-Laye, donc il a en tete la contrainte geographique de Francois.
+- Objet du mail client : **"Coach IA"**.
+- Phrase du client citee telle quelle : *"le profil ideal sera un ancien data scientist devenu software engineer ou tech lead, maitrisant egalement les assistants a un niveau avance, avec un background scientifique"*.
+- Ses deux questions : Francois est-il **toujours disponible**, et se sentirait-il **a l'aise de presenter son CV** sur ce type de mission.
+
+**Analyse du fit (Dedenne, 31/08).** Trois criteres sur quatre sont tenus, le quatrieme ne l'est pas et ne doit pas etre maquille.
+
+| Critere du client | Position de Francois |
+|---|---|
+| maitrise avancee des assistants | Son meilleur terrain : Claude Code au quotidien, plugins publics, serveurs MCP, BMAD, 40+ depots en deux ans |
+| background scientifique | Oui : Centrale Nantes, ESIGELEC, brevet US 20020041203 A1, co-auteur d'une norme AIR/GROUND |
+| software engineer ou tech lead | Defendable par le recit du fil du code continu, celui monte pour la qualification CortAIx (SOLID, hexagonale, TDD, mob) |
+| **ancien data scientist** | **Non.** Ingenieur systemes puis architecte IA, pas de passe modelisation ni notebooks |
+
+Ce quatrieme critere renseigne surtout sur **le public a coacher** : quand un client demande un ancien data scientist devenu tech lead, il cherche en general quelqu'un capable de faire passer des data scientists a des pratiques d'ingenierie logicielle, assistants a l'appui. C'est le meme sujet que Geopost, TechTribe, WERIN et Aneo, poursuivi cinq fois. Positionner Francois en ancien data scientist serait rejouer l'erreur WERIN a l'envers : le recit qui tient ici est le formateur-praticien qui produit lui-meme du code avec des agents.
+
+**Le point dur n'est pas le CV, c'est la date.** Le CDI Devoteam demarre le **5 octobre 2026** : la fenetre freelance fait cinq semaines. Un lot court avant octobre est jouable, un coaching de six a douze mois ne l'est pas sans renegocier Devoteam. A dire a Pierre avant tout envoi de CV : se faire presenter puis se retirer grillerait la relation avec lui et avec le client.
+
+**A qualifier avant d'envoyer le dossier :** qui coache-t-on et **combien de personnes** (huit data scientists ou quatre-vingts developpeurs, ce sont deux metiers differents) ; duree, demarrage, rythme sur site ; le client final et le rang de Tenth Revolution dans la chaine (le montage 29/07 est mort sur une double sous-traitance a 750 EUR max) ; sens exact du "en second" ; le passe data science est-il eliminatoire ou indicatif.
+
+Statut : en attente des informations complementaires de Pierre.
