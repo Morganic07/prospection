@@ -27,7 +27,24 @@ Ce que François apporte objectivement : sept ans chez ArianeGroup sur Ariane 6 
 | Nom | Rôle | Canal | Notes |
 |-----|------|-------|-------|
 | Sandrine Lecarveneck | **Directrice opérationnelle** chez Astek | Téléphone, 2026-08-25 | Orthographe du nom à confirmer. Était sa commerciale à l'époque de la mission Thales : elle a monté toute la hiérarchie depuis. Une directrice opérationnelle qui appelle elle-même porte un enjeu de développement, pas un simple sourcing. |
-| Olivier Charre | Ancien manager de François **chez ArianeGroup** | Aucun (contact froid) | Contact identifié par François comme porte d'entrée sur le spatial. Poste actuel à préciser. |
+| Olivier Charre | **Head of the Electrical Domain - Procurement** chez ArianeGroup, 35 personnes, Senior Manager | Aucun à ce jour | Ancien manager direct de François : la commodité Flight Control relevait de son domaine. **Toujours en poste**, depuis juillet 2020 (vérifié le 2026-08-31). Avant, Program Procurement Manager Ariane 6 de 2016 à 2020. Le plus haut placé des trois contacts, et le seul encore à contacter. |
+| François Jacquemart | **Ariane 6 Procurement Programme Manager** chez ArianeGroup | LinkedIn, message envoyé le 2026-08-31 | Collègue au même niveau de responsabilité de 2020 à 2023 (il tenait la commodité Avionics, François celle de Flight Control). En poste sur le programme depuis septembre 2023. Il représente la supply chain étendue dans l'Integrated Program Team, donc il sait comment la maison achète aujourd'hui. |
+| Catherine Poincheval | Présidente d'**Europrop International**, ex-VP Chief Procurement Officer d'ArianeGroup | LinkedIn, message envoyé le 2026-08-31 | Patronne des achats du groupe de juillet 2016 à mars 2021, donc la hiérarchie de François. Partie d'ArianeGroup en mars 2023 : elle vaut comme conseil et carnet d'adresses, pas comme décideur achats. Europrop est aussi un prospect en soi pour l'offre IA. |
+
+## Cartographie des achats ArianeGroup (au 2026-08-31)
+
+Reconstituée sur les profils LinkedIn, à confirmer de vive voix.
+
+| Période | Direction des achats du groupe |
+|---|---|
+| mars 2015 - juin 2016 | Catherine Poincheval, VP Work stream Leader Procurement ASL phase-2 |
+| juillet 2016 - mars 2021 | Catherine Poincheval, VP Chief Procurement Officer |
+| mars 2021 - août 2025 | Stéphane Nogatchewsky, EVP (ExCo) Chief Procurement Officer, parti chez Safran Nacelles |
+| depuis août 2025 | à identifier |
+
+Isabelle Charruyer a été Deputy Chief Procurement Officer de juillet 2020 à juillet 2021 et Head of Direct Procurement de 2016 à 2020. Elle a donc vécu la transition entre les deux CPO. Elle a quitté la maison, profil en 2e degré.
+
+**Le titulaire actuel du poste de CPO n'est pas identifié.** C'est la première question à poser lors des appels.
 
 ## Points à cadrer avant d'aller plus loin
 
@@ -40,4 +57,6 @@ Ce que François apporte objectivement : sept ans chez ArianeGroup sur Ariane 6 
 ## Objectifs / prochaines étapes
 
 - **François attend des informations complémentaires de Sandrine** avant tout cadrage (décision du 2026-08-25). La trame des trois formes d'engagement n'est donc pas encore à écrire.
-- Décider ensuite si François active Olivier Charre, et pour dire quoi.
+- Décider ensuite si François active Olivier Charre, et pour dire quoi. **Il est toujours en poste et dirige 35 personnes aux achats**, c'est donc le contact le plus lourd du carnet, à ne pas dépenser avant d'avoir un cadre.
+- Deux messages partis le 2026-08-31 (Catherine Poincheval, François Jacquemart), tous deux proposant un appel de quinze minutes. Attendre leurs réponses avant tout autre envoi.
+- Identifier le CPO actuel d'ArianeGroup, poste vacant dans notre cartographie depuis le départ de Stéphane Nogatchewsky en août 2025.
