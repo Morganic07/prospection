@@ -5,6 +5,10 @@ Comprimer quand > 500 lignes → archiver dans `history-archive-YYYY.md`.
 
 ---
 
+## Septembre 2026
+
+2026-09-07 — **Point Econocom (Mme Bastien, appel)** : Fortuna (responsable compte Natran chez Econocom) a présélectionné François parmi 2 candidats à présenter au client pour le poste Consultant senior IA agentique (réf jvi4ah624b, Natran ex-GRTgaz, Bois-Colombes). Entretien client prévu courant de semaine prochaine (semaine du 14/09). Durée de la mission non connue à ce stade, à demander avant ou pendant l'entretien. Contexte : François continue activement à chercher malgré le CDI Devoteam (démarrage début octobre au plus tard), faute de mission staffée, un CDI sans staffing restant résiliable à tout moment.
+
 ## Mai 2026
 
 2026-05-18 — Début de la veille LinkedIn systématique. Premiers contacts chasseurs de tête (Thomas Filly, Vincent Raynaud). Invitation Thomas Filly refusée (pas de fit — ne place pas de profils senior CTO/Head of AI).
