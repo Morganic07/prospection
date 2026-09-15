@@ -1,6 +1,8 @@
 Madame, Monsieur,
 
-Suite à votre offre d'AI Deployment Strategist, Critical and Sovereign Institutions, je vous adresse ci-dessous ce que j'ai fait cette année chez mes clients.
+Suite à votre offre d'AI Deployment Strategist, Critical and Sovereign Institutions, je vous adresse ci-dessous ce qui me motive et ce que j'ai fait cette année chez mes clients.
+
+Le secteur qui manque encore, c'est celui de l'agriculture et des métiers innovants liés à l'agriculture. C'est un secteur en plein développement, qui intéresse plein de jeunes, notamment ceux qui se tournent vers une agriculture robotisée et à taille humaine. J'ai passé deux ans dans cet environnement pour monter ma start-up.
 
 Pour iTrust, j'ai revu le périmètre ainsi que le chiffrage technique de la plateforme serving-LLM. Concernant les cas d'usage et les workflows, un chiffrage spécifique restait à réaliser, à l'exception du volet parsing, déjà en cours de traitement. J'ai proposé, au choix, la mise en place d'un contrat-cadre ou un chiffrage détaillé par cas d'usage.
 
