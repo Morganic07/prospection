@@ -6,10 +6,12 @@
     "lieu": "75015 Paris",
     "reference": "DEF_60-00059975",
     "email": "sga-dtpm-recrutement.contact.fct@intradef.gouv.fr",
-    "statut": "postulé",
+    "statut": "refusé",
     "date_trouvee": "2026-05-13",
     "gmail_draft_id": "r4990790713040271595",
-    "date_postulation": "2026-05-13"
+    "date_postulation": "2026-05-13",
+    "date_refus": "2026-08-25",
+    "notes": "Refus par mail du 25/08 (sga-dtpm-recrutement.contact.fct@intradef.gouv.fr) : poste pourvu. Detecte le 15/09, la veille quotidienne l avait manque."
   },
   {
     "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/chef-de-produits-ia-hf-reference-2026-2181910/",
@@ -2895,13 +2897,15 @@
     "source": "site-carriere",
     "secteur": "prive",
     "score_agent": 8,
-    "statut": "postulé",
+    "statut": "refusé",
     "description": "DeployCo, filiale de deploiement d'OpenAI (lancee 11/05/2026). Senior Applied AI Software Engineer / Forward Deployed Engineer : owner technique des deploiements IA en entreprise, agents LLM en production, evaluation, prototype->prod, mentorat. Python/SQL, RAG, agents, fine-tuning. Ashby ATS.",
     "date_trouvee": "2026-07-07",
     "lettre_pdf": "lettres/2026-07-07-deployco-forward-deployed-engineer-paris.pdf",
     "cv_pdf": "lettres/2026-07-07-deployco-forward-deployed-engineer-paris-cv.pdf",
     "canal": "ATS Ashby (clic final utilisateur)",
-    "date_postulation": "2026-07-07"
+    "date_postulation": "2026-07-07",
+    "date_refus": "2026-09-15",
+    "notes": "Refus par mail du 15/09 (hamish.niven@deploy.co, DeployCo Hiring Team) : intitule cite Forward Deployed Engineer - EU, decision de ne pas donner suite, aucun motif."
   },
   {
     "url": "https://www.linkedin.com/jobs/view/4432650855",
