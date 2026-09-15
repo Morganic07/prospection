@@ -2,7 +2,11 @@ Madame, Monsieur,
 
 Suite à votre offre d'AI Deployment Strategist, Critical and Sovereign Institutions, je vous adresse ci-dessous ce qui me motive et ce que j'ai fait cette année chez mes clients.
 
-Le secteur qui manque encore, c'est celui de l'agriculture et des métiers innovants liés à l'agriculture. C'est un secteur en plein développement, qui intéresse plein de jeunes, notamment ceux qui se tournent vers une agriculture robotisée et à taille humaine. J'ai passé deux ans dans cet environnement pour monter ma start-up.
+Le secteur qui manque encore, c'est celui de l'agriculture et des métiers innovants liés à l'agriculture. C'est un secteur en plein développement, qui intéresse plein de jeunes, notamment ceux qui se tournent vers une agriculture robotisée et à taille humaine. J'ai passé deux ans dans cet environnement pour monter ma start-up, One Farm To Go.
+
+J'ai passé les trois dernières années à m'adapter en permanence et à pivoter pour trouver les bons axes de développement, en apprenant en permanence, en faisant de la veille, en m'exerçant et en développant mes concepts auprès de clients. Des concepts tels que celui de la forge dans les PME.
+
+J'ai une expérience grand compte, le management d'équipes d'ingénieurs nombreuses, et le développement de start-up avec des clients PME pour développer leur chiffre d'affaires.
 
 Pour iTrust, j'ai revu le périmètre ainsi que le chiffrage technique de la plateforme serving-LLM. Concernant les cas d'usage et les workflows, un chiffrage spécifique restait à réaliser, à l'exception du volet parsing, déjà en cours de traitement. J'ai proposé, au choix, la mise en place d'un contrat-cadre ou un chiffrage détaillé par cas d'usage.
 
@@ -12,5 +16,5 @@ Pour la BPCE, sur les attaques de web scraping, j'ai identifié plusieurs soluti
 
 N'hésitez pas à revenir vers moi pour un RDV, en visio ou par téléphone.
 
-Bien respectueusement,
+Bien respectueusement,  
 François Pina
