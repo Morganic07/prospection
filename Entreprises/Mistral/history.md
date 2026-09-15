@@ -1,0 +1,9 @@
+# Mistral AI, historique
+
+Format : `YYYY-MM-DD HH:MM — [événement]`
+
+---
+
+2026-09-15 — **Piste ouverte sur suggestion d'un contact, fiche créée sur décision de François.** Le contact, non identifié à ce jour, pousse deux arguments : Mistral pèse 21 milliards et le marché cherche des profils capables de défendre un projet IA devant un client, ce que les jeunes ingénieurs IA ne savent pas faire. Il évoque un projet agricole doté de 10 à 20 millions, avec du calcul en périphérie, et annonce chercher une entrée de son côté. Vérifications faites le jour même : le chiffre est juste (levée de 3 milliards menée par Samsung, valorisation 21,3 milliards, septembre 2026) ; l'agriculture n'est pas une verticale du catalogue Mistral, donc le projet serait un client ; le département Solutions porte bien le rôle décrit, sous le nom d'AI Deployment Strategist. Cible principale retenue : AI Deployment Strategist, Critical and Sovereign Institutions, Paris, offre publiée le 21/08/2026, avec un critère de nationalité française et d'éligibilité à habilitation. Aucune candidature déposée. **Point dur inchangé : le CDI Devoteam démarre le 5 octobre 2026**, donc cette piste est une alternative, pas un complément.
+
+2026-09-15 — **Correction d'un nom cité dans la conversation.** Le contact parle d'un congrès d'« Olivier Bousereau ». Le nom exact est **Olivier Bouzereau**, journaliste, fondateur de l'agence éditoriale PulsEdit, coordinateur de la communauté OW2. L'OW2con'26 s'est tenue les 2 et 3 juin 2026 à Orange Gardens, Châtillon, ce qui explique le lien avec Orange : c'est le lieu d'accueil. Thème central de cette édition : la souveraineté numérique européenne par l'open source et les modèles de langue ouverts. Le congrès de rentrée évoqué par le contact est donc un autre événement, à lui faire préciser. Sans rapport direct avec Mistral, consigné ici parce que la piste vient de la même conversation.
