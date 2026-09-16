@@ -1,5 +1,34 @@
 # Devoteam AI Apps — Historique
 
+## 2026-09-16 09:43 — La piste Thales Élancourt se concrétise : réunion le 28/09, un interlocuteur client inconnu
+
+Pierre Beauval a créé une invitation **« Rencontre Archi IA Devoteam x Thales »**, lundi
+**2026-09-28 de 17h à 18h** en Google Meet. Participants : François, Pierre, **Aurore Bourçois**
+et **Mickaël Parlow** (`mickael.parlow@thalesgroup.com`), qui a déjà accepté.
+
+C'est la piste évoquée par Pierre le 24/08, quatre semaines plus tôt, sans plus de précision.
+
+**L'invitation est arrivée nue** : aucune description dans l'événement, aucun mail
+d'accompagnement. Pierre n'a rien écrit à François depuis le 24/08. Le besoin n'est donc écrit
+nulle part.
+
+**Qui est Mickaël Parlow** : **Responsable Industrie Digitale chez THALES LAS FRANCE SAS**
+(site d'Élancourt) depuis décembre 2024, après trois ans comme responsable projet MES dans la
+même entité. Il arrive de Sofyne, intégrateur Delmia Apriso, où il a été chef de projet MES et
+PMO. Formation informatique par OpenClassrooms, 21 certifications surtout Dassault Systèmes.
+**Il vient de l'exécution industrielle et il est le demandeur métier du sujet.**
+
+**Hypothèse de besoin** : l'IA appliquée à la production du site, sur les données d'atelier du
+MES (qualité, traçabilité, ordonnancement, aide aux opérateurs, documentation technique). La
+présence d'Aurore et l'absence de Michel Kettenhoven indiquent une réunion d'avant-vente, où
+François tient le rôle d'architecte IA. Hypothèse bâtie sur des indices publics, rien de
+confirmé par Pierre.
+
+**Action** : poser le cadre à Pierre avant la réunion. La leçon du 24/08 s'applique
+directement, le titre ne dit rien et le cadre dit tout. Cinq questions listées dans la fiche.
+
+Profil complet, indices et questions : `fiche-profil-parlow-2026-09-16.md`.
+
 ## 2026-08-24 15:00-16:00 — ENTRETIEN OLIVIER ALBIEZ (Thales CortAIx) : Olivier ferme la porte, avec ménagement, sur un critère qui n'était pas au dossier
 
 Une heure pile, de 15h00 à 16h00, le format annoncé.
