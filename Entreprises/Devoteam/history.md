@@ -1,5 +1,72 @@
 # Devoteam AI Apps — Historique
 
+## 2026-09-16 10:30 — APPEL AURORE : le besoin est une squad IA à construire, et François en est l'argument de vente
+
+Appel d'Aurore Bourçois à François, dicté par François dans l'heure.
+
+### Le dispositif vendu
+**Devoteam vend un dispositif squad à Thales LAS Élancourt.** Mickaël Parlow, qui gère tout le
+pôle, a besoin d'être accompagné dans la mise en place d'une **squad IA**. Trajectoire annoncée :
+**doublement, voire triplement des effectifs en un an.** Fort enjeu d'accélération sur l'IA au
+niveau de LAS.
+
+**Composition retenue par Mickaël après la présentation de mi-août : trois personnes.** Un
+**architecte** (François, casting d'Aurore), un **AI engineer**, un **PO IA**.
+
+### Le travail attendu de l'architecte
+« Les prendre par la main et réfléchir avec eux », mot pour mot. Cinq objets : quelle
+architecture, quel cadre de gouvernance, comment opérer le choix des modèles, les enjeux FinOps
+(coût de consommation), et la gouvernance et la responsabilité des IA agentiques. Aurore pose
+elle-même la question de la responsabilité quand un agent se plante, et note le peu de
+jurisprudence.
+
+Format : **cadrage de démarrage.** Les slides présentées à Mickaël mettaient en avant le rôle
+clé de l'architecte pour aider Thales à s'interroger sur ses **ressources internes, humaines et
+outils**. Les outils se tranchent mal avant le cadrage ; ce qui se livre avant, c'est une liste
+de questions et la liste des livrables à venir.
+
+### Le premier chantier technique
+Challenger et prioriser les premiers cas d'usage, sur lesquels Thales a commencé à réfléchir
+seul. **Le gros du sujet est la capitalisation de la connaissance** : tirer de la valeur par
+l'IA de documents clés de l'entreprise.
+
+🔴 **Correctif sur la note du matin** : la reconstitution par indices plaçait le sujet sur les
+données d'atelier du MES. C'est faux. Le MES est le passé de Parlow, pas le sujet de la squad.
+
+### 🔴 Le vrai obstacle est la maturité interne de Thales
+Mickaël a porté le sujet à sa direction. **La direction veut y aller et veut accélérer sur
+l'IA.** Son dernier retour : « nous sommes prêts, mais en interne nous ne sommes pas assez
+prêts, nous ne nous sommes pas organisés, nous ne savons pas qui va prendre le sujet ». **Ils
+craignent que trois arrivées d'un coup aillent trop vite pour eux.**
+
+**Conviction de Devoteam, portée par Aurore et Pierre** : personne ne peut s'organiser sans
+savoir par quel bout prendre le sujet. La réponse à cette crainte est donc un architecte seul
+d'abord, pour co-construire le cadre et faire poser les bonnes questions. Seuls, ils n'y
+arriveront pas.
+
+### L'objectif du 28/09, 17h
+**Convaincre Mickaël de la valeur ajoutée d'une arrivée de François dès octobre**, pour avoir
+octobre, novembre et décembre, trois mois, pour commencer à construire leur organisation et
+les challenger. La réunion est une vente, et François en est l'argument.
+
+### Préparation décidée pendant l'appel
+- **Aurore envoie les slides** de mi-août.
+- **Atelier de travail Aurore et François la semaine du 2026-09-21**, aucune contrainte
+  d'agenda annoncée par François, Aurore pose le créneau.
+
+### Points à sécuriser
+1. **Qui prend le sujet chez Thales ?** La direction dit ne pas le savoir. Sans sponsor interne
+   nommé, l'architecte cadre dans le vide. Obtenir le nom, ou faire de sa désignation le
+   premier livrable.
+2. **Le périmètre des documents clés** : classification, volumétrie, localisation. Contexte
+   défense, donc souveraineté et travail sur site.
+3. **L'écho de la leçon du 24/08** : ici les trois rôles sont distincts et la trajectoire est un
+   doublement en un an, donc l'architecte n'est pas le troisième clavier. Vérifier tout de même
+   auprès d'Aurore qu'aucune production de code n'est attendue de lui.
+4. **La date** : octobre est demandé, le CDI démarre début octobre sans condition de mission.
+
+Fiche complète, profil de Parlow et questions : `fiche-profil-parlow-2026-09-16.md`.
+
 ## 2026-09-16 09:43 — La piste Thales Élancourt se concrétise : réunion le 28/09, un interlocuteur client inconnu
 
 Pierre Beauval a créé une invitation **« Rencontre Archi IA Devoteam x Thales »**, lundi
