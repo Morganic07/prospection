@@ -3472,5 +3472,23 @@
     "notes": "Publiee le 11/08. 24 candidats. Depot : careers.ey.com. A ecarter sauf si Francois veut un pied chez EY.",
     "statut": "à postuler",
     "date_trouvee": "2026-08-12"
+  },
+  {
+    "url": "https://jobs.ashbyhq.com/mistral.ai/1e616545-2209-4e12-930e-54c5e47c50b5",
+    "titre": "AI Deployment Strategist, Critical and Sovereign Institutions",
+    "employeur": "Mistral AI",
+    "lieu": "Paris (on-site)",
+    "score_agent": 9,
+    "raison": "Departement Solutions. Deux criteres eliminatoires de l annonce couverts : nationalite francaise et habilitations Thales, Safran, ArianeGroup. Deploiements on-premise, deconnectes et air-gapped, qui est le terrain de La Toulousaine et du VDI Safran. Mistral Small deja servi en production chez un client. Reserve : aucune scene devant un dirigeant ni chiffre de valeur dans le dossier, ce sera le sujet du premier entretien.",
+    "statut": "postulé",
+    "date_depot": "2026-09-20",
+    "canal": "Ashby",
+    "pieces": [
+      "lettres/2026-09-15-mistral-ai-deployment-strategist.md",
+      "lettres/2026-09-15-mistral-ai-deployment-strategist-cv.pdf"
+    ],
+    "notes": "Quota Mistral : 3 candidatures maximum sur 90 jours toutes offres confondues, 180 jours avant de repostuler a ce poste. Celle-ci consomme la premiere. Lettre dans le champ Additional information, pas de champ cover letter. Lettre et CV mesures Human Written 100 pourcent sur Pangram 4.0.",
+    "source": "csp",
+    "secteur": "public"
   }
 ]
