@@ -48,7 +48,7 @@ Isabelle Charruyer a été Deputy Chief Procurement Officer de juillet 2020 à j
 
 ## Points à cadrer avant d'aller plus loin
 
-- **Nature de l'engagement** : salarié Astek, freelance en sous-traitance, ou apport d'affaires ? Les trois n'ont ni le même risque ni la même fiscalité.
+- **Nature de l'engagement : TRANCHÉ le 2026-09-23, salarié Astek** (décision de François, avant le call avec Pierre-Yves Péron). Restent à cadrer la rémunération, le poste et le sort de DEERS et nocodeia+.
 - **Rémunération de l'apport d'affaires** : si Astek vend chez ArianeGroup grâce aux introductions de François, cela se contractualise (pourcentage sur le chiffre d'affaires signé, durée, périmètre des comptes). Sans écrit, l'apport est gratuit et non reconductible.
 - **Articulation avec DEERS et nocodeia+** : une clause d'exclusivité ou de non-concurrence chez Astek toucherait l'activité de formation et de conseil IA.
 - **Repères existants** (posés le 2026-08-12 pour UpSlide, à réévaluer ici) : prétention 100 kEUR, disponibilité 01/10/2026.
@@ -60,3 +60,12 @@ Isabelle Charruyer a été Deputy Chief Procurement Officer de juillet 2020 à j
 - Décider ensuite si François active Olivier Charre, et pour dire quoi. **Il est toujours en poste et dirige 35 personnes aux achats**, c'est donc le contact le plus lourd du carnet, à ne pas dépenser avant d'avoir un cadre.
 - Deux messages partis le 2026-08-31 (Catherine Poincheval, François Jacquemart), tous deux proposant un appel de quinze minutes. Attendre leurs réponses avant tout autre envoi.
 - Identifier le CPO actuel d'ArianeGroup, poste vacant dans notre cartographie depuis le départ de Stéphane Nogatchewsky en août 2025.
+
+## Orientation spatiale d'Astek (recherche publique du 2026-09-23)
+
+- Aucune offre spatiale affichée : le spatial est noyé dans le secteur « Defense & Transport » du site, dont les références sont Alstom, Valeo, SNCF et Conduent. Le texte cite seulement les constellations de nanosatellites et la militarisation de l'espace.
+- Une présence réelle chez **MaiaSpace** : un consultant Astek y est chef de projet depuis 2022 (coordination mécanique, génie civil, électricité, systèmes de lancement ; article du blog Astek d'avril 2025).
+- Offre défense : centres de commandement et contrôle, radars, liaisons de données tactiques. Certification EN 9100 (norme qualité de l'aéronautique).
+- Stratégie de groupe « Engage 2027 » : dépasser 1 milliard d'euros de chiffre d'affaires, plus de la moitié hors de France, croissance par acquisitions de sociétés numériques et nearshore. 710 MEUR en 2024. Aucune acquisition dans le spatial.
+- Julien Gavaldon (président du directoire) a dirigé l'activité Aéronautique Spatial Défense d'Alten de 2009 à 2013.
+- Nouveaux interlocuteurs : Pierre-Yves Péron (stratégie et positionnement, avec Julien Gavaldon), call recommandé par Sandrine Lecarveneck.
