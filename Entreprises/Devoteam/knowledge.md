@@ -103,7 +103,7 @@ Classement par usage principal. Le second usage est entre parenthèses.
 
 | Afterwork, forum (1 500 €) | Formation, cours (3 000 €) | Génération de business (500 € par affaire) |
 |---|---|---|
-| Le roman d'entreprise : l'impact sur le consultant et ses clients | Formation Claude Code (5 étoiles) : Claude de A à Z, créer ses applications et agents ; débutants, professionnels, futurs architectes ; aucun prérequis | La Forge : une capacité de développement sans informaticiens (formation) |
+| Le roman d'entreprise : l'impact sur le consultant et ses clients | Formation Claude Code (5 étoiles) : Claude de A à Z, créer ses applications et agents ; débutants, professionnels, futurs architectes ; aucun prérequis | La Forge : une capacité de développement portée par les métiers, sans informaticiens (formation) |
 | Devenir 100 % humain avec un second cerveau | | L'IA souveraine sur site : LLM locaux, enclaves C2/C3 (formation) |
 | Votre jeu de baston avec Claude Code | | L'AI Act pour un architecte (formation) |
 | Vos IA pour la famille | | |
