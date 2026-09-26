@@ -112,3 +112,7 @@ Classement par usage principal. Le second usage est entre parenthèses.
 ### Affaire apportée (2026-09-26)
 
 Groupe MP : mise en place d'une Forge, environ 20 k€ de consulting, soit à peu près 18 jours à 1 100 €. Donné par François le 2026-09-26. Prime de foisonnement visée : 500 €. Contexte client dans `projets/groupe-mp/` du cerveau. Groupe MP est arrivé par NoCodeIA (Charles Meurin), puis Mickaël Lorvin a demandé à travailler en direct avec François. François n'a plus de relation avec Charles (2026-09-26).
+
+### Intention de François (2026-09-26)
+
+Les propositions de thèmes et l'affaire Groupe MP servent aussi à tester l'organisation : vitesse de décision, existence d'un propriétaire pour chaque sujet, primes versées sans relance. Canevas de la présentation : https://claude.ai/artifact/TMYeoM5crPAZeaAqncfNyu. Noter chaque réaction (date, interlocuteur, réponse) dans `history.md`.
