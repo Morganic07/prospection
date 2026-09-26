@@ -96,3 +96,15 @@ Flexwork (accord de télétravail depuis 2017) :
 Le nombre de jours de télétravail dépend de l'accord et n'est pas précisé ici.
 
 Lecture : la formation est le métier de François. Les créations de contenu (3 000 €) sont les primes les plus rentables pour lui. Ses supports existants peuvent servir de base. Le budget formation et certifications personnel n'a jamais été posé ni accordé.
+
+## Thèmes de primes proposés par François (2026-09-26)
+
+Classement par usage principal. Le second usage est entre parenthèses.
+
+| Afterwork, forum (1 500 €) | Formation, cours (3 000 €) | Génération de business (500 € par affaire) |
+|---|---|---|
+| Le roman d'entreprise : l'impact sur le consultant et ses clients | Formation Claude Code (5 étoiles) | La Forge : une capacité de développement sans informaticiens (formation) |
+| Devenir 100 % humain avec un second cerveau | Industrialiser un projet d'IA générative : BMAD, audit, ADR (business) | L'IA souveraine sur site : LLM locaux, enclaves C2/C3 (formation) |
+| Votre jeu de baston avec Claude Code | Concevoir une architecture d'agents (business) | L'AI Act pour un architecte (formation) |
+| Vos IA pour la famille | Des tests qui ne mentent pas quand l'IA écrit le code | Task At Risk : les tâches que l'IA va absorber (afterwork) |
+| Écrire avec l'IA sans produire du texte d'IA (formation) | Faire monter une squad en compétences par la revue de code | Claude pour la gestion d'entreprise : juridique, contrôle de gestion (formation) |
