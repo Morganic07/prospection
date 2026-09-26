@@ -116,3 +116,7 @@ Groupe MP : mise en place d'une Forge, environ 20 k€ de consulting, soit à pe
 ### Intention de François (2026-09-26)
 
 Les propositions de thèmes et l'affaire Groupe MP servent aussi à tester l'organisation : vitesse de décision, existence d'un propriétaire pour chaque sujet, primes versées sans relance. Canevas de la présentation : https://claude.ai/artifact/TMYeoM5crPAZeaAqncfNyu. Noter chaque réaction (date, interlocuteur, réponse) dans `history.md`.
+
+### Projection Forge pour Devoteam (2026-09-26)
+
+Forge générique personnalisée par client, 20 k€ par Forge, TJM de 1 100 € (confirmé par François). Scénarios sur 12 mois : 2, 4 ou 8 Forges, soit 40, 80 ou 160 k€. Aucun revenu récurrent après le transfert : seulement des missions ponctuelles de suivi en coaching. Hypothèse non mesurée : 18 jours pour les deux premières Forges, 14 ensuite grâce au socle. Planche 8 du canevas.
