@@ -108,3 +108,7 @@ Classement par usage principal. Le second usage est entre parenthèses.
 | Votre jeu de baston avec Claude Code | Concevoir une architecture d'agents (business) | L'AI Act pour un architecte (formation) |
 | Vos IA pour la famille | Des tests qui ne mentent pas quand l'IA écrit le code | |
 | Écrire avec l'IA sans produire du texte d'IA (formation) | Faire monter une squad en compétences par la revue de code | Claude pour la gestion d'entreprise : juridique, contrôle de gestion (formation) |
+
+### Affaire apportée (2026-09-26)
+
+Groupe MP : mise en place d'une Forge, environ 20 k€ de consulting, soit à peu près 18 jours à 1 100 €. Donné par François le 2026-09-26. Prime de foisonnement visée : 500 €. Contexte client dans `projets/groupe-mp/` du cerveau. Groupe MP est arrivé par NoCodeIA (Charles Meurin), puis Mickaël Lorvin a demandé à travailler en direct avec François.
