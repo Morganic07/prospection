@@ -107,7 +107,7 @@ Classement par usage principal. Le second usage est entre parenthèses.
 | Devenir 100 % humain avec un second cerveau | | L'IA souveraine sur site : LLM locaux, enclaves C2/C3 (formation) |
 | Votre jeu de baston avec Claude Code | Concevoir une architecture d'agents (business) | L'AI Act pour un architecte (formation) |
 | Vos IA pour la famille | | |
-| Écrire avec l'IA sans produire du texte d'IA (formation) | Faire monter une squad en compétences par la revue de code | Claude pour la gestion d'entreprise : juridique, contrôle de gestion (formation) |
+| Écrire avec l'IA sans produire du texte d'IA (formation) | | Claude pour la gestion d'entreprise : juridique, contrôle de gestion (formation) |
 
 ### Affaire apportée (2026-09-26)
 
