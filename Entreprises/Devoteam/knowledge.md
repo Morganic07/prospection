@@ -105,7 +105,7 @@ Classement par usage principal. Le second usage est entre parenthèses.
 |---|---|---|
 | Le roman d'entreprise : l'impact sur le consultant et ses clients | Formation Claude Code (5 étoiles) : Claude de A à Z, créer ses applications et agents ; débutants, professionnels, futurs architectes ; aucun prérequis | La Forge : créer, dans les PME, une capacité de développement portée par les métiers, sans informaticiens (formation) |
 | Devenir 100 % humain avec un second cerveau | | L'IA souveraine sur site pour les PME : données gardées chez soi, LLM local à coût maîtrisé (formation) |
-| Votre jeu de baston avec Claude Code | | L'AI Act pour un architecte (formation) |
+| Votre jeu de baston avec Claude Code | |
 | Vos IA pour la famille | | |
 | Écrire avec l'IA sans produire du texte d'IA (formation) | | Claude pour la gestion d'entreprise : juridique, contrôle de gestion (formation) |
 
