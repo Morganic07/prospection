@@ -86,4 +86,13 @@ Primes ponctuelles annoncées par Devoteam :
 | Campus : donner des cours | non chiffré |
 | Foisonnement d'affaires : signaler un projet | 500 € |
 
+Flexwork (accord de télétravail depuis 2017) :
+
+| Avantage | Montant maximal |
+|---|---|
+| Indemnité télétravail | 240 € par an |
+| Mobilier de télétravail pour le domicile | 150 €, dans la limite de 50 % de la dépense |
+
+Le nombre de jours de télétravail dépend de l'accord et n'est pas précisé ici.
+
 Lecture : la formation est le métier de François. Les créations de contenu (3 000 €) sont les primes les plus rentables pour lui. Ses supports existants peuvent servir de base. Le budget formation et certifications personnel n'a jamais été posé ni accordé.
