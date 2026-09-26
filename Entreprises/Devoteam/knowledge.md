@@ -69,3 +69,21 @@ Référence unique pour mini CV (`mini_cv_François_Pina.pptx`) et dossier de co
 **Expériences - socle validé** : Thales 1999-2005 puis 2005-2007, Safran 2009-2012 puis 2012-2015, ArianeGroup 2016-2020 puis 2020-2023, DEERS fondée 05/2024. Le CV envoyé le 23/05 portait un décalage d'un an (Thales PLM « 2005-2009 », Safran DTPM « 2011-2015 »), erreur reconnue par François : dossier et LinkedIn ont les bonnes dates.
 
 **Écarts résiduels laissés au choix de François (au 05/08 soir)** : débuts CTO nocodeia+ (slide 1 dossier « 2024 », page 3 « 01/07/2025 », mini CV/LinkedIn « janvier 2026 ») et Formateur DEERS (« 2024 » / « 01/05/2025 » / « janvier 2026 ») ; coquille mini CV « 0102:2026 » à corriger en « 01:02:2026 ».
+
+## Package et primes hors salaire (source : document Devoteam collé par François le 2026-09-26)
+
+Socle négocié par écrit avec Maxence Mamy le 2026-07-10 : 90 k€ fixe, CDI avec fixe maintenu en intercontrat, frais réels sur justificatifs, évaluation annuelle en mars sans réévaluation automatique. La revoyure à 12 mois n'existe que par SMS. Démarrage le 5 octobre 2026.
+
+Primes ponctuelles annoncées par Devoteam :
+
+| Action | Montant maximal |
+|---|---|
+| Formateur interne : animation d'une formation | 200 € par session |
+| Formateur interne : création d'un contenu de formation | 3 000 € |
+| Campus : partage d'expérience (afterwork, forum, conférence métier) | 1 500 € |
+| Campus : création d'un cours | 3 000 € |
+| Campus : mise à jour d'un support | 500 € |
+| Campus : donner des cours | non chiffré |
+| Foisonnement d'affaires : signaler un projet | 500 € |
+
+Lecture : la formation est le métier de François. Les créations de contenu (3 000 €) sont les primes les plus rentables pour lui. Ses supports existants peuvent servir de base. Le budget formation et certifications personnel n'a jamais été posé ni accordé.
