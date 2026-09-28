@@ -120,3 +120,7 @@ Les propositions de thèmes et l'affaire Groupe MP servent aussi à tester l'org
 ### Projection Forge pour Devoteam (2026-09-26)
 
 Forge générique personnalisée par client, 20 k€ par Forge, TJM de 1 100 € (confirmé par François). Scénarios sur 12 mois : 2, 4 ou 8 Forges, soit 40, 80 ou 160 k€. Aucun revenu récurrent après le transfert : seulement des missions ponctuelles de suivi en coaching. Hypothèse non mesurée : 18 jours pour les deux premières Forges, 14 ensuite grâce au socle. Planche 8 du canevas.
+
+### Deuxième affaire en cours (2026-09-28)
+
+Thales LAS Élancourt : Forge présentée à Mickaël Parlow pendant l'entretien du 2026-09-28, dans le cadre de la squad IA. Parlow enthousiaste, il revient vers Aurore Bourçois. Montant non défini, et il ne le sera pas tout de suite. Contexte : `projets/devoteam-thales-elancourt/` du cerveau.
