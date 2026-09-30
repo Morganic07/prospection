@@ -30,3 +30,5 @@ Format : `YYYY-MM-DD HH:MM — [événement]`
 
 **Prochaine étape : rappel dans les prochains quinze jours, initiative non précisée (Péron ou François).** Le cadre de l'engagement (salarié, apport d'affaires, articulation DEERS/nocodeia+) reste entièrement ouvert, désormais avec une contrainte de calendrier supplémentaire, le CDI Devoteam démarrant le 05/10/2026.
 
+2026-09-30 11:10 — **Décision de François : le CDI Devoteam sera annoncé à Péron au prochain rappel**, pas avant, pas par un autre canal. Jusque-là, la formulation restée floue au call du jour (« pris chez Thales dans les prochaines semaines ») n'est pas corrigée.
+
