@@ -5,7 +5,9 @@ _Créée le 2026-08-25, après l'appel de Sandrine Lecarveneck._
 ## Présentation
 
 - **Secteur :** ESN / ingénierie et conseil IT, créée en 1988.
-- **Taille :** ~6 400 collaborateurs, présence internationale. Annonce 1 800 recrutements en France en 2026, orientés IA, cybersécurité et cloud (source : presse et site corporate, non vérifié auprès d'Astek).
+- **Taille :** **10 000 collaborateurs dans le monde et 720 MEUR de chiffre d'affaires en 2024** (communiqué du 01/10/2024). Le chiffre de 6 400 relevé le 2026-08-25 est périmé ou ne vaut que pour la France. Annonce 1 800 recrutements en France en 2026, orientés IA, cybersécurité et cloud (source : presse et site corporate, non vérifié auprès d'Astek).
+- **Actionnariat :** **Intermediate Capital Group (ICG), fonds britannique, est entré au capital en avril 2024.** Un fonds au capital veut une rentabilité lisible à horizon de revente.
+- **Moteur de croissance : l'acquisition, pas la création de practice.** Huit acquisitions en douze mois en 2024, dont Simelabs (Inde et États-Unis, février 2024) et Decskill (Portugal, octobre 2024), toutes orientées nearshore et offshore. Objectif 2027 : dépasser 1 milliard d'euros et 14 000 personnes.
 - **Site :** astekgroup.fr
 - **Localisation :** siège Boulogne-Billancourt (à confirmer).
 
@@ -69,3 +71,24 @@ Isabelle Charruyer a été Deputy Chief Procurement Officer de juillet 2020 à j
 - Stratégie de groupe « Engage 2027 » : dépasser 1 milliard d'euros de chiffre d'affaires, plus de la moitié hors de France, croissance par acquisitions de sociétés numériques et nearshore. 710 MEUR en 2024. Aucune acquisition dans le spatial.
 - Julien Gavaldon (président du directoire) a dirigé l'activité Aéronautique Spatial Défense d'Alten de 2009 à 2013.
 - Nouveaux interlocuteurs : Pierre-Yves Péron (stratégie et positionnement, avec Julien Gavaldon), call recommandé par Sandrine Lecarveneck.
+
+
+## MaiaSpace et Vernon : l'état réel du terrain (recherche publique du 2026-09-30)
+
+**Vernon est redevenu le centre de gravité du spatial français, et c'est le site de François** (Supplier Manager de 2016 à 2020).
+
+- **Le 4 septembre 2026, Sébastien Lecornu a inauguré l'usine MaiaSpace de Vernon**, avec Christophe Bruneau (directeur général d'ArianeGroup), Yohann Leroy (directeur général de MaiaSpace) et Hervé Morin (président de la région Normandie).
+- 12 000 m² à terme, **plus de 400 salariés déjà**, environ 20 étages supérieurs par an à partir de 2032. Les pièces partent par Le Havre vers Kourou, sur l'ancien pas de tir Soyouz. Vol orbital inaugural visé au second semestre 2027.
+- **Astek y est depuis 2022 avec une seule personne**, un chef de projet. Le sujet n'est donc pas d'ouvrir le spatial : Astek a déjà un pied sur le site qui monte, et il est sous-exploité.
+
+**Santé financière de MaiaSpace, à connaître avant d'y adosser un plan :**
+
+- Perte de **37,5 MEUR en 2025**, capitaux propres passés en négatif (-823 375 EUR).
+- **Le 25 juin 2026, ArianeGroup, actionnaire unique, a dû se prononcer sur la dissolution** (obligation légale quand les capitaux propres tombent sous la moitié du capital social) et a décidé de continuer.
+- Trésorerie de 114,2 MEUR fin 2025, environ **26 mois d'autonomie** à 4,3 MEUR par mois, donc un horizon début 2028.
+- En face : **184,9 MEUR de l'Agence spatiale européenne** pour des services de lancement de 2026 à 2030, un contrat Exotrail (mars 2025) et un contrat multi-lancements Eutelsat/OneWeb (janvier 2026).
+- Lecture : une société qui industrialise en brûlant 4,3 MEUR par mois achète de la prestation, mais sous contrainte de trésorerie et sur des jalons courts. Ce n'est pas une rente.
+
+**La question qui découle du modèle d'Astek** : le spatial est-il une practice à construire en interne, ou une cible d'acquisition à identifier ? Leur croissance vient des acquisitions et du nearshore, donc construire une activité spatiale de zéro est l'inverse de leur moteur. La réponse change la nature du rôle de François.
+
+Sources : France 24 (inauguration du 04/09/2026), European Spaceflight (comptes 2025 de MaiaSpace), ICG (prise de participation d'avril 2024), communiqué Astek du 01/10/2024.
