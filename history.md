@@ -5,6 +5,10 @@ Comprimer quand > 500 lignes → archiver dans `history-archive-YYYY.md`.
 
 ---
 
+## Octobre 2026
+
+2026-10-05 08:25 — Premier jour chez Devoteam. François annule les deux relances prévues ce matin : Econocom (Mme Bastien, mission Natran) et DGFiP (Titouan Blaize, DTNum). Les deux rappels ont été supprimés de son agenda. Ne pas les recréer sans demande de François.
+
 ## Septembre 2026
 
 2026-09-21 — **Approche entrante WINFLASH, close sur le prix, relation ouverte.** Djordan Koné-Martin, directeur commercial de WINFLASH (07.69.10.29.12, djordan.kone@winflash.fr), a envoyé le 18/09 à 15h50 une fiche « Tech Lead Agentic Factory – Expert », renvoyée le 21/09 à 17h06 sur `francois@deers.fr`. Appel tenu le 21/09 en fin d'après-midi, à son initiative. **Le poste** : concevoir et déployer des harnais agentiques (skills, agents, outils) pour des profils non techniques d'équipes agiles, les diffuser par une marketplace VS Code interne, poser logging, supervision et FinOps de consommation de tokens, et contribuer à la transformation du SDLC et des pratiques SAFe. Exigences cumulées sur une seule tête : MCP et MCP Gateway, supervision d'agents en production (Langfuse ou équivalent), CI/CD et Docker, Python, TypeScript et Java, DevSecOps, LLM, RAG et boucles ReAct, gouvernance IA, Kubernetes et LangGraph ou Temporal appréciés. La fiche ne donne ni lieu ni télétravail ; **Paris** dit à l'oral. Client final non nommé. **Issue** : TJM de François à **1 100 €**, jugé trop élevé pour cette mission. Koné-Martin a pris les éléments du parcours et **comprend mieux le niveau du tarif** ; la relation reste ouverte pour un besoin au bon niveau. **Deux points à retenir** : c'est la deuxième fois qu'un intermédiaire bute sur le tarif après Tenth Revolution en juillet (plafond de vente à 750 € chez Capgemini), donc le plafond vient du rang de l'intermédiaire dans la chaîne autant que du budget client ; et la fiche décrit un poste d'architecte agentique, pas un tech lead de régie, ce qui en fait un bon gabarit de ciblage.
