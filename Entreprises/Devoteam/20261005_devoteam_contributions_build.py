@@ -121,10 +121,10 @@ def new(notes=None):
 # 1. Titre ------------------------------------------------------------------
 s = new("Ouvrir sur l'objet de l'échange : au-delà de la mission, trois façons de contribuer.")
 box(s, 0, 0, 10, 5.625, CORAL)
-text(s, 0.6, 0.55, 8.8, 0.3, "DEVOTEAM AI APPS · OCTOBRE 2026", size=11, color=WHITE)
+text(s, 0.6, 0.55, 8.8, 0.3, "DEVOTEAM AI APPS · 6 OCTOBRE 2026", size=11, color=WHITE)
 text(s, 0.6, 1.25, 8.8, 1.6, "Ce que j'apporte à Devoteam AI Apps", size=36, color=WHITE, anchor="b")
 text(s, 0.6, 3.05, 8.8, 0.5, "Architecte IA, formateur et auteur : trois façons de contribuer.", size=16, color=WHITE)
-text(s, 0.6, 4.4, 8.8, 0.6, "François Pina, architecte IA, arrivé le 5 octobre 2026", size=12, color=WHITE)
+text(s, 0.6, 4.4, 8.8, 0.6, [[("François Pina, architecte IA, arrivé le 5 octobre 2026", {})], [("Présenté à Frédéric Simons, CTO de Devoteam AI Apps", {})]], size=12, color=WHITE)
 
 # 2. Profil -----------------------------------------------------------------
 s = new("Le freelance m'a appris à vendre ce que je sais faire. Je l'apporte ici.")
@@ -242,6 +242,7 @@ text(s, 0.34, 2.95, 9.32, 1.6, [
     [("Jours par Forge. ", {"bold": True}), ("18 pour les deux premières, 14 ensuite, grâce au socle réutilisé.", {})],
     [("Capacité. ", {"bold": True}), ("Une Forge demande environ un jour par semaine pendant six mois.", {})],
     [("Seuil. ", {"bold": True}), ("Au-delà de quatre Forges en parallèle, il faut former un second animateur.", {})],
+    [("Socle réutilisé. ", {"bold": True}), ("La progression des katas, les supports de formation, la méthode d'accompagnement.", {})],
 ], size=11, spacing=7)
 band(s, "TJM de 1 100 €. Aucun revenu récurrent compté après le transfert.")
 
@@ -267,7 +268,7 @@ s = new("Trois décisions, chacune avec un interlocuteur à nommer.")
 header(s, "Ce dont j'ai besoin", "Trois décisions pour démarrer.")
 for i, (h, d) in enumerate([("Un contact Campus", "Pour caler le premier afterwork : date, salle, public."),
                             ("Les formations à produire en premier", "Valider les thèmes, la durée et le format."),
-                            ("Un feu vert commercial", "Pour porter l'affaire Groupe MP et préparer le devis Devoteam.")]):
+                            ("Un porteur technique pour l'offre Forge", "Pour industrialiser le socle et former un second animateur.")]):
     y = 1.15 + i * 1.12
     box(s, 0.34, y, 9.32, 0.95, PAPER, MSO_SHAPE.ROUNDED_RECTANGLE)
     box(s, 0.55, y + 0.18, 0.6, 0.6, CORAL, MSO_SHAPE.OVAL)
