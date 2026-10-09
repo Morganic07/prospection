@@ -552,3 +552,10 @@ Premier jour chez Devoteam. Le canevas du 26/09 devient un pptx de 10 planches, 
 2026-10-05 16:00 — Deck retouché pour Frédéric Simons (CTO de Devoteam AI Apps), présentation le 2026-10-06 à 9 h 30 : date et destinataire en planche 1 ; contenu du socle réutilisé en planche 8 ; planche 10, le feu vert commercial Groupe MP remplacé par un porteur technique pour l'offre Forge. Aperçu : https://claude.ai/artifact/8reio3oD8VsyFdLGjoQ3rv (privé).
 
 2026-10-07 09:00 — Présentation du deck à Frédéric Simons tenue le 2026-10-06, suivie d'un débrief enregistré sur Google Meet. François doit transmettre la vidéo (et la transcription Meet si elle existe) : contenu du débrief à consigner ici à réception.
+
+## 2026-10-09 13:30 — Débrief Frédéric du 2026-10-06 transcrit (83 min)
+
+Transcrit en local depuis l'enregistrement Meet ; la transcription Gemini était inutilisable. Retour de Frédéric sur le deck des contributions :
+- La Forge : un sujet de conduite du changement, à porter au niveau des dirigeants, à faire entrer dans le M2 avec le triptyque outils, méthode, expertise. Suite dans `projets/devoteam-m2-forge/` du cerveau.
+- Afterworks : les « IA Challenges » qu'il avait lancés se sont éteints, faute de seniors pour les porter. Il veut des rendez-vous propres à AI Apps, un peu exclusifs, ouverts ponctuellement aux autres entités. Les thèmes grand public (IA pour la famille) ne sont pas pour AI Apps. Le jeu vidéo Golden Axe, en innersource, a été discuté sans décision.
+- Il compte sur François comme relais senior, et attend un rapport d'étonnement à un mois.
